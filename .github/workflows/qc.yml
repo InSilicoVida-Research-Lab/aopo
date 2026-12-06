@@ -1,33 +1,77 @@
-# Basic ODK workflow
+# ODK QC + build workflow (same approach as pbpko)
+#
+# On every push to main and every pull request into main:
+#   - rebuilds all AOPO release files from the two module edit files
+#     (src/ontology/components/aopo-core.owl, src/ontology/components/aopo-aopwiki.owl)
+#     using the committed import modules (no downloads),
+#   - runs the ODK tests and the release-metadata check.
+# On push to main the rebuilt release files are committed back by the bot.
+# Dated releases (tag + GitHub Release) are made by release.yml.
 
 name: CI
 
-# Controls when the action will run. 
 on:
-  # Triggers the workflow on push or pull request events but only for the main branch
   push:
     branches: [ main ]
   pull_request:
     branches: [ main ]
-
-  # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
-# A workflow run is made up of one or more jobs that can run sequentially or in parallel
+permissions:
+  contents: write
+
 jobs:
-  # This workflow contains a single job called "ontology_qc"
+  commitlint:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: wagoid/commitlint-github-action@v6
+
   ontology_qc:
-    # The type of runner that the job will run on
+    if: github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'chore(release):')
     runs-on: ubuntu-latest
     container: obolibrary/odkfull:v1.6.1
 
-    # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
-      # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: Run ontology QC checks
+      - name: Build release files
         env:
           DEFAULT_BRANCH: main
-        run: cd src/ontology && make ROBOT_ENV='ROBOT_JAVA_ARGS=-Xmx6G' test IMP=false PAT=false MIR=false
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          mkdir -p src/ontology/tmp
+          if [ -f aopo.owl ]; then
+            cp aopo.owl src/ontology/tmp/current-release.owl
+          fi
+          cd src/ontology && make ROBOT_ENV='ROBOT_JAVA_ARGS=-Xmx6G' prepare_release_fast
 
+      - name: Run ODK tests and release-metadata check
+        working-directory: src/ontology
+        run: |
+          make ROBOT_ENV='ROBOT_JAVA_ARGS=-Xmx6G' IMP=false PAT=false MIR=false COMP=false test
+          make ROBOT_ENV='ROBOT_JAVA_ARGS=-Xmx6G' IMP=false PAT=false MIR=false COMP=false metadata_release_test
+
+      - name: Commit rebuilt release files
+        if: github.event_name == 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add \
+            src/ontology/aopo-edit.owl \
+            aopo.owl aopo.obo aopo.json \
+            aopo-base.owl aopo-base.obo aopo-base.json \
+            aopo-full.owl aopo-full.obo aopo-full.json \
+            aopo-simple.owl aopo-simple.obo aopo-simple.json \
+            aopo-core.owl aopo-aopwiki.owl
+          if git diff --staged --quiet; then
+            echo "Release files unchanged; nothing to commit."
+            exit 0
+          fi
+          git commit -m "chore(release-artifacts): refresh build outputs [skip ci]"
+          git push

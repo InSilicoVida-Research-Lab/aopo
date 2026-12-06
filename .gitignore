@@ -70,3 +70,12 @@ src/patterns/all_pattern_terms.txt
 
 # MkDocs build output
 site/
+node_modules/
+
+# Release artefacts are committed by CI (overrides the ODK rules above)
+!/aopo.owl
+!/aopo.obo
+!/aopo.json
+!/aopo-base.*
+!/aopo-full.*
+!/aopo-simple.*

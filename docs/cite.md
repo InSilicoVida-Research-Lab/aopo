@@ -9,12 +9,12 @@
 
 Release files are published from this repository:
 
-- [aopo.owl](https://raw.githubusercontent.com/InSilicoVida-Research-Lab/AOP-ontology/main/aopo.owl)
-- [aopo.obo](https://raw.githubusercontent.com/InSilicoVida-Research-Lab/AOP-ontology/main/aopo.obo)
+- [aopo.owl](https://raw.githubusercontent.com/InSilicoVida-Research-Lab/aopo/main/aopo.owl)
+- [aopo.obo](https://raw.githubusercontent.com/InSilicoVida-Research-Lab/aopo/main/aopo.obo)
 
 ## Suggested citation
 
 > Adverse Outcome Pathway Ontology (AOPO). InSilicoVida Research Lab.
-> Available at: https://github.com/InSilicoVida-Research-Lab/AOP-ontology
+> Available at: https://github.com/InSilicoVida-Research-Lab/aopo
 
 Please update this page with a formal publication reference when one is available.

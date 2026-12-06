@@ -1,0 +1,2019 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://purl.obolibrary.org/obo/aopo/aopo-simple.owl#"
+     xml:base="http://purl.obolibrary.org/obo/aopo/aopo-simple.owl"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:obo="http://purl.obolibrary.org/obo/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
+    <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/aopo/aopo-simple.owl">
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/aopo/releases/2026-12-06/aopo-simple.owl"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-25</terms:created>
+        <terms:creator rdf:resource="https://orcid.org/0000-0001-8345-1349"/>
+        <terms:creator rdf:resource="https://orcid.org/0000-0002-7685-9140"/>
+        <terms:creator rdf:resource="https://orcid.org/0000-0002-9795-5967"/>
+        <terms:creator rdf:resource="https://orcid.org/0000-0003-0593-2598"/>
+        <terms:creator rdf:resource="https://orcid.org/0000-0003-2230-0840"/>
+        <terms:creator rdf:resource="https://orcid.org/0009-0004-2207-3937"/>
+        <terms:description>An OBO-aligned ontology for adverse outcome pathways (AOPs) in computational toxicology, built from a BFO-aligned AOP core (AOP-Core) and a pluggable AOP-Wiki module.</terms:description>
+        <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-06</terms:modified>
+        <terms:title>Adverse Outcome Pathway Ontology</terms:title>
+        <rdfs:label>Adverse Outcome Pathway Ontology</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://github.com/InSilicoVida-Research-Lab/aopo"/>
+        <rdfs:seeAlso rdf:resource="https://insilicovida-research-lab.github.io/aopo/"/>
+        <owl:versionInfo>2026-12-06</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000115 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000115">
+        <obo:IAO_0000115>The official definition, explaining the meaning of a class or property. Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions.</obo:IAO_0000115>
+        <rdfs:label>definition</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/title">
+        <rdfs:label>Title</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.org/dc/terms/created -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/created"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/modified -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- http://www.geneontology.org/formats/oboInOwl#hasExactSynonym -->
+
+    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym">
+        <obo:IAO_0000115>An alternative label for a class or property which has the exact same meaning than the preferred name/primary label.</obo:IAO_0000115>
+        <rdfs:label>has exact synonym</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym -->
+
+    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym">
+        <obo:IAO_0000115>An alternative label for a class or property that has been used synonymously with the primary term name, but the usage is not strictly correct.</obo:IAO_0000115>
+        <rdfs:label>has related synonym</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#date -->
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000026 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0000026">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000107"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000105"/>
+        <obo:IAO_0000115>A relation between a key event relationship and the key event at its downstream end.</obo:IAO_0000115>
+        <rdfs:label>has downstream key event</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000048 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0000048">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000107"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000105"/>
+        <obo:IAO_0000115>A relation between a key event relationship and the key event at its upstream end.</obo:IAO_0000115>
+        <rdfs:comment>Referent processes: upstream KE causally upstream of (RO:0002411) downstream KE.</rdfs:comment>
+        <rdfs:label>has upstream key event</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100007 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100007">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100031"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000062"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000061"/>
+        <obo:IAO_0000115>A relation between an adverse outcome pathway and the key event that is its adverse outcome.</obo:IAO_0000115>
+        <rdfs:label>has adverse outcome</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100021 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100021">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000219"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000224"/>
+        <obo:IAO_0000115>A relation between a stressor and a chemical that the stressor record is about.</obo:IAO_0000115>
+        <rdfs:comment>Specialised to IAO denotes: the stressor record denotes a particular chemical.</rdfs:comment>
+        <rdfs:label>has chemical entity</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100027 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100027">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/AOPO_0000089"/>
+                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/AOPO_0000231"/>
+                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/AOPO_0000232"/>
+                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/AOPO_0000245"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000235"/>
+        <obo:IAO_0000115>A relation between an assessed item (a key event relationship assessment, a stressor association or an applicability statement) and its evidence level.</obo:IAO_0000115>
+        <rdfs:label>has evidence</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100031 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100031">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000062"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000105"/>
+        <obo:IAO_0000115>A relation between an adverse outcome pathway and a key event that is part of it.</obo:IAO_0000115>
+        <rdfs:label>has key event</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100032 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100032">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000062"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000107"/>
+        <obo:IAO_0000115>A relation between an adverse outcome pathway and a key event relationship that is part of it.</obo:IAO_0000115>
+        <rdfs:label>has key event relationship</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100036 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100036">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100031"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000062"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000119"/>
+        <obo:IAO_0000115>A relation between an adverse outcome pathway and the key event that is its molecular initiating event.</obo:IAO_0000115>
+        <rdfs:label>has molecular initiating event</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100056 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100056">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000142"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000062"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000224"/>
+        <obo:IAO_0000115>A relation between an adverse outcome pathway and a stressor documented to initiate it.</obo:IAO_0000115>
+        <rdfs:comment>Specialised to IAO mentions: the AOP references but is not primarily about the stressor record.</rdfs:comment>
+        <rdfs:label>has stressor</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100057 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100057">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000062"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000233"/>
+        <obo:IAO_0000115>A relation between an adverse outcome pathway and its overall assessment.</obo:IAO_0000115>
+        <rdfs:label>has overall assessment</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100058 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100058">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000062"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000239"/>
+        <obo:IAO_0000115>A relation between an adverse outcome pathway and its OECD status.</obo:IAO_0000115>
+        <rdfs:label>has OECD status</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100059 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100059">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000062"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000240"/>
+        <obo:IAO_0000115>A relation between an adverse outcome pathway and the licence under which the AOP-Wiki publishes it.</obo:IAO_0000115>
+        <rdfs:label>has wiki license</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100060 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100060">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000062"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000234"/>
+        <obo:IAO_0000115>A relation between an adverse outcome pathway and an external link recorded for it.</obo:IAO_0000115>
+        <rdfs:label>has external link</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100061 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100061">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000105"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000106"/>
+        <obo:IAO_0000115>A relation between a key event and a biological event that the key event describes.</obo:IAO_0000115>
+        <rdfs:comment>KE (process) to its component descriptor (ICE); inverse of an is-about, so not a has_part.</rdfs:comment>
+        <rdfs:label>has biological event</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100062 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100062">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000106"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000226"/>
+        <obo:IAO_0000115>A relation between a biological event and the biological process that changes in it.</obo:IAO_0000115>
+        <rdfs:label>has process</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100063 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100063">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000106"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000227"/>
+        <obo:IAO_0000115>A relation between a biological event and the biological object that changes in it.</obo:IAO_0000115>
+        <rdfs:comment>Descriptor-level reference (the component is about the object term). The reality-layer relation is has_object_participant (RO:0000057) on the key-event process.</rdfs:comment>
+        <rdfs:label>has object</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100064 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100064">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000106"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000229"/>
+        <obo:IAO_0000115>A relation between a biological event and the biological action that specifies the direction or kind of change it represents.</obo:IAO_0000115>
+        <rdfs:comment>Records the direction/kind of change; not aboutness. Reality-layer counterpart: RO:0002304 / RO:0002305 (causally upstream of, positive/negative effect) on the KER, or a PATO quality of the key-event process.</rdfs:comment>
+        <rdfs:label>has action</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100065 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100065">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000105"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <obo:IAO_0000115>A relation between a key event and the biological organisation level at which it is measured.</obo:IAO_0000115>
+        <rdfs:comment>KE (process) to the organisation level at which it is measured; metadata, left unrefined.</rdfs:comment>
+        <rdfs:label>has biological organization level</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100066 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100066">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000066"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000105"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000243"/>
+        <obo:IAO_0000115>A relation between a key event and the cell type in which the described change occurs.</obo:IAO_0000115>
+        <rdfs:label>has cell term</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100067 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100067">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000066"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000105"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000244"/>
+        <obo:IAO_0000115>A relation between a key event and the organ or tissue in which the described change occurs.</obo:IAO_0000115>
+        <rdfs:label>has organ term</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100068 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100068">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/AOPO_0000062"/>
+                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/AOPO_0000105"/>
+                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/AOPO_0000107"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000231"/>
+        <obo:IAO_0000115>A relation between an adverse outcome pathway, key event or key event relationship and an applicability statement about it.</obo:IAO_0000115>
+        <rdfs:comment>Subject is described by the applicability statement (inverse of is-about); mixed ICE/process domain, left unrefined.</rdfs:comment>
+        <rdfs:label>has applicability</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100069 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100069">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000062"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000245"/>
+        <obo:IAO_0000115>A relation between an adverse outcome pathway and an assessment of one of its key event relationships.</obo:IAO_0000115>
+        <rdfs:label>has key event relationship assessment</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100070 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100070">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000245"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000237"/>
+        <obo:IAO_0000115>A relation between a key event relationship assessment and the adjacency value it records.</obo:IAO_0000115>
+        <rdfs:label>has adjacency</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100071 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100071">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000245"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000236"/>
+        <obo:IAO_0000115>A relation between a key event relationship assessment and the quantitative understanding level it records.</obo:IAO_0000115>
+        <rdfs:label>has quantitative understanding level</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100072 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100072">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000107"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000089"/>
+        <obo:IAO_0000115>A relation between a key event relationship and its weight-of-evidence assessment.</obo:IAO_0000115>
+        <rdfs:label>has weight of evidence</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100073 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100073">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000107"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000129"/>
+        <obo:IAO_0000115>A relation between a key event relationship and its quantitative-understanding assessment.</obo:IAO_0000115>
+        <rdfs:label>has quantitative understanding</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100074 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100074">
+        <rdfs:domain>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/AOPO_0000062"/>
+                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/AOPO_0000105"/>
+                </owl:unionOf>
+            </owl:Class>
+        </rdfs:domain>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000232"/>
+        <obo:IAO_0000115>A relation between an adverse outcome pathway or key event and a stressor association that records one of its stressors with evidence.</obo:IAO_0000115>
+        <rdfs:comment>Subject is recorded by the stressor association; mixed ICE/process domain, left unrefined.</rdfs:comment>
+        <rdfs:label>has stressor association</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100075 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100075">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000231"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000230"/>
+        <rdfs:comment>NEW ID. Reality layer: in taxon (RO:0002162).</rdfs:comment>
+        <rdfs:label>applies to taxon</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100076 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100076">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000231"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000241"/>
+        <rdfs:comment>NEW ID.</rdfs:comment>
+        <rdfs:label>applies to sex</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100077 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100077">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000231"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000242"/>
+        <rdfs:comment>NEW ID.</rdfs:comment>
+        <rdfs:label>applies to life stage</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100078 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100078">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000245"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000107"/>
+        <rdfs:comment>NEW ID.</rdfs:comment>
+        <rdfs:label>assesses key event relationship</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100079 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100079">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000232"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000224"/>
+        <rdfs:comment>NEW ID.</rdfs:comment>
+        <rdfs:label>associates stressor</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0100080 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0100080">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/RO_0000057"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000105"/>
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000227"/>
+        <obo:IAO_0000115>A relation between a key event and the biological object that participates in the change it represents.</obo:IAO_0000115>
+        <rdfs:comment>Reality-layer complement to has_object: the key-event process has the biological object as a participant.</rdfs:comment>
+        <rdfs:label>has object participant</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000051 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000051">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <obo:IAO_0000115>a core relation that holds between a whole and its part</obo:IAO_0000115>
+        <rdfs:label>has part</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000054 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000054">
+        <owl:inverseOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000055"/>
+        <rdfs:label>realized in</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000055 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000055">
+        <obo:IAO_0000115>Paraphrase of elucidation: a relation between a process and a realizable entity, where there is some material entity that is bearer of the realizable entity and participates in the process, and the realizable entity comes to be realized in the course of the process</obo:IAO_0000115>
+        <rdfs:label>realizes</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000066 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000066">
+        <obo:IAO_0000115>b occurs_in c =def b is a process and c is a material entity or immaterial entity&amp; there exists a spatiotemporal region r and b occupies_spatiotemporal_region r.&amp; forall(t) if b exists_at t then c exists_at t &amp; there exist spatial regions s and s’ where &amp; b spatially_projects_onto s at t&amp; c is occupies_spatial_region s’ at t&amp; s is a proper_continuant_part_of s’ at t</obo:IAO_0000115>
+        <rdfs:label>occurs in</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000136 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000136">
+        <obo:IAO_0000115>A (currently) primitive relation that relates an information artifact to an entity.</obo:IAO_0000115>
+        <rdfs:label>is about</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000142 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000142">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+        <obo:IAO_0000115>An information artifact IA mentions an entity E exactly when it has a component/part that denotes E</obo:IAO_0000115>
+        <rdfs:label>mentions</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000219 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000219">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+        <obo:IAO_0000115>A primitive, instance-level, relation obtaining between an information content entity and some portion of reality. Denotation is what happens when someone creates an information content entity E in order to specifically refer to something. The only relation between E and the thing is that E can be used to &apos;pick out&apos; the thing. This relation connects those two together. Freedictionary.com sense 3: To signify directly; refer to specifically</obo:IAO_0000115>
+        <rdfs:label>denotes</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RO_0000052 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0000052">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <obo:IAO_0000115>a relation between a specifically dependent continuant (the characteristic) and any other entity (the bearer), in which the characteristic depends on the bearer for its existence.</obo:IAO_0000115>
+        <rdfs:label>characteristic of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RO_0000057 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0000057">
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/BFO_0000051"/>
+            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/BFO_0000055"/>
+            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/RO_0000052"/>
+        </owl:propertyChainAxiom>
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/BFO_0000051"/>
+            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/RO_0000057"/>
+        </owl:propertyChainAxiom>
+        <obo:IAO_0000115>a relation between a process and a continuant, in which the continuant is somehow involved in the process</obo:IAO_0000115>
+        <rdfs:label>has participant</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RO_0000087 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0000087">
+        <obo:IAO_0000115>a relation between an independent continuant (the bearer) and a role, in which the role specifically depends on the bearer for its existence</obo:IAO_0000115>
+        <rdfs:label>has role</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RO_0001025 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0001025">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <obo:IAO_0000115>a relation between two independent continuants, the target and the location, in which the target is entirely within the location</obo:IAO_0000115>
+        <rdfs:label>located in</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RO_0002162 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0002162">
+        <obo:IAO_0000115>x is in taxon y if an only if y is an organism, and the relationship between x and y is one of: part of (reflexive), developmentally preceded by, derives from, secreted by, expressed.</obo:IAO_0000115>
+        <rdfs:label>in taxon</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RO_0002304 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0002304">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/RO_0002411"/>
+        <obo:IAO_0000115>p is causally upstream of, positive effect q iff p is casually upstream of q, and the execution of p is required for the execution of q.</obo:IAO_0000115>
+        <terms:creator rdf:resource="https://orcid.org/0000-0002-6601-2165"/>
+        <rdfs:label>causally upstream of, positive effect</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RO_0002305 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0002305">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/RO_0002411"/>
+        <obo:IAO_0000115>p is causally upstream of, negative effect q iff p is casually upstream of q, and the execution of p decreases the execution of q.</obo:IAO_0000115>
+        <terms:creator rdf:resource="https://orcid.org/0000-0002-6601-2165"/>
+        <rdfs:label>causally upstream of, negative effect</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RO_0002411 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0002411">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <obo:IAO_0000115>p is causally upstream of q iff p is causally related to q, the end of p precedes the end of q, and p is not an occurrent part of q.</obo:IAO_0000115>
+        <rdfs:label>causally upstream of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200001 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200001">
+        <obo:IAO_0000115>An alternative name of a chemical, stressor or ontology term record.</obo:IAO_0000115>
+        <rdfs:label>has synonym</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200002 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200002">
+        <obo:IAO_0000115>The external ontology or database from which a term record (biological process, object, action, taxon, cell term, organ term) was taken.</obo:IAO_0000115>
+        <rdfs:label>has source</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200003 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200003">
+        <obo:IAO_0000115>The identifier of a term record in its external source ontology or database.</obo:IAO_0000115>
+        <rdfs:label>has source ID</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200004 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200004">
+        <obo:IAO_0000115>The full name of an adverse outcome pathway, key event or key event relationship as displayed in the knowledge base.</obo:IAO_0000115>
+        <rdfs:label>title</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200005 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200005">
+        <obo:IAO_0000115>The abbreviated name of an adverse outcome pathway or key event.</obo:IAO_0000115>
+        <rdfs:label>short name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200006 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200006">
+        <obo:IAO_0000115>The free-text description of an adverse outcome pathway, key event, key event relationship or stressor.</obo:IAO_0000115>
+        <rdfs:label>description</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200007 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200007">
+        <obo:IAO_0000115>The free-text abstract of an adverse outcome pathway.</obo:IAO_0000115>
+        <rdfs:label>abstract</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200008 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200008">
+        <obo:IAO_0000115>The free-text list of literature references supporting an adverse outcome pathway, key event or key event relationship.</obo:IAO_0000115>
+        <rdfs:label>references</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200009 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200009">
+        <obo:IAO_0000115>The date and time at which a record was created in the knowledge base.</obo:IAO_0000115>
+        <rdfs:label>creation timestamp</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200010 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200010">
+        <obo:IAO_0000115>The date and time at which a record was last modified in the knowledge base.</obo:IAO_0000115>
+        <rdfs:label>last modification timestamp</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200011 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200011">
+        <obo:IAO_0000115>The Chemical Abstracts Service registry number of a chemical.</obo:IAO_0000115>
+        <rdfs:label>CAS RN</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200012 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200012">
+        <obo:IAO_0000115>The hashed International Chemical Identifier of a chemical.</obo:IAO_0000115>
+        <rdfs:label>InChIKey</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200013 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200013">
+        <obo:IAO_0000115>The identifier of a chemical in the US EPA DSSTox database.</obo:IAO_0000115>
+        <rdfs:label>DSSTox ID</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200014 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200014">
+        <obo:IAO_0000115>The preferred name of a chemical.</obo:IAO_0000115>
+        <rdfs:label>preferred name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200015 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200015">
+        <obo:IAO_0000115>The name under which an AOP developer entered a chemical for a stressor.</obo:IAO_0000115>
+        <rdfs:label>user term</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200016 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200016">
+        <obo:IAO_0000115>The free-text description of how exposure to a stressor occurs.</obo:IAO_0000115>
+        <rdfs:label>exposure characterization</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200017 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200017">
+        <obo:IAO_0000115>The free-text description of how a key event is measured.</obo:IAO_0000115>
+        <rdfs:label>measurement methodology</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200018 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200018">
+        <obo:IAO_0000115>The free-text description of the evidence for the taxonomic domain of applicability of a key event or key event relationship.</obo:IAO_0000115>
+        <rdfs:label>evidence supporting taxonomic applicability</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200019 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200019">
+        <obo:IAO_0000115>The free-text description of assays or test guidelines associated with a key event.</obo:IAO_0000115>
+        <rdfs:label>associated tests</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200020 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200020">
+        <obo:IAO_0000115>The free-text description of the evidence that chemicals initiate a molecular initiating event.</obo:IAO_0000115>
+        <rdfs:label>evidence supporting chemical initiation</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200021 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200021">
+        <obo:IAO_0000115>The free-text examples given for an adverse outcome.</obo:IAO_0000115>
+        <rdfs:label>examples</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200022 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200022">
+        <obo:IAO_0000115>The free-text description of the regulatory relevance of an adverse outcome.</obo:IAO_0000115>
+        <rdfs:label>regulatory relevance</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200023 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200023">
+        <obo:IAO_0000115>The free-text description of how evidence for a key event relationship was collected.</obo:IAO_0000115>
+        <rdfs:label>evidence collection strategy</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200024 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200024">
+        <obo:IAO_0000115>The free-text description of factors that modulate a key event relationship or an adverse outcome pathway.</obo:IAO_0000115>
+        <rdfs:label>known modulating factors</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200025 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200025">
+        <obo:IAO_0000115>The free-text overall weight-of-evidence statement for a key event relationship.</obo:IAO_0000115>
+        <rdfs:label>weight of evidence value</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200026 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200026">
+        <obo:IAO_0000115>The free-text description of the biological plausibility of a key event relationship.</obo:IAO_0000115>
+        <rdfs:label>biological plausibility</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200027 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200027">
+        <obo:IAO_0000115>The free-text description of the empirical support for the linkage of a key event relationship.</obo:IAO_0000115>
+        <rdfs:label>empirical support</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200028 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200028">
+        <obo:IAO_0000115>The free-text description of uncertainties and inconsistencies in the evidence for a key event relationship.</obo:IAO_0000115>
+        <rdfs:label>uncertainties or inconsistencies</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200029 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200029">
+        <obo:IAO_0000115>The free-text description of the quantitative relationship between the responses of the upstream and downstream key events of a key event relationship.</obo:IAO_0000115>
+        <rdfs:label>response response relationship</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200030 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200030">
+        <obo:IAO_0000115>The free-text description of the time between the upstream and downstream key events of a key event relationship.</obo:IAO_0000115>
+        <rdfs:label>time scale</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200031 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200031">
+        <obo:IAO_0000115>The free-text description of feedforward or feedback loops affecting a key event relationship.</obo:IAO_0000115>
+        <rdfs:label>feedforward feedback loops</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200032 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200032">
+        <obo:IAO_0000115>The free-text summary of the essentiality of the key events of an adverse outcome pathway.</obo:IAO_0000115>
+        <rdfs:label>key event essentiality summary</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200033 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200033">
+        <obo:IAO_0000115>The free-text summary of the overall weight of evidence of an adverse outcome pathway.</obo:IAO_0000115>
+        <rdfs:label>weight of evidence summary</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200034 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200034">
+        <obo:IAO_0000115>The free-text description of quantitative considerations in the overall assessment of an adverse outcome pathway.</obo:IAO_0000115>
+        <rdfs:label>quantitative considerations</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200035 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200035">
+        <obo:IAO_0000115>The free-text description of the domain of applicability of an adverse outcome pathway.</obo:IAO_0000115>
+        <rdfs:label>applicability description</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200036 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200036">
+        <obo:IAO_0000115>The free-text background section of an adverse outcome pathway.</obo:IAO_0000115>
+        <rdfs:label>background</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200037 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200037">
+        <obo:IAO_0000115>The free-text description of the strategy followed in developing an adverse outcome pathway.</obo:IAO_0000115>
+        <rdfs:label>development strategy</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200038 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200038">
+        <obo:IAO_0000115>The free-text description of the potential regulatory or research applications of an adverse outcome pathway.</obo:IAO_0000115>
+        <rdfs:label>potential applications</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200039 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200039">
+        <obo:IAO_0000115>The person responsible for an adverse outcome pathway entry.</obo:IAO_0000115>
+        <rdfs:label>point of contact</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200040 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200040">
+        <obo:IAO_0000115>The authors of an adverse outcome pathway entry.</obo:IAO_0000115>
+        <rdfs:label>authors</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200041 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200041">
+        <obo:IAO_0000115>A person who coached the development of an adverse outcome pathway entry.</obo:IAO_0000115>
+        <rdfs:label>coach</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200042 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200042">
+        <obo:IAO_0000115>The OECD AOP development programme project number of an adverse outcome pathway.</obo:IAO_0000115>
+        <rdfs:label>OECD project</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200043 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200043">
+        <obo:IAO_0000115>The version of the AOP developers&apos; handbook that an adverse outcome pathway entry follows.</obo:IAO_0000115>
+        <rdfs:label>handbook version</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200044 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200044">
+        <obo:IAO_0000115>The web address of an external link.</obo:IAO_0000115>
+        <rdfs:label>URL</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200045 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200045">
+        <obo:IAO_0000115>The name of the website or resource that an external link points to.</obo:IAO_0000115>
+        <rdfs:label>link source</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000061 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000061">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000105"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000055"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000247"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>A key event of regulatory significance, at the individual or population level, that constitutes the terminal adverse endpoint of an adverse outcome pathway.</obo:IAO_0000115>
+        <rdfs:label>adverse outcome</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000062 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000062">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100007"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000061"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100036"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000119"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100056"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000224"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100057"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000233"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100058"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000239"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100059"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000240"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100060"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000234"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100069"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000245"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100074"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000232"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000107"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>An information content entity that represents the causal sequence of key events linking a molecular initiating event to an adverse outcome, together with the evidence assessment of the linkage, as curated in an AOP knowledge base such as the AOP-Wiki.</obo:IAO_0000115>
+        <rdfs:label>adverse outcome pathway</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000089 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000089">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100027"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000235"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>An information content entity that holds the weight-of-evidence assessment of a key event relationship: its overall rating and the descriptions of biological plausibility, empirical support and uncertainties or inconsistencies.</obo:IAO_0000115>
+        <rdfs:label>weight of evidence</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000105 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000105">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100061"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000106"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100065"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100066"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000243"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100067"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000244"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100068"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000231"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100080"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000227"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>A biological process representing a measurable change in biological state that is essential to the progression of an adverse outcome pathway.</obo:IAO_0000115>
+        <rdfs:label>key event</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000106 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000106">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100062"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000226"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100063"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000227"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100064"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000229"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100064"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000229"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>An information content entity that describes a key event as a (biological process, object, action) triple whose parts are terms drawn from domain ontologies (GO, CL, UBERON, ChEBI, PR). In the AOP-Wiki schema this is the biological-event.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>biological event</oboInOwl:hasRelatedSynonym>
+        <rdfs:label>key event component</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000107 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000107">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000026"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000105"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000048"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000105"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100068"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000231"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100072"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000089"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100073"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000129"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>An information content entity asserting a scientifically supported, directional causal linkage between an upstream key event and a downstream key event, together with the weight of evidence for that linkage.</obo:IAO_0000115>
+        <rdfs:label>key event relationship</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000119 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000119">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000105"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000057"/>
+                <owl:someValuesFrom>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000087"/>
+                        <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000246"/>
+                    </owl:Restriction>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>The causally upstream-most key event: a molecular-level interaction in which a stressor perturbs a biological target and that starts an adverse outcome pathway.</obo:IAO_0000115>
+        <rdfs:label>molecular initiating event</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000129 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000129">
+        <obo:IAO_0000115>An information content entity that holds the quantitative-understanding assessment of a key event relationship: its description, supporting evidence, response-response relationship, time scale and feedforward or feedback loops.</obo:IAO_0000115>
+        <rdfs:label>quantitative understanding</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000224 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000224">
+        <obo:IAO_0000115>An information content entity that describes an agent, typically a chemical or a defined mixture, documented to initiate one or more adverse outcome pathways through a molecular initiating event.</obo:IAO_0000115>
+        <rdfs:label>stressor</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000226 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000226">
+        <obo:IAO_0000115>A biological process.</obo:IAO_0000115>
+        <rdfs:comment>AOPO&apos;s local alias for the Gene Ontology biological process root: it denotes exactly the same processes. It exists so that the key-event-component process slot has an AOPO-namespace range rather than hard-coding GO. Any GO biological process is a biological_process and vice versa.</rdfs:comment>
+        <rdfs:label>biological process</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000227 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000227">
+        <obo:IAO_0000115>A material entity (protein, chemical entity, cell, anatomical structure, cellular component or population) that a key event component references as the entity that changes in the key event.</obo:IAO_0000115>
+        <rdfs:label>biological object</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000229 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000229">
+        <obo:IAO_0000115>A categorical value specification that specifies the direction or kind of change (for example increased, decreased, occurrence, disrupted, functional change) that a biological event represents in its object or process.</obo:IAO_0000115>
+        <rdfs:label>biological action</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000230 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000230">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000244"/>
+        <obo:IAO_0000115>An organism.</obo:IAO_0000115>
+        <rdfs:comment>AOPO&apos;s local alias for the NCBITaxon organism root: it denotes exactly the same organisms. Used as the range of applies_to_taxon. It is not restricted to taxa that an AOP has been declared applicable to — that restriction lives on the applicability statement, not on this class.</rdfs:comment>
+        <rdfs:label>taxonomy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000231 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000231">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100027"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000235"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100075"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000230"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100076"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000241"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100077"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000242"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>An information content entity that records that an adverse outcome pathway, key event or key event relationship applies to a taxon, a sex or a life stage, together with the evidence level for that applicability.</obo:IAO_0000115>
+        <rdfs:label>applicability statement</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000232 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000232">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100027"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000235"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100079"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000224"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>An information content entity that records that a stressor is documented to initiate an adverse outcome pathway or to trigger a key event, together with the evidence level for that association.</obo:IAO_0000115>
+        <rdfs:label>stressor association</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000233 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000233">
+        <obo:IAO_0000115>An information content entity that holds the overall assessment of an adverse outcome pathway: its description, domain of applicability, key event essentiality summary, weight-of-evidence summary, known modulating factors and quantitative considerations.</obo:IAO_0000115>
+        <rdfs:label>overall assessment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000234 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000234">
+        <obo:IAO_0000115>An information content entity that records a web resource outside the AOP knowledge base that an adverse outcome pathway entry links to, with its URL, title and source.</obo:IAO_0000115>
+        <rdfs:label>external link</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000235 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000235">
+        <obo:IAO_0000115>A categorical value specification that specifies the strength of the weight of evidence assigned by AOP developers to a key event relationship, a stressor association or an applicability statement (high, moderate, low, not specified).</obo:IAO_0000115>
+        <rdfs:label>evidence level</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000236 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000236">
+        <obo:IAO_0000115>A categorical value specification that specifies the degree to which the quantitative relationship between an upstream and a downstream key event is understood (high, moderate, low, not specified).</obo:IAO_0000115>
+        <rdfs:label>quantitative understanding level</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000237 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000237">
+        <obo:IAO_0000115>A categorical value specification that specifies whether a key event relationship links two key events that are directly adjacent in an adverse outcome pathway or are separated by intermediate key events.</obo:IAO_0000115>
+        <rdfs:label>adjacency</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000238 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000238">
+        <obo:IAO_0000115>A categorical value specification that specifies the level of biological organisation at which a key event is measured (molecular, cellular, tissue, organ, individual, population).</obo:IAO_0000115>
+        <rdfs:label>biological organization level</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000239 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000239">
+        <obo:IAO_0000115>A categorical value specification that specifies the stage of an adverse outcome pathway in the OECD AOP development programme review process (under development, under review, WPHA/WNT endorsed).</obo:IAO_0000115>
+        <rdfs:label>OECD status</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000240 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000240">
+        <obo:IAO_0000115>A categorical value specification that specifies the licence under which the AOP-Wiki publishes an adverse outcome pathway (all rights reserved, BY-SA, open for adoption).</obo:IAO_0000115>
+        <rdfs:label>wiki license</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000241 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000241">
+        <obo:IAO_0000115>A categorical value specification that specifies the sex or sexes to which an adverse outcome pathway, key event or key event relationship applies.</obo:IAO_0000115>
+        <rdfs:label>sex</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000242 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000242">
+        <obo:IAO_0000115>A categorical value specification that specifies the life stage or developmental period to which an adverse outcome pathway, key event or key event relationship applies.</obo:IAO_0000115>
+        <rdfs:label>life stage</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000243 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000243">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000244"/>
+        <obo:IAO_0000115>A cell.</obo:IAO_0000115>
+        <rdfs:comment>AOPO&apos;s local alias for the Cell Ontology cell root: it denotes exactly the same cells. Used as the range of the key-event cell slot. It is not restricted to cells in which a key event occurs — that restriction lives on the key event, not on this class.</rdfs:comment>
+        <rdfs:label>cell term</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000244 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000244">
+        <obo:IAO_0000115>An anatomical entity.</obo:IAO_0000115>
+        <rdfs:comment>AOPO&apos;s local alias for the UBERON anatomical entity root: it denotes exactly the same entities. Used as the range of the key-event organ slot. It is not restricted to organs or tissues in which a key event occurs — that restriction lives on the key event, not on this class.</rdfs:comment>
+        <rdfs:label>organ term</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000245 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000245">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100027"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000235"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100070"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000237"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100071"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000236"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100078"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000107"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>An information content entity that records, for one key event relationship as used in one adverse outcome pathway, its adjacency, its evidence level and its quantitative understanding level.</obo:IAO_0000115>
+        <rdfs:label>key event relationship assessment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000246 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000246">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000054"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000119"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>A role borne by a material entity (e.g. a chemical) in virtue of which it perturbs a biological target, realized in a molecular initiating event.</obo:IAO_0000115>
+        <rdfs:label>stressor role</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0000247 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000247">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000054"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000061"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>A role assigned to a key event in virtue of its regulatory significance as the terminal, adverse endpoint of an adverse outcome pathway.</obo:IAO_0000115>
+        <rdfs:label>adverse outcome role</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300001 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300001">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000237"/>
+        <rdfs:label>adjacent</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300002 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300002">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000240"/>
+        <rdfs:label>all rights reserved</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300003 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300003">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000241"/>
+        <rdfs:label>asexual</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300004 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300004">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <rdfs:label>biosphere</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300005 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300005">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000240"/>
+        <rdfs:label>BY-SA</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300006 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300006">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <rdfs:label>cellular</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300007 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300007">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <rdfs:label>communities</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300008 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300008">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <rdfs:label>ecosystem</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300009 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300009">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000239"/>
+        <rdfs:label>ESCA approved</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300010 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300010">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000241"/>
+        <rdfs:label>female</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300011 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300011">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000241"/>
+        <rdfs:label>hermaphrodite</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300012 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300012">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000235"/>
+        <oboInOwl:hasRelatedSynonym>high</oboInOwl:hasRelatedSynonym>
+        <rdfs:label>high evidence level</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300013 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300013">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <rdfs:label>individual</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300014 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300014">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000235"/>
+        <oboInOwl:hasRelatedSynonym>low</oboInOwl:hasRelatedSynonym>
+        <rdfs:label>low evidence level</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300015 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300015">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000241"/>
+        <rdfs:label>male</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300016 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300016">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000241"/>
+        <rdfs:label>mixed</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300017 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300017">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000235"/>
+        <oboInOwl:hasRelatedSynonym>moderate</oboInOwl:hasRelatedSynonym>
+        <rdfs:label>moderate evidence level</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300018 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300018">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <rdfs:label>molecular</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300019 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300019">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000237"/>
+        <rdfs:label>non-adjacent</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300020 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300020">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000235"/>
+        <oboInOwl:hasRelatedSynonym>not specified</oboInOwl:hasRelatedSynonym>
+        <rdfs:label>evidence level not specified</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300021 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300021">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000240"/>
+        <rdfs:label>open for adoption</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300022 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300022">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <rdfs:label>organ</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300023 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300023">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <rdfs:label>organ system</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300024 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300024">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <rdfs:label>organelle</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300025 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300025">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <rdfs:label>population</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300026 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300026">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000236"/>
+        <oboInOwl:hasRelatedSynonym>high</oboInOwl:hasRelatedSynonym>
+        <rdfs:label>high quantitative understanding</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300027 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300027">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000236"/>
+        <oboInOwl:hasRelatedSynonym>low</oboInOwl:hasRelatedSynonym>
+        <rdfs:label>low quantitative understanding</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300028 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300028">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000236"/>
+        <oboInOwl:hasRelatedSynonym>moderate</oboInOwl:hasRelatedSynonym>
+        <rdfs:label>moderate quantitative understanding</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300029 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300029">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000236"/>
+        <oboInOwl:hasRelatedSynonym>not specified</oboInOwl:hasRelatedSynonym>
+        <rdfs:label>quantitative understanding not specified</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300030 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300030">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <rdfs:label>species</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300031 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300031">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000241"/>
+        <rdfs:label>third gender</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300032 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300032">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <rdfs:label>tissue</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300033 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300033">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000239"/>
+        <rdfs:label>under development</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300034 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300034">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000239"/>
+        <rdfs:label>under review</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300035 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300035">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000241"/>
+        <rdfs:label>unspecific</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300036 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300036">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000239"/>
+        <rdfs:label>WPHA/WNT endorsed</rdfs:label>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi -->
+

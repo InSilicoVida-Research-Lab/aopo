@@ -2,24 +2,41 @@ id: aopo
 title: Adverse Outcome Pathway Ontology
 description: >-
   An OBO-aligned ontology for adverse outcome pathways (AOPs) in computational
-  toxicology.
-license: https://www.apache.org/licenses/LICENSE-2.0
+  toxicology, built from a BFO-aligned AOP core and a pluggable AOP-Wiki module.
+license: https://creativecommons.org/licenses/by/4.0/
 github_org: InSilicoVida-Research-Lab
-github_repo: AOP-ontology
+repo: aopo
 git_main_branch: main
+namespaces:
+  - http://purl.obolibrary.org/obo/AOPO_
 import_group:
   products:
+    - id: bfo
     - id: ro
+      use_base: true
     - id: iao
+    - id: obi
+      use_base: true
+    - id: go
+      use_base: true
+    - id: cl
+      use_base: true
+    - id: uberon
+      use_base: true
     - id: chebi
-      module_type: filter
-    - id: hp
-      module_type: filter
+      is_large: true
+      mirror_from: http://purl.obolibrary.org/obo/chebi.owl.gz
+    - id: cob
+    - id: ncbitaxon
+      mirror_from: http://purl.obolibrary.org/obo/ncbitaxon/subsets/taxslim.owl
+components:
+  products:
+    - filename: aopo-core.owl
+    - filename: aopo-aopwiki.owl
 release_artefacts:
   - base
   - full
   - simple
-  - obo
 primary_release: full
 export_formats:
   - owl
