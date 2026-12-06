@@ -1,0 +1,153 @@
+# Dated OBO release workflow (same approach as pbpko)
+#
+# Triggered by pushing a commit to main whose message is exactly:
+#   chore(release): YYYY-MM-DD
+# It rebuilds all release files with that version, checks the release metadata,
+# writes a diff against the previous release and a CHANGELOG entry, commits the
+# files, tags vYYYY-MM-DD and publishes a GitHub Release with the files attached.
+
+name: Release
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+env:
+  RELEASE_FILES: >-
+    aopo.owl aopo.obo aopo.json
+    aopo-base.owl aopo-base.obo aopo-base.json
+    aopo-full.owl aopo-full.obo aopo-full.json
+    aopo-simple.owl aopo-simple.obo aopo-simple.json
+    aopo-core.owl aopo-aopwiki.owl
+
+jobs:
+  release:
+    if: startsWith(github.event.head_commit.message, 'chore(release):')
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Parse release version
+        id: version
+        env:
+          MSG: ${{ github.event.head_commit.message }}
+        run: |
+          VERSION=$(printf '%s\n' "$MSG" | head -1 | sed -n 's/^chore(release):[[:space:]]*\(20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]\)[[:space:]]*$/\1/p')
+          if [ -z "$VERSION" ]; then
+            echo "Could not parse release date from commit message: $MSG"
+            exit 1
+          fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "tag=v$VERSION" >> "$GITHUB_OUTPUT"
+          echo "Release version: $VERSION"
+
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Resolve previous release tag
+        id: prev
+        run: |
+          PREV_TAG=$(git tag -l 'v20*' --sort=-version:refname | head -1)
+          echo "tag=${PREV_TAG}" >> "$GITHUB_OUTPUT"
+          echo "Previous tag: ${PREV_TAG:-none}"
+
+      - name: Prepare baseline for release diff
+        run: |
+          mkdir -p src/ontology/tmp
+          PREV_TAG="${{ steps.prev.outputs.tag }}"
+          if [ -n "$PREV_TAG" ] && git cat-file -e "${PREV_TAG}:aopo.owl" 2>/dev/null; then
+            git show "${PREV_TAG}:aopo.owl" > src/ontology/tmp/current-release.owl
+            echo "Baseline from ${PREV_TAG}"
+          elif [ -f aopo.owl ]; then
+            cp aopo.owl src/ontology/tmp/current-release.owl
+            echo "No previous tag; baseline is the committed aopo.owl"
+          else
+            echo '<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>' > src/ontology/tmp/current-release.owl
+            echo "No baseline; release diff compares against an empty ontology"
+          fi
+
+      - name: Build release files
+        run: |
+          docker run --rm -u "$(id -u):$(id -g)" -e HOME=/tmp \
+            -v "${{ github.workspace }}:/work" -w /work/src/ontology \
+            -e ROBOT_JAVA_ARGS=-Xmx6G \
+            obolibrary/odkfull:v1.6.1 \
+            make "VERSION=${{ steps.version.outputs.version }}" prepare_release_fast
+
+      - name: Validate release metadata
+        run: |
+          docker run --rm -u "$(id -u):$(id -g)" -e HOME=/tmp \
+            -v "${{ github.workspace }}:/work" -w /work/src/ontology \
+            -e ROBOT_JAVA_ARGS=-Xmx6G \
+            obolibrary/odkfull:v1.6.1 \
+            make IMP=false PAT=false MIR=false COMP=false "VERSION=${{ steps.version.outputs.version }}" metadata_release_test
+
+      - name: Generate release diff
+        run: |
+          cp aopo.owl src/ontology/aopo.owl
+          docker run --rm -u "$(id -u):$(id -g)" -e HOME=/tmp \
+            -v "${{ github.workspace }}:/work" -w /work/src/ontology \
+            -e ROBOT_JAVA_ARGS=-Xmx6G \
+            obolibrary/odkfull:v1.6.1 \
+            make IMP=false PAT=false MIR=false COMP=false release_diff
+          rm -f src/ontology/aopo.owl
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Update CHANGELOG
+        run: node scripts/generate-changelog.js "${{ steps.version.outputs.version }}" "${{ steps.prev.outputs.tag }}"
+
+      - name: Commit release files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add CHANGELOG.md src/ontology/aopo-edit.owl src/ontology/reports/release-diff.md $RELEASE_FILES
+          if git diff --staged --quiet; then
+            echo "No release changes to commit."
+          else
+            git commit -m "chore: release v${{ steps.version.outputs.version }} artefacts [skip ci]"
+            git push
+          fi
+
+      - name: Create and push tag
+        run: |
+          TAG="${{ steps.version.outputs.tag }}"
+          if git rev-parse "$TAG" >/dev/null 2>&1; then
+            echo "Tag $TAG already exists; skipping tag creation."
+          else
+            git tag -a "$TAG" -m "Release ${{ steps.version.outputs.version }}"
+            git push origin "$TAG"
+          fi
+
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VERSION="${{ steps.version.outputs.version }}"
+          TAG="${{ steps.version.outputs.tag }}"
+          NOTES_FILE=$(mktemp)
+          {
+            echo "## ${VERSION} Release"
+            echo ""
+            awk '/^## \['"${VERSION}"'\]/{flag=1;next}/^## \[/{flag=0}flag' CHANGELOG.md
+            echo ""
+            if [ -f src/ontology/reports/release-diff.md ]; then
+              echo "### Ontology diff (summary)"
+              echo ""
+              head -100 src/ontology/reports/release-diff.md
+              echo ""
+              echo "_Full diff: \`src/ontology/reports/release-diff.md\` in the repository._"
+            fi
+          } > "$NOTES_FILE"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" $RELEASE_FILES --clobber
+          else
+            gh release create "$TAG" --title "${VERSION} Release" --notes-file "$NOTES_FILE" $RELEASE_FILES
+          fi

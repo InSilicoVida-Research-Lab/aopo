@@ -1,0 +1,520 @@
+format-version: 1.2
+data-version: aopo/releases/2026-12-06/aopo-base.owl
+idspace: dc http://purl.org/dc/elements/1.1/ 
+idspace: dcterms http://purl.org/dc/terms/ 
+idspace: oboInOwl http://www.geneontology.org/formats/oboInOwl# 
+ontology: aopo/aopo-base
+property_value: dc:type IAO:8000001
+property_value: dcterms:creator https://orcid.org/0000-0001-8345-1349
+property_value: dcterms:creator https://orcid.org/0000-0002-7685-9140
+property_value: dcterms:creator https://orcid.org/0000-0002-9795-5967
+property_value: dcterms:creator https://orcid.org/0000-0003-0593-2598
+property_value: dcterms:creator https://orcid.org/0000-0003-2230-0840
+property_value: dcterms:creator https://orcid.org/0009-0004-2207-3937
+property_value: dcterms:description "An OBO-aligned ontology for adverse outcome pathways (AOPs) in computational toxicology, built from a BFO-aligned AOP core (AOP-Core) and a pluggable AOP-Wiki module." xsd:string
+property_value: dcterms:license https://creativecommons.org/licenses/by/4.0/
+property_value: dcterms:title "Adverse Outcome Pathway Ontology" xsd:string
+property_value: owl:versionInfo "2026-12-06" xsd:string
+property_value: seeAlso https://github.com/InSilicoVida-Research-Lab/aopo
+property_value: seeAlso https://insilicovida-research-lab.github.io/aopo/
+name: Adverse Outcome Pathway Ontology
+
+[Term]
+id: AOPO:0000061
+name: adverse outcome
+def: "A key event of regulatory significance, at the individual or population level, that constitutes the terminal adverse endpoint of an adverse outcome pathway." []
+is_a: AOPO:0000105 ! key event
+intersection_of: AOPO:0000105 ! key event
+intersection_of: BFO:0000055 AOPO:0000247 ! adverse outcome role
+relationship: BFO:0000055 AOPO:0000247 ! adverse outcome role
+
+[Term]
+id: AOPO:0000062
+name: adverse outcome pathway
+def: "An information content entity that represents the causal sequence of key events linking a molecular initiating event to an adverse outcome, together with the evidence assessment of the linkage, as curated in an AOP knowledge base such as the AOP-Wiki." []
+is_a: IAO:0000030
+relationship: AOPO:0100007 AOPO:0000061 ! has adverse outcome adverse outcome
+relationship: AOPO:0100036 AOPO:0000119 ! has molecular initiating event molecular initiating event
+relationship: AOPO:0100056 AOPO:0000224 ! has stressor stressor
+relationship: AOPO:0100057 AOPO:0000233 ! has overall assessment overall assessment
+relationship: AOPO:0100058 AOPO:0000239 ! has OECD status OECD status
+relationship: AOPO:0100059 AOPO:0000240 ! has wiki license wiki license
+relationship: AOPO:0100060 AOPO:0000234 ! has external link external link
+relationship: AOPO:0100069 AOPO:0000245 ! has key event relationship assessment key event relationship assessment
+relationship: AOPO:0100074 AOPO:0000232 ! has stressor association stressor association
+relationship: BFO:0000051 AOPO:0000107 ! key event relationship
+
+[Term]
+id: AOPO:0000089
+name: weight of evidence
+def: "An information content entity that holds the weight-of-evidence assessment of a key event relationship: its overall rating and the descriptions of biological plausibility, empirical support and uncertainties or inconsistencies." []
+is_a: IAO:0000030
+relationship: AOPO:0100027 AOPO:0000235 ! has evidence evidence level
+
+[Term]
+id: AOPO:0000105
+name: key event
+def: "A biological process representing a measurable change in biological state that is essential to the progression of an adverse outcome pathway." []
+is_a: BFO:0000015
+relationship: AOPO:0100061 AOPO:0000106 ! has biological event key event component
+relationship: AOPO:0100065 AOPO:0000238 ! has biological organization level biological organization level
+relationship: AOPO:0100066 AOPO:0000243 ! has cell term cell term
+relationship: AOPO:0100067 AOPO:0000244 ! has organ term organ term
+relationship: AOPO:0100068 AOPO:0000231 ! has applicability applicability statement
+relationship: AOPO:0100080 AOPO:0000227 ! has object participant biological object
+
+[Term]
+id: AOPO:0000106
+name: key event component
+def: "An information content entity that describes a key event as a (biological process, object, action) triple whose parts are terms drawn from domain ontologies (GO, CL, UBERON, ChEBI, PR). In the AOP-Wiki schema this is the biological-event." []
+synonym: "biological event" RELATED []
+is_a: IAO:0000030
+relationship: AOPO:0100062 AOPO:0000226 ! has process biological process
+relationship: AOPO:0100063 AOPO:0000227 ! has object biological object
+relationship: AOPO:0100064 AOPO:0000229 {cardinality="1"} ! has action biological action
+relationship: AOPO:0100064 AOPO:0000229 ! has action biological action
+
+[Term]
+id: AOPO:0000107
+name: key event relationship
+def: "An information content entity asserting a scientifically supported, directional causal linkage between an upstream key event and a downstream key event, together with the weight of evidence for that linkage." []
+is_a: IAO:0000030
+relationship: AOPO:0000026 AOPO:0000105 ! has downstream key event key event
+relationship: AOPO:0000048 AOPO:0000105 ! has upstream key event key event
+relationship: AOPO:0100068 AOPO:0000231 ! has applicability applicability statement
+relationship: AOPO:0100072 AOPO:0000089 ! has weight of evidence weight of evidence
+relationship: AOPO:0100073 AOPO:0000129 ! has quantitative understanding quantitative understanding
+
+[Term]
+id: AOPO:0000119
+name: molecular initiating event
+def: "The causally upstream-most key event: a molecular-level interaction in which a stressor perturbs a biological target and that starts an adverse outcome pathway." []
+is_a: AOPO:0000105 ! key event
+
+[Term]
+id: AOPO:0000129
+name: quantitative understanding
+def: "An information content entity that holds the quantitative-understanding assessment of a key event relationship: its description, supporting evidence, response-response relationship, time scale and feedforward or feedback loops." []
+is_a: IAO:0000030
+
+[Term]
+id: AOPO:0000224
+name: stressor
+def: "An information content entity that describes an agent, typically a chemical or a defined mixture, documented to initiate one or more adverse outcome pathways through a molecular initiating event." []
+is_a: IAO:0000030
+relationship: AOPO:0100021 CHEBI:24431 ! has chemical entity
+
+[Term]
+id: AOPO:0000226
+name: biological process
+def: "A biological process." []
+comment: AOPO's local alias for the Gene Ontology biological process root: it denotes exactly the same processes. It exists so that the key-event-component process slot has an AOPO-namespace range rather than hard-coding GO. Any GO biological process is a biological_process and vice versa.
+is_a: BFO:0000015
+equivalent_to: GO:0008150
+
+[Term]
+id: AOPO:0000227
+name: biological object
+def: "A material entity (protein, chemical entity, cell, anatomical structure, cellular component or population) that a key event component references as the entity that changes in the key event." []
+is_a: BFO:0000040
+
+[Term]
+id: AOPO:0000229
+name: biological action
+def: "A categorical value specification that specifies the direction or kind of change (for example increased, decreased, occurrence, disrupted, functional change) that a biological event represents in its object or process." []
+is_a: OBI:0001930
+
+[Term]
+id: AOPO:0000230
+name: taxonomy
+def: "An organism." []
+comment: AOPO's local alias for the NCBITaxon organism root: it denotes exactly the same organisms. Used as the range of applies_to_taxon. It is not restricted to taxa that an AOP has been declared applicable to — that restriction lives on the applicability statement, not on this class.
+is_a: COB:0000022
+equivalent_to: NCBITaxon:1
+
+[Term]
+id: AOPO:0000231
+name: applicability statement
+def: "An information content entity that records that an adverse outcome pathway, key event or key event relationship applies to a taxon, a sex or a life stage, together with the evidence level for that applicability." []
+is_a: IAO:0000030
+relationship: AOPO:0100027 AOPO:0000235 ! has evidence evidence level
+relationship: AOPO:0100075 AOPO:0000230 ! applies to taxon taxonomy
+relationship: AOPO:0100076 AOPO:0000241 ! applies to sex sex
+relationship: AOPO:0100077 AOPO:0000242 ! applies to life stage life stage
+
+[Term]
+id: AOPO:0000232
+name: stressor association
+def: "An information content entity that records that a stressor is documented to initiate an adverse outcome pathway or to trigger a key event, together with the evidence level for that association." []
+is_a: IAO:0000030
+relationship: AOPO:0100027 AOPO:0000235 ! has evidence evidence level
+relationship: AOPO:0100079 AOPO:0000224 ! associates stressor stressor
+
+[Term]
+id: AOPO:0000233
+name: overall assessment
+def: "An information content entity that holds the overall assessment of an adverse outcome pathway: its description, domain of applicability, key event essentiality summary, weight-of-evidence summary, known modulating factors and quantitative considerations." []
+is_a: IAO:0000030
+
+[Term]
+id: AOPO:0000234
+name: external link
+def: "An information content entity that records a web resource outside the AOP knowledge base that an adverse outcome pathway entry links to, with its URL, title and source." []
+is_a: IAO:0000030
+
+[Term]
+id: AOPO:0000235
+name: evidence level
+def: "A categorical value specification that specifies the strength of the weight of evidence assigned by AOP developers to a key event relationship, a stressor association or an applicability statement (high, moderate, low, not specified)." []
+is_a: OBI:0001930
+
+[Term]
+id: AOPO:0000236
+name: quantitative understanding level
+def: "A categorical value specification that specifies the degree to which the quantitative relationship between an upstream and a downstream key event is understood (high, moderate, low, not specified)." []
+is_a: OBI:0001930
+
+[Term]
+id: AOPO:0000237
+name: adjacency
+def: "A categorical value specification that specifies whether a key event relationship links two key events that are directly adjacent in an adverse outcome pathway or are separated by intermediate key events." []
+is_a: OBI:0001930
+
+[Term]
+id: AOPO:0000238
+name: biological organization level
+def: "A categorical value specification that specifies the level of biological organisation at which a key event is measured (molecular, cellular, tissue, organ, individual, population)." []
+is_a: OBI:0001930
+
+[Term]
+id: AOPO:0000239
+name: OECD status
+def: "A categorical value specification that specifies the stage of an adverse outcome pathway in the OECD AOP development programme review process (under development, under review, WPHA/WNT endorsed)." []
+is_a: OBI:0001930
+
+[Term]
+id: AOPO:0000240
+name: wiki license
+def: "A categorical value specification that specifies the licence under which the AOP-Wiki publishes an adverse outcome pathway (all rights reserved, BY-SA, open for adoption)." []
+is_a: OBI:0001930
+
+[Term]
+id: AOPO:0000241
+name: sex
+def: "A categorical value specification that specifies the sex or sexes to which an adverse outcome pathway, key event or key event relationship applies." []
+is_a: OBI:0001930
+
+[Term]
+id: AOPO:0000242
+name: life stage
+def: "A categorical value specification that specifies the life stage or developmental period to which an adverse outcome pathway, key event or key event relationship applies." []
+is_a: OBI:0001930
+
+[Term]
+id: AOPO:0000243
+name: cell term
+def: "A cell." []
+comment: AOPO's local alias for the Cell Ontology cell root: it denotes exactly the same cells. Used as the range of the key-event cell slot. It is not restricted to cells in which a key event occurs — that restriction lives on the key event, not on this class.
+is_a: UBERON:0000061
+equivalent_to: CL:0000000
+
+[Term]
+id: AOPO:0000244
+name: organ term
+def: "An anatomical entity." []
+comment: AOPO's local alias for the UBERON anatomical entity root: it denotes exactly the same entities. Used as the range of the key-event organ slot. It is not restricted to organs or tissues in which a key event occurs — that restriction lives on the key event, not on this class.
+is_a: BFO:0000004
+equivalent_to: UBERON:0001062
+
+[Term]
+id: AOPO:0000245
+name: key event relationship assessment
+def: "An information content entity that records, for one key event relationship as used in one adverse outcome pathway, its adjacency, its evidence level and its quantitative understanding level." []
+is_a: IAO:0000030
+relationship: AOPO:0100027 AOPO:0000235 ! has evidence evidence level
+relationship: AOPO:0100070 AOPO:0000237 ! has adjacency adjacency
+relationship: AOPO:0100071 AOPO:0000236 ! has quantitative understanding level quantitative understanding level
+relationship: AOPO:0100078 AOPO:0000107 ! assesses key event relationship key event relationship
+
+[Term]
+id: AOPO:0000246
+name: stressor role
+def: "A role borne by a material entity (e.g. a chemical) in virtue of which it perturbs a biological target, realized in a molecular initiating event." []
+is_a: BFO:0000023
+relationship: BFO:0000054 AOPO:0000119 ! molecular initiating event
+relationship: RO:0000052 BFO:0000040
+
+[Term]
+id: AOPO:0000247
+name: adverse outcome role
+def: "A role assigned to a key event in virtue of its regulatory significance as the terminal, adverse endpoint of an adverse outcome pathway." []
+is_a: BFO:0000023
+relationship: BFO:0000054 AOPO:0000061 ! adverse outcome
+relationship: RO:0000052 BFO:0000040
+
+[Typedef]
+id: AOPO:0000026
+name: has downstream key event
+def: "A relation between a key event relationship and the key event at its downstream end." []
+domain: AOPO:0000107 ! key event relationship
+range: AOPO:0000105 ! key event
+is_a: IAO:0000136
+
+[Typedef]
+id: AOPO:0000048
+name: has upstream key event
+def: "A relation between a key event relationship and the key event at its upstream end." []
+comment: Referent processes: upstream KE causally upstream of (RO:0002411) downstream KE.
+domain: AOPO:0000107 ! key event relationship
+range: AOPO:0000105 ! key event
+is_a: IAO:0000136
+
+[Typedef]
+id: AOPO:0100007
+name: has adverse outcome
+def: "A relation between an adverse outcome pathway and the key event that is its adverse outcome." []
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000061 ! adverse outcome
+is_a: AOPO:0100031 ! has key event
+
+[Typedef]
+id: AOPO:0100021
+name: has chemical entity
+def: "A relation between a stressor and a chemical that the stressor record is about." []
+comment: Specialised to IAO denotes: the stressor record denotes a particular chemical.
+domain: AOPO:0000224 ! stressor
+range: CHEBI:24431
+is_a: IAO:0000219
+
+[Typedef]
+id: AOPO:0100027
+name: has evidence
+def: "A relation between an assessed item (a key event relationship assessment, a stressor association or an applicability statement) and its evidence level." []
+range: AOPO:0000235 ! evidence level
+is_a: BFO:0000051
+
+[Typedef]
+id: AOPO:0100031
+name: has key event
+def: "A relation between an adverse outcome pathway and a key event that is part of it." []
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000105 ! key event
+is_a: IAO:0000136
+
+[Typedef]
+id: AOPO:0100032
+name: has key event relationship
+def: "A relation between an adverse outcome pathway and a key event relationship that is part of it." []
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000107 ! key event relationship
+is_a: BFO:0000051
+
+[Typedef]
+id: AOPO:0100036
+name: has molecular initiating event
+def: "A relation between an adverse outcome pathway and the key event that is its molecular initiating event." []
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000119 ! molecular initiating event
+is_a: AOPO:0100031 ! has key event
+
+[Typedef]
+id: AOPO:0100056
+name: has stressor
+def: "A relation between an adverse outcome pathway and a stressor documented to initiate it." []
+comment: Specialised to IAO mentions: the AOP references but is not primarily about the stressor record.
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000224 ! stressor
+is_a: IAO:0000142
+
+[Typedef]
+id: AOPO:0100057
+name: has overall assessment
+def: "A relation between an adverse outcome pathway and its overall assessment." []
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000233 ! overall assessment
+is_a: BFO:0000051
+
+[Typedef]
+id: AOPO:0100058
+name: has OECD status
+def: "A relation between an adverse outcome pathway and its OECD status." []
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000239 ! OECD status
+is_a: BFO:0000051
+
+[Typedef]
+id: AOPO:0100059
+name: has wiki license
+def: "A relation between an adverse outcome pathway and the licence under which the AOP-Wiki publishes it." []
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000240 ! wiki license
+is_a: BFO:0000051
+
+[Typedef]
+id: AOPO:0100060
+name: has external link
+def: "A relation between an adverse outcome pathway and an external link recorded for it." []
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000234 ! external link
+is_a: BFO:0000051
+
+[Typedef]
+id: AOPO:0100061
+name: has biological event
+def: "A relation between a key event and a biological event that the key event describes." []
+comment: KE (process) to its component descriptor (ICE); inverse of an is-about, so not a has_part.
+domain: AOPO:0000105 ! key event
+range: AOPO:0000106 ! key event component
+
+[Typedef]
+id: AOPO:0100062
+name: has process
+def: "A relation between a biological event and the biological process that changes in it." []
+domain: AOPO:0000106 ! key event component
+range: AOPO:0000226 ! biological process
+is_a: IAO:0000136
+
+[Typedef]
+id: AOPO:0100063
+name: has object
+def: "A relation between a biological event and the biological object that changes in it." []
+comment: Descriptor-level reference (the component is about the object term). The reality-layer relation is has_object_participant (RO:0000057) on the key-event process.
+domain: AOPO:0000106 ! key event component
+range: AOPO:0000227 ! biological object
+is_a: IAO:0000136
+
+[Typedef]
+id: AOPO:0100064
+name: has action
+def: "A relation between a biological event and the biological action that specifies the direction or kind of change it represents." []
+comment: Records the direction/kind of change; not aboutness. Reality-layer counterpart: RO:0002304 / RO:0002305 (causally upstream of, positive/negative effect) on the KER, or a PATO quality of the key-event process.
+domain: AOPO:0000106 ! key event component
+range: AOPO:0000229 ! biological action
+
+[Typedef]
+id: AOPO:0100065
+name: has biological organization level
+def: "A relation between a key event and the biological organisation level at which it is measured." []
+comment: KE (process) to the organisation level at which it is measured; metadata, left unrefined.
+domain: AOPO:0000105 ! key event
+range: AOPO:0000238 ! biological organization level
+
+[Typedef]
+id: AOPO:0100066
+name: has cell term
+def: "A relation between a key event and the cell type in which the described change occurs." []
+domain: AOPO:0000105 ! key event
+range: AOPO:0000243 ! cell term
+is_a: BFO:0000066
+
+[Typedef]
+id: AOPO:0100067
+name: has organ term
+def: "A relation between a key event and the organ or tissue in which the described change occurs." []
+domain: AOPO:0000105 ! key event
+range: AOPO:0000244 ! organ term
+is_a: BFO:0000066
+
+[Typedef]
+id: AOPO:0100068
+name: has applicability
+def: "A relation between an adverse outcome pathway, key event or key event relationship and an applicability statement about it." []
+comment: Subject is described by the applicability statement (inverse of is-about); mixed ICE/process domain, left unrefined.
+range: AOPO:0000231 ! applicability statement
+
+[Typedef]
+id: AOPO:0100069
+name: has key event relationship assessment
+def: "A relation between an adverse outcome pathway and an assessment of one of its key event relationships." []
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000245 ! key event relationship assessment
+is_a: BFO:0000051
+
+[Typedef]
+id: AOPO:0100070
+name: has adjacency
+def: "A relation between a key event relationship assessment and the adjacency value it records." []
+domain: AOPO:0000245 ! key event relationship assessment
+range: AOPO:0000237 ! adjacency
+is_a: BFO:0000051
+
+[Typedef]
+id: AOPO:0100071
+name: has quantitative understanding level
+def: "A relation between a key event relationship assessment and the quantitative understanding level it records." []
+domain: AOPO:0000245 ! key event relationship assessment
+range: AOPO:0000236 ! quantitative understanding level
+is_a: BFO:0000051
+
+[Typedef]
+id: AOPO:0100072
+name: has weight of evidence
+def: "A relation between a key event relationship and its weight-of-evidence assessment." []
+domain: AOPO:0000107 ! key event relationship
+range: AOPO:0000089 ! weight of evidence
+is_a: BFO:0000051
+
+[Typedef]
+id: AOPO:0100073
+name: has quantitative understanding
+def: "A relation between a key event relationship and its quantitative-understanding assessment." []
+domain: AOPO:0000107 ! key event relationship
+range: AOPO:0000129 ! quantitative understanding
+is_a: BFO:0000051
+
+[Typedef]
+id: AOPO:0100074
+name: has stressor association
+def: "A relation between an adverse outcome pathway or key event and a stressor association that records one of its stressors with evidence." []
+comment: Subject is recorded by the stressor association; mixed ICE/process domain, left unrefined.
+range: AOPO:0000232 ! stressor association
+
+[Typedef]
+id: AOPO:0100075
+name: applies to taxon
+comment: NEW ID. Reality layer: in taxon (RO:0002162).
+domain: AOPO:0000231 ! applicability statement
+range: AOPO:0000230 ! taxonomy
+is_a: IAO:0000136
+
+[Typedef]
+id: AOPO:0100076
+name: applies to sex
+comment: NEW ID.
+domain: AOPO:0000231 ! applicability statement
+range: AOPO:0000241 ! sex
+is_a: IAO:0000136
+
+[Typedef]
+id: AOPO:0100077
+name: applies to life stage
+comment: NEW ID.
+domain: AOPO:0000231 ! applicability statement
+range: AOPO:0000242 ! life stage
+is_a: IAO:0000136
+
+[Typedef]
+id: AOPO:0100078
+name: assesses key event relationship
+comment: NEW ID.
+domain: AOPO:0000245 ! key event relationship assessment
+range: AOPO:0000107 ! key event relationship
+is_a: IAO:0000136
+
+[Typedef]
+id: AOPO:0100079
+name: associates stressor
+comment: NEW ID.
+domain: AOPO:0000232 ! stressor association
+range: AOPO:0000224 ! stressor
+is_a: IAO:0000136
+
+[Typedef]
+id: AOPO:0100080
+name: has object participant
+def: "A relation between a key event and the biological object that participates in the change it represents." []
+comment: Reality-layer complement to has_object: the key-event process has the biological object as a participant.
+domain: AOPO:0000105 ! key event
+range: AOPO:0000227 ! biological object
+is_a: RO:0000057
+

@@ -1,0 +1,3461 @@
+format-version: 1.2
+data-version: aopo/releases/2026-12-06/aopo-full.owl
+idspace: dc http://purl.org/dc/elements/1.1/ 
+idspace: dcterms http://purl.org/dc/terms/ 
+idspace: oboInOwl http://www.geneontology.org/formats/oboInOwl# 
+idspace: swrl http://www.w3.org/2003/11/swrl# 
+idspace: swrlb http://www.w3.org/2003/11/swrlb# 
+ontology: aopo/aopo-full
+property_value: dcterms:creator https://orcid.org/0000-0001-8345-1349
+property_value: dcterms:creator https://orcid.org/0000-0002-7685-9140
+property_value: dcterms:creator https://orcid.org/0000-0002-9795-5967
+property_value: dcterms:creator https://orcid.org/0000-0003-0593-2598
+property_value: dcterms:creator https://orcid.org/0000-0003-2230-0840
+property_value: dcterms:creator https://orcid.org/0009-0004-2207-3937
+property_value: dcterms:description "An OBO-aligned ontology for adverse outcome pathways (AOPs) in computational toxicology, built from a BFO-aligned AOP core (AOP-Core) and a pluggable AOP-Wiki module." xsd:string
+property_value: dcterms:license https://creativecommons.org/licenses/by/4.0/
+property_value: dcterms:title "Adverse Outcome Pathway Ontology" xsd:string
+property_value: owl:versionInfo "2026-12-06" xsd:string
+property_value: seeAlso https://github.com/InSilicoVida-Research-Lab/aopo
+property_value: seeAlso https://insilicovida-research-lab.github.io/aopo/
+name: Adverse Outcome Pathway Ontology
+
+[Term]
+id: AOPO:0000061
+name: adverse outcome
+def: "A key event of regulatory significance, at the individual or population level, that constitutes the terminal adverse endpoint of an adverse outcome pathway." []
+is_a: AOPO:0000105 ! key event
+intersection_of: AOPO:0000105 ! key event
+intersection_of: BFO:0000055 AOPO:0000247 ! realizes adverse outcome role
+relationship: BFO:0000055 AOPO:0000247 ! realizes adverse outcome role
+
+[Term]
+id: AOPO:0000062
+name: adverse outcome pathway
+def: "An information content entity that represents the causal sequence of key events linking a molecular initiating event to an adverse outcome, together with the evidence assessment of the linkage, as curated in an AOP knowledge base such as the AOP-Wiki." []
+is_a: IAO:0000030 ! information content entity
+relationship: AOPO:0100007 AOPO:0000061 ! has adverse outcome adverse outcome
+relationship: AOPO:0100036 AOPO:0000119 ! has molecular initiating event molecular initiating event
+relationship: AOPO:0100056 AOPO:0000224 ! has stressor stressor
+relationship: AOPO:0100057 AOPO:0000233 ! has overall assessment overall assessment
+relationship: AOPO:0100058 AOPO:0000239 ! has OECD status OECD status
+relationship: AOPO:0100059 AOPO:0000240 ! has wiki license wiki license
+relationship: AOPO:0100060 AOPO:0000234 ! has external link external link
+relationship: AOPO:0100069 AOPO:0000245 ! has key event relationship assessment key event relationship assessment
+relationship: AOPO:0100074 AOPO:0000232 ! has stressor association stressor association
+relationship: BFO:0000051 AOPO:0000107 ! has part key event relationship
+
+[Term]
+id: AOPO:0000089
+name: weight of evidence
+def: "An information content entity that holds the weight-of-evidence assessment of a key event relationship: its overall rating and the descriptions of biological plausibility, empirical support and uncertainties or inconsistencies." []
+is_a: IAO:0000030 ! information content entity
+relationship: AOPO:0100027 AOPO:0000235 ! has evidence evidence level
+
+[Term]
+id: AOPO:0000105
+name: key event
+def: "A biological process representing a measurable change in biological state that is essential to the progression of an adverse outcome pathway." []
+is_a: BFO:0000015 ! process
+relationship: AOPO:0100061 AOPO:0000106 ! has biological event key event component
+relationship: AOPO:0100065 AOPO:0000238 ! has biological organization level biological organization level
+relationship: AOPO:0100066 AOPO:0000243 ! has cell term cell term
+relationship: AOPO:0100067 AOPO:0000244 ! has organ term organ term
+relationship: AOPO:0100068 AOPO:0000231 ! has applicability applicability statement
+relationship: AOPO:0100080 AOPO:0000227 ! has object participant biological object
+
+[Term]
+id: AOPO:0000106
+name: key event component
+def: "An information content entity that describes a key event as a (biological process, object, action) triple whose parts are terms drawn from domain ontologies (GO, CL, UBERON, ChEBI, PR). In the AOP-Wiki schema this is the biological-event." []
+synonym: "biological event" RELATED []
+is_a: IAO:0000030 ! information content entity
+relationship: AOPO:0100062 AOPO:0000226 ! has process biological process
+relationship: AOPO:0100063 AOPO:0000227 ! has object biological object
+relationship: AOPO:0100064 AOPO:0000229 ! has action biological action
+relationship: AOPO:0100064 AOPO:0000229 {cardinality="1"} ! has action biological action
+
+[Term]
+id: AOPO:0000107
+name: key event relationship
+def: "An information content entity asserting a scientifically supported, directional causal linkage between an upstream key event and a downstream key event, together with the weight of evidence for that linkage." []
+is_a: IAO:0000030 ! information content entity
+relationship: AOPO:0000026 AOPO:0000105 ! has downstream key event key event
+relationship: AOPO:0000048 AOPO:0000105 ! has upstream key event key event
+relationship: AOPO:0100068 AOPO:0000231 ! has applicability applicability statement
+relationship: AOPO:0100072 AOPO:0000089 ! has weight of evidence weight of evidence
+relationship: AOPO:0100073 AOPO:0000129 ! has quantitative understanding quantitative understanding
+
+[Term]
+id: AOPO:0000119
+name: molecular initiating event
+def: "The causally upstream-most key event: a molecular-level interaction in which a stressor perturbs a biological target and that starts an adverse outcome pathway." []
+is_a: AOPO:0000105 ! key event
+
+[Term]
+id: AOPO:0000129
+name: quantitative understanding
+def: "An information content entity that holds the quantitative-understanding assessment of a key event relationship: its description, supporting evidence, response-response relationship, time scale and feedforward or feedback loops." []
+is_a: IAO:0000030 ! information content entity
+
+[Term]
+id: AOPO:0000224
+name: stressor
+def: "An information content entity that describes an agent, typically a chemical or a defined mixture, documented to initiate one or more adverse outcome pathways through a molecular initiating event." []
+is_a: IAO:0000030 ! information content entity
+relationship: AOPO:0100021 CHEBI:24431 ! has chemical entity chemical entity
+
+[Term]
+id: AOPO:0000226
+name: biological process
+def: "A biological process." []
+comment: AOPO's local alias for the Gene Ontology biological process root: it denotes exactly the same processes. It exists so that the key-event-component process slot has an AOPO-namespace range rather than hard-coding GO. Any GO biological process is a biological_process and vice versa.
+is_a: BFO:0000015 ! process
+equivalent_to: GO:0008150 ! biological_process
+
+[Term]
+id: AOPO:0000227
+name: biological object
+def: "A material entity (protein, chemical entity, cell, anatomical structure, cellular component or population) that a key event component references as the entity that changes in the key event." []
+is_a: BFO:0000040 ! material entity
+
+[Term]
+id: AOPO:0000229
+name: biological action
+def: "A categorical value specification that specifies the direction or kind of change (for example increased, decreased, occurrence, disrupted, functional change) that a biological event represents in its object or process." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: AOPO:0000230
+name: taxonomy
+def: "An organism." []
+comment: AOPO's local alias for the NCBITaxon organism root: it denotes exactly the same organisms. Used as the range of applies_to_taxon. It is not restricted to taxa that an AOP has been declared applicable to — that restriction lives on the applicability statement, not on this class.
+is_a: COB:0000022 ! organism
+equivalent_to: NCBITaxon:1 ! root
+
+[Term]
+id: AOPO:0000231
+name: applicability statement
+def: "An information content entity that records that an adverse outcome pathway, key event or key event relationship applies to a taxon, a sex or a life stage, together with the evidence level for that applicability." []
+is_a: IAO:0000030 ! information content entity
+relationship: AOPO:0100027 AOPO:0000235 ! has evidence evidence level
+relationship: AOPO:0100075 AOPO:0000230 ! applies to taxon taxonomy
+relationship: AOPO:0100076 AOPO:0000241 ! applies to sex sex
+relationship: AOPO:0100077 AOPO:0000242 ! applies to life stage life stage
+
+[Term]
+id: AOPO:0000232
+name: stressor association
+def: "An information content entity that records that a stressor is documented to initiate an adverse outcome pathway or to trigger a key event, together with the evidence level for that association." []
+is_a: IAO:0000030 ! information content entity
+relationship: AOPO:0100027 AOPO:0000235 ! has evidence evidence level
+relationship: AOPO:0100079 AOPO:0000224 ! associates stressor stressor
+
+[Term]
+id: AOPO:0000233
+name: overall assessment
+def: "An information content entity that holds the overall assessment of an adverse outcome pathway: its description, domain of applicability, key event essentiality summary, weight-of-evidence summary, known modulating factors and quantitative considerations." []
+is_a: IAO:0000030 ! information content entity
+
+[Term]
+id: AOPO:0000234
+name: external link
+def: "An information content entity that records a web resource outside the AOP knowledge base that an adverse outcome pathway entry links to, with its URL, title and source." []
+is_a: IAO:0000030 ! information content entity
+
+[Term]
+id: AOPO:0000235
+name: evidence level
+def: "A categorical value specification that specifies the strength of the weight of evidence assigned by AOP developers to a key event relationship, a stressor association or an applicability statement (high, moderate, low, not specified)." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: AOPO:0000236
+name: quantitative understanding level
+def: "A categorical value specification that specifies the degree to which the quantitative relationship between an upstream and a downstream key event is understood (high, moderate, low, not specified)." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: AOPO:0000237
+name: adjacency
+def: "A categorical value specification that specifies whether a key event relationship links two key events that are directly adjacent in an adverse outcome pathway or are separated by intermediate key events." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: AOPO:0000238
+name: biological organization level
+def: "A categorical value specification that specifies the level of biological organisation at which a key event is measured (molecular, cellular, tissue, organ, individual, population)." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: AOPO:0000239
+name: OECD status
+def: "A categorical value specification that specifies the stage of an adverse outcome pathway in the OECD AOP development programme review process (under development, under review, WPHA/WNT endorsed)." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: AOPO:0000240
+name: wiki license
+def: "A categorical value specification that specifies the licence under which the AOP-Wiki publishes an adverse outcome pathway (all rights reserved, BY-SA, open for adoption)." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: AOPO:0000241
+name: sex
+def: "A categorical value specification that specifies the sex or sexes to which an adverse outcome pathway, key event or key event relationship applies." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: AOPO:0000242
+name: life stage
+def: "A categorical value specification that specifies the life stage or developmental period to which an adverse outcome pathway, key event or key event relationship applies." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: AOPO:0000243
+name: cell term
+def: "A cell." []
+comment: AOPO's local alias for the Cell Ontology cell root: it denotes exactly the same cells. Used as the range of the key-event cell slot. It is not restricted to cells in which a key event occurs — that restriction lives on the key event, not on this class.
+is_a: UBERON:0000061 ! anatomical structure
+equivalent_to: CL:0000000 ! cell
+
+[Term]
+id: AOPO:0000244
+name: organ term
+def: "An anatomical entity." []
+comment: AOPO's local alias for the UBERON anatomical entity root: it denotes exactly the same entities. Used as the range of the key-event organ slot. It is not restricted to organs or tissues in which a key event occurs — that restriction lives on the key event, not on this class.
+is_a: BFO:0000004 ! independent continuant
+equivalent_to: UBERON:0001062 ! anatomical entity
+
+[Term]
+id: AOPO:0000245
+name: key event relationship assessment
+def: "An information content entity that records, for one key event relationship as used in one adverse outcome pathway, its adjacency, its evidence level and its quantitative understanding level." []
+is_a: IAO:0000030 ! information content entity
+relationship: AOPO:0100027 AOPO:0000235 ! has evidence evidence level
+relationship: AOPO:0100070 AOPO:0000237 ! has adjacency adjacency
+relationship: AOPO:0100071 AOPO:0000236 ! has quantitative understanding level quantitative understanding level
+relationship: AOPO:0100078 AOPO:0000107 ! assesses key event relationship key event relationship
+
+[Term]
+id: AOPO:0000246
+name: stressor role
+def: "A role borne by a material entity (e.g. a chemical) in virtue of which it perturbs a biological target, realized in a molecular initiating event." []
+is_a: BFO:0000023 ! role
+relationship: BFO:0000054 AOPO:0000119 ! realized in molecular initiating event
+relationship: RO:0000052 BFO:0000040 ! characteristic of material entity
+
+[Term]
+id: AOPO:0000247
+name: adverse outcome role
+def: "A role assigned to a key event in virtue of its regulatory significance as the terminal, adverse endpoint of an adverse outcome pathway." []
+is_a: BFO:0000023 ! role
+relationship: BFO:0000054 AOPO:0000061 ! realized in adverse outcome
+relationship: RO:0000052 BFO:0000040 ! characteristic of material entity
+
+[Term]
+id: APOLLO_SV:00000008
+name: software development
+def: "A planned process that has specified output a software product and that involves the creation of source code." []
+is_a: COB:0000035 ! completely executed planned process
+
+[Term]
+id: APOLLO_SV:00000796
+name: dataset creating
+def: "A planned process that has a data set as its specified output." []
+is_a: COB:0000035 ! completely executed planned process
+intersection_of: COB:0000035 ! completely executed planned process
+intersection_of: OBI:0000299 IAO:0000100 ! has specified output homogenous data collection
+relationship: OBI:0000299 IAO:0000100 ! has specified output homogenous data collection
+
+[Term]
+id: BFO:0000001
+name: entity
+
+[Term]
+id: BFO:0000002
+name: continuant
+is_a: BFO:0000001 ! entity
+disjoint_from: BFO:0000003 ! occurrent
+relationship: BFO:0000050 BFO:0000002 {all_only="true"} ! part of continuant
+
+[Term]
+id: BFO:0000003
+name: occurrent
+is_a: BFO:0000001 ! entity
+relationship: BFO:0000050 BFO:0000003 {all_only="true"} ! part of occurrent
+
+[Term]
+id: BFO:0000004
+name: independent continuant
+is_a: BFO:0000002 ! continuant
+disjoint_from: BFO:0000020 ! specifically dependent continuant
+disjoint_from: BFO:0000031 ! generically dependent continuant
+relationship: BFO:0000050 BFO:0000004 {all_only="true"} ! part of independent continuant
+
+[Term]
+id: BFO:0000006
+name: spatial region
+is_a: BFO:0000141 ! immaterial entity
+
+[Term]
+id: BFO:0000015
+name: process
+is_a: BFO:0000003 ! occurrent
+
+[Term]
+id: BFO:0000016
+name: disposition
+is_a: BFO:0000017 ! realizable entity
+disjoint_from: BFO:0000023 ! role
+
+[Term]
+id: BFO:0000017
+name: realizable entity
+is_a: BFO:0000020 ! specifically dependent continuant
+is_a: COB:0000502 ! characteristic
+disjoint_from: BFO:0000019 ! quality
+relationship: BFO:0000050 BFO:0000017 {all_only="true"} ! part of realizable entity
+
+[Term]
+id: BFO:0000019
+name: quality
+is_a: BFO:0000020 ! specifically dependent continuant
+relationship: BFO:0000050 BFO:0000019 {all_only="true"} ! part of quality
+
+[Term]
+id: BFO:0000020
+name: specifically dependent continuant
+is_a: BFO:0000002 ! continuant
+disjoint_from: BFO:0000031 ! generically dependent continuant
+relationship: BFO:0000050 BFO:0000020 {all_only="true"} ! part of specifically dependent continuant
+
+[Term]
+id: BFO:0000023
+name: role
+is_a: BFO:0000017 ! realizable entity
+
+[Term]
+id: BFO:0000031
+name: generically dependent continuant
+is_a: BFO:0000002 ! continuant
+relationship: BFO:0000050 BFO:0000031 {all_only="true"} ! part of generically dependent continuant
+
+[Term]
+id: BFO:0000034
+name: function
+is_a: BFO:0000016 ! disposition
+
+[Term]
+id: BFO:0000040
+name: material entity
+is_a: BFO:0000004 ! independent continuant
+disjoint_from: BFO:0000141 ! immaterial entity
+
+[Term]
+id: BFO:0000141
+name: immaterial entity
+is_a: BFO:0000004 ! independent continuant
+
+[Term]
+id: CHEBI:10545
+name: electron
+def: "Elementary particle not affected by the strong force having a spin ½, a negative elementary charge and a rest mass of 0.000548579903(13) u, or 0.51099906(15) MeV." []
+is_a: CHEBI:36338 ! lepton
+
+[Term]
+id: CHEBI:138675
+name: gas molecular entity
+def: "Any main group molecular entity that is gaseous at standard temperature and pressure (STP; 0°C and 100 kPa)." []
+is_a: CHEBI:33579 ! main group molecular entity
+
+[Term]
+id: CHEBI:13941
+name: carbamate
+is_a: CHEBI:37022 ! amino-acid anion
+relationship: RO:0018033 CHEBI:28616 ! is deprotonated form of carbamic acid
+
+[Term]
+id: CHEBI:15339
+name: acceptor
+def: "A molecular entity that can accept an electron, a pair of electrons, an atom or a group from another molecular entity." []
+is_a: CHEBI:51086 ! chemical role
+
+[Term]
+id: CHEBI:15378
+name: hydron
+def: "The general name for the hydrogen nucleus, to be used without regard to the hydrogen nuclear mass (either for hydrogen in its natural abundance or where it is not desired to distinguish between the isotopes)." []
+is_a: CHEBI:25414 ! monoatomic monocation
+is_a: CHEBI:33251 ! monoatomic hydrogen
+is_a: CHEBI:33252 ! atomic nucleus
+is_a: CHEBI:60242 ! monovalent inorganic cation
+
+[Term]
+id: CHEBI:15841
+name: polypeptide
+def: "A peptide containing ten or more amino acid residues." []
+is_a: CHEBI:16670 ! peptide
+is_a: CHEBI:33839 ! macromolecule
+
+[Term]
+id: CHEBI:16134
+name: ammonia
+def: "An azane that consists of a single nitrogen atom covelently bonded to three hydrogen atoms." []
+is_a: CHEBI:138675 ! gas molecular entity
+is_a: CHEBI:35107 ! azane
+is_a: CHEBI:37176 ! mononuclear parent hydride
+relationship: RO:0000087 CHEBI:228364 ! has role NMR chemical shift reference compound
+relationship: RO:0000087 CHEBI:50910 ! has role neurotoxin
+relationship: RO:0000087 CHEBI:59740 ! has role nucleophilic reagent
+relationship: RO:0000087 CHEBI:75771 ! has role mouse metabolite
+relationship: RO:0000087 CHEBI:77941 ! has role EC 3.5.1.4 (amidase) inhibitor
+relationship: RO:0000087 CHEBI:78433 ! has role refrigerant
+relationship: RO:0018033 CHEBI:28938 ! is deprotonated form of ammonium
+relationship: RO:0018034 CHEBI:29337 ! is protonated form of azanide
+
+[Term]
+id: CHEBI:16541
+name: protein polypeptide chain
+def: "A naturally occurring polypeptide synthesized at the ribosome." []
+is_a: CHEBI:15841 ! polypeptide
+relationship: BFO:0000051 CHEBI:33700 ! has part proteinogenic amino-acid residue
+
+[Term]
+id: CHEBI:16670
+name: peptide
+def: "Amide derived from two or more amino carboxylic acid molecules (the same or different) by formation of a covalent bond from the carbonyl carbon of one to the nitrogen atom of another with formal loss of water. The term is usually applied to structures formed from α-amino acids, but it includes those derived from any amino carboxylic acid. X = OH, OR, NH2, NHR, etc." []
+is_a: CHEBI:37622 ! carboxamide
+is_a: CHEBI:50047 ! organic amino compound
+relationship: BFO:0000051 CHEBI:33708 ! has part amino-acid residue
+relationship: RO:0018036 CHEBI:60466 ! is tautomer of peptide zwitterion
+
+[Term]
+id: CHEBI:17891
+name: donor
+def: "A molecular entity that can transfer (\"donate\") an electron, a pair of electrons, an atom or a group to another molecular entity." []
+is_a: CHEBI:51086 ! chemical role
+
+[Term]
+id: CHEBI:22221
+name: acyl group
+def: "An organic group formed by removing one or more hydroxy groups from an oxoacid that has the general structure R<small><sub><em>k</em></sub></small>E(=O)<small><sub><em>l</em></sub></small>(OH)<small><sub><em>m</em></sub></small> (<em>l</em> ≠ 0). Although the term is almost always applied to organic compounds, with carboxylic acid as the oxoacid, acyl groups can in principle be derived from other types of acids such as sulfonic acids or phosphonic acids." []
+is_a: CHEBI:33247 ! organic group
+
+[Term]
+id: CHEBI:22563
+name: anion
+def: "A monoatomic or polyatomic species having one or more elementary charges of the electron." []
+is_a: CHEBI:24870 ! ion
+
+[Term]
+id: CHEBI:22695
+name: base
+def: "A molecular entity having an available pair of electrons capable of forming a covalent bond with a hydron (Brønsted base) or with the vacant orbital of some other molecular entity (Lewis base)." []
+is_a: CHEBI:51086 ! chemical role
+
+[Term]
+id: CHEBI:228364
+name: NMR chemical shift reference compound
+def: "Any compound that produces a peak used as reference frequency in the δ chemical shift scale." []
+is_a: CHEBI:747204 ! reference compound
+
+[Term]
+id: CHEBI:23004
+name: carbamoyl group
+def: "The univalent carboacyl group formed by loss of -OH from the carboxy group of carbamic acid." []
+is_a: CHEBI:27207 ! univalent carboacyl group
+relationship: RO:0018037 CHEBI:28616 ! is substitutent group from carbamic acid
+
+[Term]
+id: CHEBI:23019
+name: carbonyl group
+is_a: CHEBI:51422 ! organodiyl group
+
+[Term]
+id: CHEBI:23357
+name: cofactor
+def: "An organic molecule or ion (usually a metal ion) that is required by an enzyme for its activity. It may be attached either loosely (coenzyme) or tightly (prosthetic group)." []
+is_a: CHEBI:52206 ! biochemical role
+
+[Term]
+id: CHEBI:23367
+name: molecular entity
+def: "Any constitutionally or isotopically distinct atom, molecule, ion, ion pair, radical, radical ion, complex, conformer etc., identifiable as a separately distinguishable entity." []
+is_a: CHEBI:24431 ! chemical entity
+
+[Term]
+id: CHEBI:23888
+name: drug
+def: "Any substance which when absorbed into a living organism may modify one or more of its functions. The term is generally accepted for a substance taken for a therapeutic purpose, but is also commonly used for abused substances." []
+is_a: CHEBI:52217 ! pharmaceutical
+
+[Term]
+id: CHEBI:23906
+name: monoatomic cation
+is_a: CHEBI:24867 ! monoatomic ion
+is_a: CHEBI:36916 ! cation
+
+[Term]
+id: CHEBI:23924
+name: enzyme inhibitor
+def: "A compound or agent that combines with an enzyme in such a manner as to prevent the normal substrate-enzyme combination and the catalytic reaction." []
+is_a: CHEBI:35222 ! inhibitor
+is_a: CHEBI:52206 ! biochemical role
+
+[Term]
+id: CHEBI:24431
+name: chemical entity
+def: "A chemical entity is a physical entity of interest in chemistry including molecular entities, parts thereof, and chemical substances." []
+is_a: BFO:0000040 ! material entity
+
+[Term]
+id: CHEBI:24432
+name: biological role
+def: "A role played by the molecular entity or part thereof within a biological context." []
+is_a: CHEBI:50906 ! role
+
+[Term]
+id: CHEBI:24433
+name: group
+def: "A defined linked collection of atoms or a single atom within a molecular entity." []
+is_a: CHEBI:24431 ! chemical entity
+relationship: BFO:0000051 CHEBI:33250 ! has part atom
+
+[Term]
+id: CHEBI:24636
+name: proton
+def: "Nuclear particle of charge number +1, spin ½ and rest mass of 1.007276470(12) u." []
+is_a: CHEBI:15378 ! hydron
+is_a: CHEBI:33253 ! nucleon
+
+[Term]
+id: CHEBI:24651
+name: hydroxides
+def: "Hydroxides are chemical compounds containing a hydroxy group or salts containing hydroxide (OH<small><sup>−</small></sup>)." []
+is_a: CHEBI:25806 ! oxygen molecular entity
+is_a: CHEBI:33608 ! hydrogen molecular entity
+is_a: CHEBI:37577 ! heteroatomic molecular entity
+relationship: BFO:0000051 CHEBI:43176 ! has part hydroxy group
+
+[Term]
+id: CHEBI:24833
+name: oxoacid
+def: "A compound which contains oxygen, at least one other element, and at least one hydrogen bound to oxygen, and which produces a conjugate base by loss of positive hydrogen ion(s) (hydrons)." []
+is_a: CHEBI:24651 ! hydroxides
+relationship: RO:0000087 CHEBI:39141 ! has role Bronsted acid
+
+[Term]
+id: CHEBI:24834
+name: inorganic anion
+is_a: CHEBI:22563 ! anion
+is_a: CHEBI:36914 ! inorganic ion
+
+[Term]
+id: CHEBI:24835
+name: inorganic molecular entity
+def: "A molecular entity that contains no carbon." []
+is_a: CHEBI:23367 ! molecular entity
+
+[Term]
+id: CHEBI:24867
+name: monoatomic ion
+is_a: CHEBI:24870 ! ion
+is_a: CHEBI:33238 ! monoatomic entity
+
+[Term]
+id: CHEBI:24870
+name: ion
+def: "A molecular entity having a net electric charge." []
+is_a: CHEBI:23367 ! molecular entity
+
+[Term]
+id: CHEBI:25212
+name: metabolite
+def: "Any intermediate or product resulting from metabolism. The term 'metabolite' subsumes the classes commonly known as primary and secondary metabolites." []
+is_a: CHEBI:52206 ! biochemical role
+
+[Term]
+id: CHEBI:25367
+name: molecule
+def: "Any polyatomic entity that is an electrically neutral entity consisting of more than one atom." []
+is_a: CHEBI:36357 ! polyatomic entity
+
+[Term]
+id: CHEBI:25414
+name: monoatomic monocation
+is_a: CHEBI:23906 ! monoatomic cation
+
+[Term]
+id: CHEBI:25555
+name: nitrogen atom
+is_a: CHEBI:25585 ! nonmetal atom
+is_a: CHEBI:33300 ! pnictogen
+relationship: RO:0000087 CHEBI:33937 ! has role macronutrient
+
+[Term]
+id: CHEBI:25585
+name: nonmetal atom
+is_a: CHEBI:33250 ! atom
+
+[Term]
+id: CHEBI:25696
+name: organic anion
+def: "Any organic ion with a net negative charge." []
+is_a: CHEBI:22563 ! anion
+is_a: CHEBI:25699 ! organic ion
+
+[Term]
+id: CHEBI:25697
+name: organic cation
+def: "Any organic ion with a net positive charge." []
+is_a: CHEBI:25699 ! organic ion
+is_a: CHEBI:36916 ! cation
+
+[Term]
+id: CHEBI:25699
+name: organic ion
+is_a: CHEBI:24870 ! ion
+is_a: CHEBI:50860 ! organic molecular entity
+
+[Term]
+id: CHEBI:25741
+name: oxide
+def: "An oxide is a chemical compound of oxygen with other chemical elements." []
+is_a: CHEBI:25806 ! oxygen molecular entity
+is_a: CHEBI:37577 ! heteroatomic molecular entity
+
+[Term]
+id: CHEBI:25805
+name: oxygen atom
+is_a: CHEBI:25585 ! nonmetal atom
+is_a: CHEBI:33303 ! chalcogen
+relationship: RO:0000087 CHEBI:33937 ! has role macronutrient
+
+[Term]
+id: CHEBI:25806
+name: oxygen molecular entity
+is_a: CHEBI:33304 ! chalcogen molecular entity
+relationship: BFO:0000051 CHEBI:25805 ! has part oxygen atom
+
+[Term]
+id: CHEBI:27207
+name: univalent carboacyl group
+def: "A univalent carboacyl group is a group formed by loss of OH from the carboxy group of a carboxylic acid." []
+is_a: CHEBI:37838 ! carboacyl group
+
+[Term]
+id: CHEBI:27369
+name: zwitterion
+def: "A neutral compound having formal unit electrical charges of opposite sign on non-adjacent atoms. Sometimes referred to as inner salts, dipolar ions (a misnomer)." []
+is_a: CHEBI:51151 ! dipolar compound
+
+[Term]
+id: CHEBI:27594
+name: carbon atom
+is_a: CHEBI:25585 ! nonmetal atom
+is_a: CHEBI:33306 ! carbon group element atom
+relationship: RO:0000087 CHEBI:33937 ! has role macronutrient
+relationship: RO:0000087 CHEBI:35469 ! has role antidepressant
+relationship: RO:0000087 CHEBI:35526 ! has role hypoglycemic agent
+relationship: RO:0000087 CHEBI:35610 ! has role antineoplastic agent
+relationship: RO:0000087 CHEBI:35705 ! has role immunosuppressive agent
+relationship: RO:0000087 CHEBI:53784 ! has role antispasmodic drug
+relationship: RO:0000087 CHEBI:65023 ! has role anti-asthmatic agent
+relationship: RO:0000087 CHEBI:67079 ! has role anti-inflammatory agent
+
+[Term]
+id: CHEBI:28616
+name: carbamic acid
+def: "A one-carbon compound that is ammonia in which one of the hydrogens is replaced by a carboxy group. Although carbamic acid derivatives are common, carbamic acid itself has never been synthesised." []
+is_a: CHEBI:35352 ! organonitrogen compound
+is_a: CHEBI:35605 ! carbon oxoacid
+is_a: CHEBI:64708 ! one-carbon compound
+relationship: RO:0000087 CHEBI:76971 ! has role Escherichia coli metabolite
+relationship: RO:0018034 CHEBI:13941 ! is protonated form of carbamate
+
+[Term]
+id: CHEBI:28938
+name: ammonium
+def: "An onium cation obtained by protonation of ammonia." []
+is_a: CHEBI:35106 ! nitrogen hydride
+is_a: CHEBI:50313 ! onium cation
+is_a: CHEBI:60242 ! monovalent inorganic cation
+relationship: RO:0000087 CHEBI:23357 ! has role cofactor
+relationship: RO:0000087 CHEBI:75772 ! has role Saccharomyces cerevisiae metabolite
+relationship: RO:0000087 CHEBI:76971 ! has role Escherichia coli metabolite
+relationship: RO:0000087 CHEBI:77746 ! has role human metabolite
+relationship: RO:0018034 CHEBI:16134 ! is protonated form of ammonia
+
+[Term]
+id: CHEBI:29067
+name: carboxylic acid anion
+def: "The conjugate base formed when the carboxy group of a carboxylic acid is deprotonated." []
+is_a: CHEBI:25696 ! organic anion
+is_a: CHEBI:35406 ! oxoanion
+relationship: RO:0018033 CHEBI:33575 ! is deprotonated form of carboxylic acid
+
+[Term]
+id: CHEBI:29337
+name: azanide
+is_a: CHEBI:35106 ! nitrogen hydride
+is_a: CHEBI:79389 ! monovalent inorganic anion
+relationship: RO:0018033 CHEBI:16134 ! is deprotonated form of ammonia
+relationship: RO:0018034 CHEBI:29340 ! is protonated form of hydridonitrate(2-)
+
+[Term]
+id: CHEBI:29340
+name: hydridonitrate(2-)
+def: "A divalent inorganic anion resulting from the removal of two protons from ammonia." []
+is_a: CHEBI:35106 ! nitrogen hydride
+is_a: CHEBI:79388 ! divalent inorganic anion
+relationship: RO:0018033 CHEBI:29337 ! is deprotonated form of azanide
+
+[Term]
+id: CHEBI:32988
+name: amide
+def: "An amide is a derivative of an oxoacid R<small><sub><em>k</em></sub></small>E(=O)<small><sub><em>l</em></sub></small>(OH)<small><sub><em>m</em></sub></small> (<em>l</em> ≠ 0) in which an acidic hydroxy group has been replaced by an amino or substituted amino group." []
+is_a: CHEBI:51143 ! nitrogen molecular entity
+
+[Term]
+id: CHEBI:33232
+name: application
+def: "Intended use of the molecular entity or part thereof by humans." []
+is_a: CHEBI:50906 ! role
+
+[Term]
+id: CHEBI:33233
+name: fundamental particle
+def: "A particle not known to have substructure." []
+is_a: CHEBI:36342 ! subatomic particle
+
+[Term]
+id: CHEBI:33238
+name: monoatomic entity
+def: "A monoatomic entity is a molecular entity consisting of a single atom." []
+is_a: CHEBI:33259 ! elemental molecular entity
+
+[Term]
+id: CHEBI:33242
+name: inorganic hydride
+is_a: CHEBI:24835 ! inorganic molecular entity
+is_a: CHEBI:33692 ! hydrides
+
+[Term]
+id: CHEBI:33246
+name: inorganic group
+def: "Any substituent group which does not contain carbon." []
+is_a: CHEBI:24433 ! group
+
+[Term]
+id: CHEBI:33247
+name: organic group
+def: "Any substituent group or skeleton containing carbon." []
+is_a: CHEBI:24433 ! group
+relationship: RO:0018033 CHEBI:64769 ! is deprotonated form of organic cationic group
+relationship: RO:0018034 CHEBI:64775 ! is protonated form of organic anionic group
+
+[Term]
+id: CHEBI:33249
+name: organyl group
+def: "Any organic substituent group, regardless of functional type, having one free valence at a carbon atom." []
+is_a: CHEBI:51447 ! organic univalent group
+
+[Term]
+id: CHEBI:33250
+name: atom
+def: "A chemical entity constituting the smallest component of an element having the chemical properties of the element." []
+is_a: CHEBI:24431 ! chemical entity
+relationship: BFO:0000051 CHEBI:33252 ! has part atomic nucleus
+
+[Term]
+id: CHEBI:33251
+name: monoatomic hydrogen
+is_a: CHEBI:33238 ! monoatomic entity
+is_a: CHEBI:33260 ! elemental hydrogen
+
+[Term]
+id: CHEBI:33252
+name: atomic nucleus
+def: "A nucleus is the positively charged central portion of an atom, excluding the orbital electrons." []
+is_a: CHEBI:36347 ! nuclear particle
+relationship: BFO:0000051 CHEBI:24636 ! has part proton
+
+[Term]
+id: CHEBI:33253
+name: nucleon
+def: "Heavy nuclear particle: proton or neutron." []
+is_a: CHEBI:36339 ! baryon
+is_a: CHEBI:36347 ! nuclear particle
+
+[Term]
+id: CHEBI:33256
+name: primary amide
+def: "A derivative of an oxoacid R<small><sub><em>k</em></sub></small>E(=O)<small><sub><em>l</em></sub></small>(OH)<small><sub><em>m</em></sub></small> (<em>l</em> ≠ 0) in which an acidic hydroxy group has been replaced by an amino or substituted amino group." []
+is_a: CHEBI:32988 ! amide
+
+[Term]
+id: CHEBI:33259
+name: elemental molecular entity
+def: "A molecular entity all atoms of which have the same atomic number." []
+is_a: CHEBI:23367 ! molecular entity
+
+[Term]
+id: CHEBI:33260
+name: elemental hydrogen
+is_a: CHEBI:24835 ! inorganic molecular entity
+is_a: CHEBI:33259 ! elemental molecular entity
+is_a: CHEBI:33608 ! hydrogen molecular entity
+
+[Term]
+id: CHEBI:33273
+name: polyatomic anion
+def: "An anion consisting of more than one atom." []
+is_a: CHEBI:22563 ! anion
+is_a: CHEBI:36358 ! polyatomic ion
+
+[Term]
+id: CHEBI:33284
+name: nutrient
+def: "A nutrient is a food component that an organism uses to survive and grow." []
+is_a: CHEBI:78295 ! food component
+
+[Term]
+id: CHEBI:33285
+name: heteroorganic entity
+def: "A heteroorganic entity is an organic molecular entity in which carbon atoms or organic groups are bonded directly to one or more heteroatoms." []
+is_a: CHEBI:50860 ! organic molecular entity
+
+[Term]
+id: CHEBI:33300
+name: pnictogen
+def: "Any p-block element atom that is in group 15 of the periodic table: nitrogen, phosphorus, arsenic, antimony and bismuth." []
+is_a: CHEBI:33560 ! p-block element atom
+
+[Term]
+id: CHEBI:33302
+name: pnictogen molecular entity
+def: "A p-block molecular entity containing any pnictogen." []
+is_a: CHEBI:33675 ! p-block molecular entity
+relationship: BFO:0000051 CHEBI:33300 ! has part pnictogen
+
+[Term]
+id: CHEBI:33303
+name: chalcogen
+def: "Any p-block element belonging to the group 16 family of the periodic table." []
+is_a: CHEBI:33560 ! p-block element atom
+
+[Term]
+id: CHEBI:33304
+name: chalcogen molecular entity
+def: "Any p-block molecular entity containing a chalcogen." []
+is_a: CHEBI:33675 ! p-block molecular entity
+relationship: BFO:0000051 CHEBI:33303 ! has part chalcogen
+
+[Term]
+id: CHEBI:33306
+name: carbon group element atom
+is_a: CHEBI:33560 ! p-block element atom
+
+[Term]
+id: CHEBI:33318
+name: main group element atom
+def: "An atom belonging to one of the main groups (found in the s- and p- blocks) of the periodic table." []
+is_a: CHEBI:33250 ! atom
+
+[Term]
+id: CHEBI:33558
+name: alpha-amino-acid anion
+def: "An amino-acid anion obtained by deprotonation of any α-amino acid." []
+is_a: CHEBI:37022 ! amino-acid anion
+relationship: RO:0018033 CHEBI:33704 ! is deprotonated form of alpha-amino acid
+
+[Term]
+id: CHEBI:33559
+name: s-block element atom
+is_a: CHEBI:33250 ! atom
+
+[Term]
+id: CHEBI:33560
+name: p-block element atom
+def: "Any main group element atom belonging to the p-block of the periodic table." []
+is_a: CHEBI:33318 ! main group element atom
+
+[Term]
+id: CHEBI:33575
+name: carboxylic acid
+def: "A carbon oxoacid acid carrying at least one ‒C(=O)OH group and having the structure RC(=O)OH, where R is any any monovalent functional group. Carboxylic acids are the most common type of organic acid." []
+is_a: CHEBI:35605 ! carbon oxoacid
+is_a: CHEBI:36586 ! carbonyl compound
+is_a: CHEBI:64709 ! organic acid
+relationship: BFO:0000051 CHEBI:46883 ! has part carboxy group
+relationship: RO:0018034 CHEBI:29067 ! is protonated form of carboxylic acid anion
+
+[Term]
+id: CHEBI:33579
+name: main group molecular entity
+def: "A molecular entity containing one or more atoms from any of groups 1, 2, 13, 14, 15, 16, 17, and 18 of the periodic table." []
+is_a: CHEBI:23367 ! molecular entity
+relationship: BFO:0000051 CHEBI:33318 ! has part main group element atom
+
+[Term]
+id: CHEBI:33582
+name: carbon group molecular entity
+is_a: CHEBI:33675 ! p-block molecular entity
+relationship: BFO:0000051 CHEBI:33306 ! has part carbon group element atom
+
+[Term]
+id: CHEBI:33608
+name: hydrogen molecular entity
+is_a: CHEBI:33674 ! s-block molecular entity
+
+[Term]
+id: CHEBI:33674
+name: s-block molecular entity
+def: "An s-block molecular entity is a molecular entity containing one or more atoms of an s-block element." []
+is_a: CHEBI:33579 ! main group molecular entity
+
+[Term]
+id: CHEBI:33675
+name: p-block molecular entity
+def: "A main group molecular entity that contains one or more atoms of a p-block element." []
+is_a: CHEBI:33579 ! main group molecular entity
+relationship: BFO:0000051 CHEBI:33560 ! has part p-block element atom
+
+[Term]
+id: CHEBI:33692
+name: hydrides
+def: "Hydrides are chemical compounds of hydrogen with other chemical elements." []
+is_a: CHEBI:33608 ! hydrogen molecular entity
+is_a: CHEBI:37577 ! heteroatomic molecular entity
+
+[Term]
+id: CHEBI:33694
+name: biomacromolecule
+def: "A macromolecule formed by a living organism." []
+is_a: CHEBI:33839 ! macromolecule
+is_a: CHEBI:50860 ! organic molecular entity
+
+[Term]
+id: CHEBI:33695
+name: information biomacromolecule
+is_a: CHEBI:33694 ! biomacromolecule
+
+[Term]
+id: CHEBI:33700
+name: proteinogenic amino-acid residue
+is_a: CHEBI:33710 ! alpha-amino-acid residue
+
+[Term]
+id: CHEBI:33702
+name: polyatomic cation
+def: "A cation consisting of more than one atom." []
+is_a: CHEBI:36358 ! polyatomic ion
+is_a: CHEBI:36916 ! cation
+
+[Term]
+id: CHEBI:33703
+name: amino-acid cation
+is_a: CHEBI:25697 ! organic cation
+is_a: CHEBI:33702 ! polyatomic cation
+relationship: RO:0018034 CHEBI:33709 ! is protonated form of amino acid
+
+[Term]
+id: CHEBI:33704
+name: alpha-amino acid
+def: "An amino acid in which the amino group is located on the carbon atom at the position α to the carboxy group." []
+is_a: CHEBI:33709 ! amino acid
+relationship: RO:0018033 CHEBI:33719 ! is deprotonated form of alpha-amino-acid cation
+relationship: RO:0018034 CHEBI:33558 ! is protonated form of alpha-amino-acid anion
+relationship: RO:0018036 CHEBI:78608 ! is tautomer of alpha-amino-acid zwitterion
+
+[Term]
+id: CHEBI:33708
+name: amino-acid residue
+def: "When two or more amino acids combine to form a peptide, the elements of water are removed, and what remains of each amino acid is called an amino-acid residue." []
+is_a: CHEBI:33247 ! organic group
+relationship: RO:0018033 CHEBI:58942 ! is deprotonated form of cationic amino-acid residue
+relationship: RO:0018034 CHEBI:64898 ! is protonated form of anionic amino-acid residue
+relationship: RO:0018037 CHEBI:33709 ! is substitutent group from amino acid
+
+[Term]
+id: CHEBI:33709
+name: amino acid
+def: "A carboxylic acid containing one or more amino groups." []
+is_a: CHEBI:33575 ! carboxylic acid
+is_a: CHEBI:50047 ! organic amino compound
+relationship: RO:0018033 CHEBI:33703 ! is deprotonated form of amino-acid cation
+relationship: RO:0018034 CHEBI:37022 ! is protonated form of amino-acid anion
+
+[Term]
+id: CHEBI:33710
+name: alpha-amino-acid residue
+def: "An amino-acid residue derived from an α-amino acid." []
+is_a: CHEBI:33708 ! amino-acid residue
+relationship: RO:0018037 CHEBI:33704 ! is substitutent group from alpha-amino acid
+
+[Term]
+id: CHEBI:33719
+name: alpha-amino-acid cation
+is_a: CHEBI:33703 ! amino-acid cation
+relationship: RO:0018034 CHEBI:33704 ! is protonated form of alpha-amino acid
+
+[Term]
+id: CHEBI:33839
+name: macromolecule
+def: "A macromolecule is a molecule of high relative molecular mass, the structure of which essentially comprises the multiple repetition of units derived, actually or conceptually, from molecules of low relative molecular mass." []
+is_a: CHEBI:36357 ! polyatomic entity
+
+[Term]
+id: CHEBI:33893
+name: reagent
+def: "A substance used in a chemical reaction to detect, measure, examine, or produce other substances." []
+is_a: CHEBI:33232 ! application
+
+[Term]
+id: CHEBI:33937
+name: macronutrient
+def: "Any nutrient required in large quantities by organisms throughout their life in order to orchestrate a range of physiological functions. Macronutrients are usually chemical elements (carbon, hydrogen, nitrogen, oxygen, phosphorus and sulfur) that humans consume in the largest quantities. Calcium, sodium, magnesium and potassium are sometimes included as macronutrients because they are required in relatively large quantities compared with other vitamins and minerals." []
+is_a: CHEBI:33284 ! nutrient
+
+[Term]
+id: CHEBI:35106
+name: nitrogen hydride
+is_a: CHEBI:35881 ! pnictogen hydride
+is_a: CHEBI:51143 ! nitrogen molecular entity
+
+[Term]
+id: CHEBI:35107
+name: azane
+def: "Saturated acyclic nitrogen hydrides having the general formula N<small><sub><em>n</em></sub></small>H<small><sub><em>n</em>+2</sub></small>." []
+is_a: CHEBI:35106 ! nitrogen hydride
+
+[Term]
+id: CHEBI:35222
+name: inhibitor
+def: "A substance that diminishes the rate of a chemical reaction." []
+is_a: CHEBI:24432 ! biological role
+
+[Term]
+id: CHEBI:35238
+name: amino-acid zwitterion
+def: "The zwitterionic form of an amino acid having a negatively charged carboxyl group and a positively charged amino group." []
+is_a: CHEBI:27369 ! zwitterion
+
+[Term]
+id: CHEBI:35352
+name: organonitrogen compound
+def: "Any heteroorganic entity containing at least one carbon-nitrogen bond." []
+is_a: CHEBI:33285 ! heteroorganic entity
+is_a: CHEBI:51143 ! nitrogen molecular entity
+
+[Term]
+id: CHEBI:35406
+name: oxoanion
+def: "An oxoanion is an anion derived from an oxoacid by loss of hydron(s) bound to oxygen." []
+is_a: CHEBI:25741 ! oxide
+is_a: CHEBI:33273 ! polyatomic anion
+
+[Term]
+id: CHEBI:35469
+name: antidepressant
+def: "Antidepressants are mood-stimulating drugs used primarily in the treatment of affective disorders and related conditions." []
+is_a: CHEBI:35471 ! psychotropic drug
+
+[Term]
+id: CHEBI:35470
+name: central nervous system drug
+def: "A class of drugs producing both physiological and psychological effects through a variety of mechanisms involving the central nervous system." []
+is_a: CHEBI:23888 ! drug
+
+[Term]
+id: CHEBI:35471
+name: psychotropic drug
+def: "A loosely defined grouping of drugs that have effects on psychological function." []
+is_a: CHEBI:35470 ! central nervous system drug
+
+[Term]
+id: CHEBI:35526
+name: hypoglycemic agent
+def: "A drug which lowers the blood glucose level." []
+is_a: CHEBI:23888 ! drug
+
+[Term]
+id: CHEBI:35605
+name: carbon oxoacid
+is_a: CHEBI:24833 ! oxoacid
+is_a: CHEBI:36963 ! organooxygen compound
+
+[Term]
+id: CHEBI:35610
+name: antineoplastic agent
+def: "A substance that inhibits or prevents the proliferation of neoplasms." []
+is_a: CHEBI:23888 ! drug
+
+[Term]
+id: CHEBI:35705
+name: immunosuppressive agent
+def: "An agent that suppresses immune function by one of several mechanisms of action. Classical cytotoxic immunosuppressants act by inhibiting DNA synthesis. Others may act through activation of T-cells or by inhibiting the activation of helper cells. In addition, an immunosuppressive agent is a role played by a compound which is exhibited by a capability to diminish the extent and/or voracity of an immune response." []
+is_a: CHEBI:50846 ! immunomodulator
+
+[Term]
+id: CHEBI:35881
+name: pnictogen hydride
+is_a: CHEBI:33242 ! inorganic hydride
+is_a: CHEBI:33302 ! pnictogen molecular entity
+
+[Term]
+id: CHEBI:36080
+name: protein
+def: "A biological macromolecule minimally consisting of one polypeptide chain synthesized at the ribosome." []
+is_a: CHEBI:33695 ! information biomacromolecule
+is_a: PR:000018263 ! amino acid chain
+equivalent_to: PR:000000001 ! protein
+relationship: BFO:0000051 CHEBI:16541 ! has part protein polypeptide chain
+
+[Term]
+id: CHEBI:36338
+name: lepton
+def: "Lepton is a fermion that does not experience the strong force (strong interaction). The term is derived from the Greek λεπτοσ (small, thin)." []
+is_a: CHEBI:33233 ! fundamental particle
+is_a: CHEBI:36340 ! fermion
+
+[Term]
+id: CHEBI:36339
+name: baryon
+def: "Baryon is a fermion that does experience the strong force (strong interaction). The term is derived from the Greek βαρυσ (heavy)." []
+is_a: CHEBI:36340 ! fermion
+is_a: CHEBI:36344 ! hadron
+
+[Term]
+id: CHEBI:36340
+name: fermion
+def: "Particle of half-integer spin quantum number following Fermi-Dirac statistics. Fermions are named after Enrico Fermi." []
+is_a: CHEBI:36342 ! subatomic particle
+
+[Term]
+id: CHEBI:36342
+name: subatomic particle
+def: "A particle smaller than an atom." []
+is_a: BFO:0000040 ! material entity
+disjoint_from: COB:0000011 ! atom
+
+[Term]
+id: CHEBI:36343
+name: composite particle
+def: "A subatomic particle known to have substructure (i.e. consisting of smaller particles)." []
+is_a: CHEBI:36342 ! subatomic particle
+
+[Term]
+id: CHEBI:36344
+name: hadron
+def: "Hadron is a subatomic particle which experiences the strong force." []
+is_a: CHEBI:36343 ! composite particle
+
+[Term]
+id: CHEBI:36347
+name: nuclear particle
+def: "A nucleus or any of its constituents in any of their energy states." []
+is_a: CHEBI:36342 ! subatomic particle
+
+[Term]
+id: CHEBI:36357
+name: polyatomic entity
+def: "Any molecular entity consisting of more than one atom." []
+is_a: CHEBI:23367 ! molecular entity
+relationship: BFO:0000051 CHEBI:24433 ! has part group
+
+[Term]
+id: CHEBI:36358
+name: polyatomic ion
+def: "An ion consisting of more than one atom." []
+is_a: CHEBI:24870 ! ion
+is_a: CHEBI:36357 ! polyatomic entity
+
+[Term]
+id: CHEBI:36586
+name: carbonyl compound
+def: "Any compound containing the carbonyl group, C=O. The term is commonly used in the restricted sense of aldehydes and ketones, although it actually includes carboxylic acids and derivatives." []
+is_a: CHEBI:36587 ! organic oxo compound
+is_a: CHEBI:36963 ! organooxygen compound
+relationship: BFO:0000051 CHEBI:23019 ! has part carbonyl group
+
+[Term]
+id: CHEBI:36587
+name: organic oxo compound
+def: "Organic compounds containing an oxygen atom, =O, doubly bonded to carbon or another element." []
+is_a: CHEBI:72695 ! organic molecule
+relationship: BFO:0000051 CHEBI:46629 ! has part oxo group
+
+[Term]
+id: CHEBI:36914
+name: inorganic ion
+is_a: CHEBI:24835 ! inorganic molecular entity
+is_a: CHEBI:24870 ! ion
+
+[Term]
+id: CHEBI:36915
+name: inorganic cation
+is_a: CHEBI:36914 ! inorganic ion
+is_a: CHEBI:36916 ! cation
+
+[Term]
+id: CHEBI:36916
+name: cation
+def: "A monoatomic or polyatomic species having one or more elementary charges of the proton." []
+is_a: CHEBI:24870 ! ion
+
+[Term]
+id: CHEBI:36962
+name: organochalcogen compound
+def: "An organochalcogen compound is a compound containing at least one carbon-chalcogen bond." []
+is_a: CHEBI:33285 ! heteroorganic entity
+is_a: CHEBI:33304 ! chalcogen molecular entity
+
+[Term]
+id: CHEBI:36963
+name: organooxygen compound
+def: "An organochalcogen compound containing at least one carbon-oxygen bond." []
+is_a: CHEBI:25806 ! oxygen molecular entity
+is_a: CHEBI:36962 ! organochalcogen compound
+
+[Term]
+id: CHEBI:37022
+name: amino-acid anion
+is_a: CHEBI:29067 ! carboxylic acid anion
+is_a: CHEBI:35352 ! organonitrogen compound
+relationship: RO:0018033 CHEBI:33709 ! is deprotonated form of amino acid
+
+[Term]
+id: CHEBI:37176
+name: mononuclear parent hydride
+is_a: CHEBI:33692 ! hydrides
+
+[Term]
+id: CHEBI:37527
+name: acid
+def: "An acid is a molecular entity capable of donating a hydron (Brønsted acid) or capable of forming a covalent bond with an electron pair (Lewis acid)." []
+is_a: CHEBI:51086 ! chemical role
+
+[Term]
+id: CHEBI:37577
+name: heteroatomic molecular entity
+def: "A molecular entity consisting of two or more chemical elements." []
+is_a: CHEBI:36357 ! polyatomic entity
+
+[Term]
+id: CHEBI:37622
+name: carboxamide
+def: "An amide of a carboxylic acid, having the structure RC(=O)NR<small><sub>2</sub></small>. The term is used as a suffix in systematic name formation to denote the ‒C(=O)NH<small><sub>2</sub></small> group including its carbon atom." []
+is_a: CHEBI:33256 ! primary amide
+is_a: CHEBI:35352 ! organonitrogen compound
+is_a: CHEBI:36963 ! organooxygen compound
+relationship: BFO:0000051 CHEBI:23004 ! has part carbamoyl group
+
+[Term]
+id: CHEBI:37838
+name: carboacyl group
+def: "A carboacyl group is a group formed by loss of at least one OH from the carboxy group of a carboxylic acid." []
+is_a: CHEBI:22221 ! acyl group
+relationship: RO:0018037 CHEBI:33575 ! is substitutent group from carboxylic acid
+
+[Term]
+id: CHEBI:39141
+name: Bronsted acid
+def: "A molecular entity capable of donating a hydron to an acceptor (Brønsted base)." []
+is_a: CHEBI:17891 ! donor
+is_a: CHEBI:37527 ! acid
+
+[Term]
+id: CHEBI:39142
+name: Bronsted base
+def: "A molecular entity capable of accepting a hydron from a donor (Brønsted acid)." []
+is_a: CHEBI:15339 ! acceptor
+is_a: CHEBI:22695 ! base
+
+[Term]
+id: CHEBI:39144
+name: Lewis base
+def: "A molecular entity able to provide a pair of electrons and thus capable of forming a covalent bond with an electron-pair acceptor (Lewis acid), thereby producing a Lewis adduct." []
+is_a: CHEBI:17891 ! donor
+is_a: CHEBI:22695 ! base
+
+[Term]
+id: CHEBI:43176
+name: hydroxy group
+is_a: CHEBI:33246 ! inorganic group
+
+[Term]
+id: CHEBI:46629
+name: oxo group
+is_a: CHEBI:33246 ! inorganic group
+
+[Term]
+id: CHEBI:46883
+name: carboxy group
+is_a: CHEBI:33249 ! organyl group
+
+[Term]
+id: CHEBI:49637
+name: hydrogen atom
+is_a: CHEBI:24835 ! inorganic molecular entity
+is_a: CHEBI:25585 ! nonmetal atom
+is_a: CHEBI:33559 ! s-block element atom
+relationship: RO:0000087 CHEBI:33937 ! has role macronutrient
+
+[Term]
+id: CHEBI:50047
+name: organic amino compound
+def: "A compound formally derived from ammonia by replacing one, two or three hydrogen atoms by organyl groups." []
+is_a: CHEBI:35352 ! organonitrogen compound
+relationship: RO:0000087 CHEBI:39142 ! has role Bronsted base
+relationship: RO:0018040 CHEBI:16134 ! has parent hydride ammonia
+
+[Term]
+id: CHEBI:50312
+name: onium compound
+is_a: CHEBI:37577 ! heteroatomic molecular entity
+
+[Term]
+id: CHEBI:50313
+name: onium cation
+def: "Mononuclear cations derived by addition of a hydron to a mononuclear parent hydride of the pnictogen, chalcogen and halogen families." []
+is_a: CHEBI:50312 ! onium compound
+
+[Term]
+id: CHEBI:50846
+name: immunomodulator
+def: "Biologically active substance whose activity affects or plays a role in the functioning of the immune system." []
+is_a: CHEBI:23888 ! drug
+is_a: CHEBI:24432 ! biological role
+
+[Term]
+id: CHEBI:50860
+name: organic molecular entity
+def: "Any molecular entity that contains carbon." []
+is_a: CHEBI:33582 ! carbon group molecular entity
+relationship: BFO:0000051 CHEBI:27594 ! has part carbon atom
+
+[Term]
+id: CHEBI:50906
+name: role
+def: "A role is particular behaviour which a material entity may exhibit." []
+
+[Term]
+id: CHEBI:50910
+name: neurotoxin
+def: "A poison that interferes with the functions of the nervous system." []
+is_a: CHEBI:52209 ! aetiopathogenetic role
+is_a: CHEBI:64909 ! poison
+
+[Term]
+id: CHEBI:51086
+name: chemical role
+def: "A role played by the molecular entity or part thereof within a chemical context." []
+is_a: CHEBI:50906 ! role
+
+[Term]
+id: CHEBI:51143
+name: nitrogen molecular entity
+is_a: CHEBI:33302 ! pnictogen molecular entity
+relationship: BFO:0000051 CHEBI:25555 ! has part nitrogen atom
+
+[Term]
+id: CHEBI:51151
+name: dipolar compound
+def: "An  organic molecule that is electrically neutral carrying a positive and a negative charge in one of its major canonical descriptions. In most dipolar compounds the charges are delocalized; however the term is also applied to species where this is not the case." []
+is_a: CHEBI:72695 ! organic molecule
+
+[Term]
+id: CHEBI:51371
+name: muscle relaxant
+def: "A drug used to produce muscle relaxation (excepting neuromuscular blocking agents). Its primary clinical and therapeutic use is the treatment of muscle spasm and immobility associated with strains, sprains, and injuries of the back and, to a lesser degree, injuries to the neck. Also used for the treatment of a variety of clinical conditions that have in common only the presence of skeletal muscle hyperactivity, for example, the muscle spasms that can occur in multiple sclerosis." []
+is_a: CHEBI:51372 ! neuromuscular agent
+
+[Term]
+id: CHEBI:51372
+name: neuromuscular agent
+def: "A drug used for its actions on skeletal muscle." []
+is_a: CHEBI:23888 ! drug
+
+[Term]
+id: CHEBI:51422
+name: organodiyl group
+def: "Any organic substituent group, regardless of functional type, having two free valences at carbon atom(s)." []
+is_a: CHEBI:51446 ! organic divalent group
+
+[Term]
+id: CHEBI:51446
+name: organic divalent group
+is_a: CHEBI:33247 ! organic group
+
+[Term]
+id: CHEBI:51447
+name: organic univalent group
+is_a: CHEBI:33247 ! organic group
+
+[Term]
+id: CHEBI:52206
+name: biochemical role
+def: "A biological role played by the molecular entity or part thereof within a biochemical context." []
+is_a: CHEBI:24432 ! biological role
+
+[Term]
+id: CHEBI:52209
+name: aetiopathogenetic role
+def: "A role played by the molecular entity or part thereof which causes the development of a pathological process." []
+is_a: CHEBI:24432 ! biological role
+
+[Term]
+id: CHEBI:52211
+name: physiological role
+def: "A biological role relating to the normal mechanisms and their interactions within a living system." []
+is_a: CHEBI:24432 ! biological role
+
+[Term]
+id: CHEBI:52217
+name: pharmaceutical
+def: "Any substance introduced into a living organism with therapeutic or diagnostic purpose." []
+is_a: CHEBI:33232 ! application
+
+[Term]
+id: CHEBI:53784
+name: antispasmodic drug
+def: "A drug that suppresses spasms. These are usually caused by smooth muscle contraction, especially in tubular organs. The effect is to prevent spasms of the stomach, intestine or urinary bladder." []
+is_a: CHEBI:51371 ! muscle relaxant
+
+[Term]
+id: CHEBI:58942
+name: cationic amino-acid residue
+def: "An amino-acid residue protonated on nitrogen." []
+is_a: CHEBI:64769 ! organic cationic group
+relationship: RO:0018034 CHEBI:33708 ! is protonated form of amino-acid residue
+
+[Term]
+id: CHEBI:59740
+name: nucleophilic reagent
+def: "A reagent that forms a bond to its reaction partner (the electrophile) by donating both bonding electrons." []
+is_a: CHEBI:33893 ! reagent
+is_a: CHEBI:39144 ! Lewis base
+
+[Term]
+id: CHEBI:60242
+name: monovalent inorganic cation
+def: "An atom or small molecule with a positive charge that does not contain carbon in covalent linkage, with a valency of one." []
+is_a: CHEBI:36915 ! inorganic cation
+
+[Term]
+id: CHEBI:60466
+name: peptide zwitterion
+def: "Zwitterionic form of any peptide where, in general, the amino terminus is positively charged and the carboxy terminus is negatively charged." []
+is_a: CHEBI:27369 ! zwitterion
+relationship: RO:0018036 CHEBI:16670 ! is tautomer of peptide
+
+[Term]
+id: CHEBI:64708
+name: one-carbon compound
+def: "An organic molecular entity containing a single carbon atom (C<small><sub>1</sub></small>)." []
+is_a: CHEBI:50860 ! organic molecular entity
+
+[Term]
+id: CHEBI:64709
+name: organic acid
+def: "Any organic molecular entity that is acidic and contains carbon in covalent linkage." []
+is_a: CHEBI:50860 ! organic molecular entity
+
+[Term]
+id: CHEBI:64766
+name: cationic group
+def: "A group that carries an overall positive charge." []
+is_a: CHEBI:24433 ! group
+
+[Term]
+id: CHEBI:64767
+name: anionic group
+def: "A group that carries an overall negative charge." []
+is_a: CHEBI:24433 ! group
+
+[Term]
+id: CHEBI:64769
+name: organic cationic group
+def: "A cationic group that contains carbon." []
+is_a: CHEBI:64766 ! cationic group
+relationship: RO:0018034 CHEBI:33247 ! is protonated form of organic group
+
+[Term]
+id: CHEBI:64775
+name: organic anionic group
+def: "An anionic group that contains carbon." []
+is_a: CHEBI:64767 ! anionic group
+relationship: RO:0018033 CHEBI:33247 ! is deprotonated form of organic group
+
+[Term]
+id: CHEBI:64898
+name: anionic amino-acid residue
+def: "An amino-acid residue carrying an overall negative charge." []
+is_a: CHEBI:64775 ! organic anionic group
+relationship: RO:0018033 CHEBI:33708 ! is deprotonated form of amino-acid residue
+
+[Term]
+id: CHEBI:64909
+name: poison
+def: "Any substance that causes disturbance to organisms by chemical reaction or other activity on the molecular scale, when a sufficient quantity is absorbed by the organism." []
+is_a: CHEBI:24432 ! biological role
+
+[Term]
+id: CHEBI:65023
+name: anti-asthmatic agent
+def: "Any compound that has anti-asthmatic effects." []
+is_a: CHEBI:33232 ! application
+
+[Term]
+id: CHEBI:67079
+name: anti-inflammatory agent
+def: "Any compound that has anti-inflammatory effects." []
+is_a: CHEBI:33232 ! application
+
+[Term]
+id: CHEBI:72695
+name: organic molecule
+def: "Any molecule that consists of at least one carbon atom as part of the electrically neutral entity." []
+is_a: CHEBI:25367 ! molecule
+is_a: CHEBI:50860 ! organic molecular entity
+
+[Term]
+id: CHEBI:747204
+name: reference compound
+def: "Any well-characterized compound that serves as a standard for the identification, quantification, calibration, or quality control of substances in scientific analysis." []
+is_a: CHEBI:33232 ! application
+is_a: CHEBI:51086 ! chemical role
+
+[Term]
+id: CHEBI:75763
+name: eukaryotic metabolite
+def: "Any  metabolite produced during a metabolic reaction in eukaryotes, the taxon that include members of the fungi, plantae and animalia kingdoms." []
+is_a: CHEBI:25212 ! metabolite
+
+[Term]
+id: CHEBI:75767
+name: animal metabolite
+def: "Any eukaryotic metabolite produced during a metabolic reaction in animals that include diverse creatures from sponges, insects to mammals." []
+is_a: CHEBI:75763 ! eukaryotic metabolite
+
+[Term]
+id: CHEBI:75768
+name: mammalian metabolite
+def: "Any animal metabolite produced during a metabolic reaction in mammals." []
+is_a: CHEBI:75767 ! animal metabolite
+
+[Term]
+id: CHEBI:75771
+name: mouse metabolite
+def: "Any mammalian metabolite produced during a metabolic reaction in a mouse (<em>Mus musculus</em>)." []
+is_a: CHEBI:75768 ! mammalian metabolite
+
+[Term]
+id: CHEBI:75772
+name: Saccharomyces cerevisiae metabolite
+def: "Any  fungal metabolite produced during a metabolic reaction in Baker's yeast (<em>Saccharomyces cerevisiae </em>)." []
+is_a: CHEBI:76946 ! fungal metabolite
+
+[Term]
+id: CHEBI:75787
+name: prokaryotic metabolite
+def: "Any metabolite produced during a metabolic reaction in prokaryotes, the taxon that include members of domains such as the bacteria and archaea." []
+is_a: CHEBI:25212 ! metabolite
+
+[Term]
+id: CHEBI:76759
+name: EC 3.* (hydrolase) inhibitor
+def: "Any enzyme inhibitor that interferes with the action of a hydrolase (EC 3.*.*.*)." []
+is_a: CHEBI:23924 ! enzyme inhibitor
+
+[Term]
+id: CHEBI:76764
+name: EC 3.5.* (hydrolases acting on non-peptide C-N bonds) inhibitor
+def: "Any hydrolase inhibitor that interferes with the action of a hydrolase acting on C-N bonds, other than peptide bonds (EC 3.5.*.*)." []
+is_a: CHEBI:76759 ! EC 3.* (hydrolase) inhibitor
+
+[Term]
+id: CHEBI:76807
+name: EC 3.5.1.* (non-peptide linear amide C-N hydrolase) inhibitor
+def: "An EC 3.5.* (hydrolases acting on non-peptide C-N bonds) inhibitor that interferes with the action of any non-peptide linear amide C-N hydrolase (EC 3.5.1.*)." []
+is_a: CHEBI:76764 ! EC 3.5.* (hydrolases acting on non-peptide C-N bonds) inhibitor
+
+[Term]
+id: CHEBI:76946
+name: fungal metabolite
+def: "Any eukaryotic metabolite produced during a metabolic reaction in fungi, the kingdom that includes microorganisms such as the yeasts and moulds." []
+is_a: CHEBI:75763 ! eukaryotic metabolite
+
+[Term]
+id: CHEBI:76969
+name: bacterial metabolite
+def: "Any prokaryotic metabolite produced during a metabolic reaction in bacteria." []
+is_a: CHEBI:75787 ! prokaryotic metabolite
+
+[Term]
+id: CHEBI:76971
+name: Escherichia coli metabolite
+def: "Any bacterial metabolite produced during a metabolic reaction in <em>Escherichia coli</em>." []
+is_a: CHEBI:76969 ! bacterial metabolite
+
+[Term]
+id: CHEBI:77746
+name: human metabolite
+def: "Any mammalian metabolite  produced during a metabolic reaction in humans (<em>Homo sapiens</em>)." []
+is_a: CHEBI:75768 ! mammalian metabolite
+
+[Term]
+id: CHEBI:77941
+name: EC 3.5.1.4 (amidase) inhibitor
+def: "An EC 3.5.1.* (non-peptide linear amide C-N hydrolase) inhibitor that interferes with the action of amidase (EC 3.5.1.4)." []
+is_a: CHEBI:76807 ! EC 3.5.1.* (non-peptide linear amide C-N hydrolase) inhibitor
+
+[Term]
+id: CHEBI:78295
+name: food component
+def: "A physiological role played by any substance that is distributed in foodstuffs. It includes materials derived from plants or animals, such as vitamins or minerals, as well as environmental contaminants." []
+is_a: CHEBI:52211 ! physiological role
+
+[Term]
+id: CHEBI:78433
+name: refrigerant
+def: "A substance used in a thermodynamic heat pump cycle or refrigeration cycle that undergoes a phase change from a gas to a liquid and back. Refrigerants are used in air-conditioning systems and freezers or refrigerators and are assigned a \"R\" number (by ASHRAE - formerly the American Society of Heating, Refrigerating and Air Conditioning Engineers), which is determined systematically according to their molecular structure." []
+is_a: CHEBI:33232 ! application
+
+[Term]
+id: CHEBI:78608
+name: alpha-amino-acid zwitterion
+def: "An amino acid-zwitterion obtained by transfer of a proton from the carboxy to the amino group of any α-amino acid; major species at pH 7.3." []
+is_a: CHEBI:35238 ! amino-acid zwitterion
+relationship: RO:0018036 CHEBI:33704 ! is tautomer of alpha-amino acid
+
+[Term]
+id: CHEBI:79388
+name: divalent inorganic anion
+def: "Any inorganic anion with a valency of two." []
+is_a: CHEBI:24834 ! inorganic anion
+
+[Term]
+id: CHEBI:79389
+name: monovalent inorganic anion
+def: "Any inorganic anion with a valency of one." []
+is_a: CHEBI:24834 ! inorganic anion
+
+[Term]
+id: CL:0000000
+name: cell
+is_a: UBERON:0000061 ! anatomical structure
+disjoint_from: GO:0032991 ! protein-containing complex
+disjoint_from: GO:0044423 ! virion component
+relationship: RO:0002162 NCBITaxon:131567 ! in taxon cellular organisms
+
+[Term]
+id: COB:0000011
+name: atom
+def: "A material entity consisting of exactly one atomic nucleus and the electron(s) orbiting it." []
+is_a: BFO:0000040 ! material entity
+disjoint_from: COB:0000013 ! molecule
+relationship: BFO:0000051 CHEBI:33252 ! has part atomic nucleus
+
+[Term]
+id: COB:0000013
+name: molecule
+def: "A material entity that consists of two or more atoms that are all connected via covalent bonds such that any atom can be transitively connected with any other atom." []
+is_a: BFO:0000040 ! material entity
+relationship: BFO:0000051 COB:0000011 ! has part atom
+
+[Term]
+id: COB:0000021
+name: gross anatomical part
+def: "A part of a multicellular organism that is a collection of cell components that are not all contained in one cell." []
+is_a: UBERON:0000465 ! material anatomical entity
+
+[Term]
+id: COB:0000022
+name: organism
+def: "A material entity that is a maximal functionally integrated unit that develops from a program encoded in a genome" []
+is_a: UBERON:0000465 ! material anatomical entity
+
+[Term]
+id: COB:0000026
+name: processed material entity
+def: "A material entity processed by human activity with an intent to produce it." []
+is_a: BFO:0000040 ! material entity
+relationship: OBI:0000312 COB:0000110 ! is specified output of material processing
+
+[Term]
+id: COB:0000035
+name: completely executed planned process
+is_a: COB:0000082 ! planned process
+disjoint_from: GO:0008150 ! biological_process
+relationship: BFO:0000055 OBI:0000260 ! realizes plan
+
+[Term]
+id: COB:0000080
+name: complex of molecules
+def: "A complex of two or more molecules that are not covalently bound." []
+is_a: BFO:0000040 ! material entity
+relationship: BFO:0000051 COB:0000013 ! has part molecule
+
+[Term]
+id: COB:0000082
+name: planned process
+def: "A process that is initiated by an agent who intends to carry out a plan to achieve an objective through one or more actions as described in a plan specification." []
+is_a: BFO:0000015 ! process
+
+[Term]
+id: COB:0000110
+name: material processing
+def: "A completely executed planned process that intends to output material entities from input material entities" []
+is_a: COB:0000035 ! completely executed planned process
+relationship: OBI:0000293 BFO:0000040 ! has specified input material entity
+relationship: OBI:0000299 BFO:0000040 ! has specified output material entity
+
+[Term]
+id: COB:0000502
+name: characteristic
+
+[Term]
+id: GO:0003674
+name: molecular_function
+synonym: "molecular function" EXACT []
+is_a: BFO:0000015 ! process
+disjoint_from: GO:0005575 ! cellular_component
+disjoint_from: GO:0008150 ! biological_process
+
+[Term]
+id: GO:0005575
+name: cellular_component
+synonym: "cell or subcellular entity" EXACT []
+synonym: "cellular component" EXACT []
+is_a: BFO:0000040 ! material entity
+union_of: GO:0032991 ! protein-containing complex
+union_of: GO:0044423 ! virion component
+union_of: GO:0110165 ! cellular anatomical structure
+disjoint_from: GO:0008150 ! biological_process
+
+[Term]
+id: GO:0008150
+name: biological_process
+synonym: "biological process" EXACT []
+synonym: "physiological process" EXACT []
+synonym: "single organism process" RELATED []
+synonym: "single-organism process" RELATED []
+is_a: BFO:0000015 ! process
+relationship: BFO:0000051 GO:0003674 ! has part molecular_function
+
+[Term]
+id: GO:0032991
+name: protein-containing complex
+synonym: "macromolecular complex" EXACT []
+synonym: "macromolecule complex" EXACT []
+synonym: "protein containing complex" EXACT []
+is_a: COB:0000080 ! complex of molecules
+is_a: GO:0005575 ! cellular_component
+disjoint_from: GO:0044423 ! virion component
+disjoint_from: GO:0110165 ! cellular anatomical structure
+relationship: BFO:0000051 PR:000000001 ! has part protein
+
+[Term]
+id: GO:0044423
+name: virion component
+synonym: "complete virus particle" RELATED []
+synonym: "virion" RELATED []
+synonym: "virion part" EXACT []
+is_a: GO:0005575 ! cellular_component
+disjoint_from: GO:0110165 ! cellular anatomical structure
+
+[Term]
+id: GO:0110165
+name: cellular anatomical structure
+def: "A part of a cellular organism that is either an immaterial entity or a material entity with granularity above the level of a protein complex but below that of an anatomical system. Or, a substance produced by a cellular organism with granularity above the level of a protein complex." []
+synonym: "cellular anatomical entity" EXACT []
+is_a: GO:0005575 ! cellular_component
+is_a: UBERON:0000061 ! anatomical structure
+relationship: BFO:0000051 COB:0000013 ! has part molecule
+
+[Term]
+id: IAO:0000005
+name: objective specification
+def: "A directive information entity that describes an intended process endpoint. When part of a plan specification the concretization is realized in a planned process in which the bearer tries to effect the world so that the process endpoint is achieved." []
+is_a: IAO:0000033 ! directive information entity
+
+[Term]
+id: IAO:0000007
+name: action specification
+def: "A directive information entity that describes an action the bearer will take." []
+is_a: IAO:0000033 ! directive information entity
+
+[Term]
+id: IAO:0000009
+name: datum label
+def: "A label is a symbol that is part of some other datum and is used to either partially define  the denotation of that datum or to provide a means for identifying the datum as a member of the set of data with the same label" []
+is_a: IAO:0000030 ! information content entity
+
+[Term]
+id: IAO:0000010
+name: software
+def: "Software is a plan specification composed of a series of instructions that can be \ninterpreted by or directly executed by a processing unit." []
+is_a: IAO:0000104 ! plan specification
+
+[Term]
+id: IAO:0000027
+name: data entity
+def: "An information content entity that is intended to be one or more truthful statement(s) about something (modulo, e.g., measurement precision or other systematic errors) and is constructed/acquired by a method which reliably tends to produce (approximately) truthful statements." []
+is_a: IAO:0000030 ! information content entity
+
+[Term]
+id: IAO:0000030
+name: information content entity
+def: "A generically dependent continuant that is about some thing." []
+is_a: BFO:0000031 ! generically dependent continuant
+relationship: IAO:0000136 BFO:0000001 ! is about entity
+
+[Term]
+id: IAO:0000033
+name: directive information entity
+def: "An information content entity whose concretizations indicate to their bearer how to realize them in a process." []
+is_a: IAO:0000030 ! information content entity
+relationship: IAO:0000136 BFO:0000017 ! is about realizable entity
+
+[Term]
+id: IAO:0000037
+name: dot plot
+def: "A dot plot is a report graph which is a graphical representation of data where each data point is represented by a single dot placed on coordinates corresponding to data point values in particular dimensions." []
+is_a: IAO:0000038 ! graph
+
+[Term]
+id: IAO:0000038
+name: graph
+def: "A diagram that presents one or more tuples of information by mapping those tuples in to a two dimensional space in a non arbitrary way." []
+is_a: IAO:0000309 ! diagram
+
+[Term]
+id: IAO:0000064
+name: algorithm
+def: "A plan specification which describes the inputs and output of mathematical functions as well as workflow of execution for achieving an predefined objective. Algorithms are realized usually by means of implementation as computer programs for execution by automata." []
+is_a: IAO:0000104 ! plan specification
+
+[Term]
+id: IAO:0000078
+name: curation status specification
+def: "The curation status of the term. The allowed values come from an enumerated list of predefined terms. See the specification of these instances for more detailed definitions of each enumerated value." []
+is_a: IAO:0000102 ! data about an ontology part
+
+[Term]
+id: IAO:0000096
+name: source code module
+def: "A source code module is a directive information entity that specifies, using a programming language, some algorithm." []
+is_a: IAO:0000033 ! directive information entity
+
+[Term]
+id: IAO:0000098
+name: data format specification
+def: "A data format specification is the information content borne by the document published defining the specification.\nExample: The ISO document specifying what encompasses an XML document; The instructions in a XSD file" []
+is_a: IAO:0000033 ! directive information entity
+
+[Term]
+id: IAO:0000100
+name: homogenous data collection
+def: "A data item that is an aggregate of other data items of the same type that have something in common. Averages and distributions can be determined for data sets." []
+is_a: IAO:0001000 ! data collection
+
+[Term]
+id: IAO:0000101
+name: image
+def: "An image is an affine projection to a two dimensional surface, of measurements of some quality of an entity or entities repeated at regular intervals across a spatial range, where the measurements are represented as color and luminosity on the projected on surface." []
+is_a: IAO:0000308 ! figure
+
+[Term]
+id: IAO:0000102
+name: data about an ontology part
+def: "Data about an ontology part is a data item about a part of an ontology, for example a term" []
+is_a: IAO:0000027 ! data entity
+
+[Term]
+id: IAO:0000104
+name: plan specification
+def: "A directive information entity with action specifications and objective specifications as parts, and that may be concretized as a realizable entity that, if realized, is realized in a process in which the bearer tries to achieve the objectives by taking the actions specified." []
+is_a: IAO:0000033 ! directive information entity
+relationship: BFO:0000051 IAO:0000005 ! has part objective specification
+relationship: BFO:0000051 IAO:0000007 ! has part action specification
+
+[Term]
+id: IAO:0000179
+name: histogram
+def: "A histogram is a report graph which is a statistical description of a\ndistribution in terms of occurrence frequencies of different event classes." []
+is_a: IAO:0000038 ! graph
+
+[Term]
+id: IAO:0000180
+name: heatmap
+def: "A heatmap is a report graph which is a graphical representation of data\nwhere the values taken by a variable(s) are shown as colors in a\ntwo-dimensional map." []
+is_a: IAO:0000038 ! graph
+
+[Term]
+id: IAO:0000183
+name: dendrogram
+def: "A dendrogram is a report graph which is a tree diagram\nfrequently used to illustrate the arrangement of the clusters produced by a\nclustering algorithm." []
+is_a: IAO:0000038 ! graph
+
+[Term]
+id: IAO:0000184
+name: scatter plot
+def: "A scatterplot is a graph which uses Cartesian coordinates to display values for two variables for a set of data. The data is displayed as a collection of points, each having the value of one variable determining the position on the horizontal axis and the value of the other variable determining the position on the vertical axis." []
+is_a: IAO:0000038 ! graph
+
+[Term]
+id: IAO:0000225
+name: obsolescence reason specification
+def: "The reason for which a term has been deprecated. The allowed values come from an enumerated list of predefined terms. See the specification of these instances for more detailed definitions of each enumerated value." []
+is_a: IAO:0000102 ! data about an ontology part
+
+[Term]
+id: IAO:0000308
+name: figure
+def: "An information content entity consisting of a two dimensional arrangement of information content entities such that the arrangement itself is about something." []
+is_a: IAO:0000030 ! information content entity
+
+[Term]
+id: IAO:0000309
+name: diagram
+def: "A figure that expresses one or more propositions" []
+is_a: IAO:0000308 ! figure
+
+[Term]
+id: IAO:0000310
+name: document
+def: "A collection of information content entities intended to be understood together as a whole" []
+is_a: IAO:0000030 ! information content entity
+
+[Term]
+id: IAO:0000311
+name: publication
+def: "A document that is the output of a publishing process." []
+is_a: IAO:0000310 ! document
+intersection_of: IAO:0000310 ! document
+intersection_of: OBI:0000312 IAO:0000444 {all_only="true"} ! is specified output of publishing process
+
+[Term]
+id: IAO:0000409
+name: denotator type
+def: "A denotator type indicates how a term should be interpreted from an ontological perspective." []
+is_a: IAO:0000102 ! data about an ontology part
+
+[Term]
+id: IAO:0000444
+name: publishing process
+def: "A planned process of making information, such as literature, music, and software etc., available to the public for sale or for free." []
+is_a: COB:0000035 ! completely executed planned process
+
+[Term]
+id: IAO:0001000
+name: data collection
+def: "A data entity that consists of multiple data entities." []
+is_a: IAO:0000027 ! data entity
+
+[Term]
+id: NCBITaxon:1
+name: root
+is_a: COB:0000022 ! organism
+
+[Term]
+id: NCBITaxon:117570
+name: Teleostomi
+is_a: NCBITaxon:7776 ! Gnathostomata <vertebrates>
+
+[Term]
+id: NCBITaxon:117571
+name: Euteleostomi
+is_a: NCBITaxon:117570 ! Teleostomi
+
+[Term]
+id: NCBITaxon:131567
+name: cellular organisms
+is_a: AOPO:0000230 ! taxonomy
+is_a: NCBITaxon:1 ! root
+
+[Term]
+id: NCBITaxon:1338369
+name: Dipnotetrapodomorpha
+is_a: NCBITaxon:8287 ! Sarcopterygii
+
+[Term]
+id: NCBITaxon:1437010
+name: Boreoeutheria
+is_a: NCBITaxon:9347 ! Eutheria
+
+[Term]
+id: NCBITaxon:207598
+name: Homininae
+is_a: NCBITaxon:9604 ! Hominidae
+
+[Term]
+id: NCBITaxon:2759
+name: Eukaryota
+is_a: NCBITaxon:131567 ! cellular organisms
+
+[Term]
+id: NCBITaxon:314146
+name: Euarchontoglires
+is_a: NCBITaxon:1437010 ! Boreoeutheria
+
+[Term]
+id: NCBITaxon:314293
+name: Simiiformes
+is_a: NCBITaxon:376913 ! Haplorrhini
+
+[Term]
+id: NCBITaxon:314295
+name: Hominoidea
+is_a: NCBITaxon:9526 ! Catarrhini
+
+[Term]
+id: NCBITaxon:32523
+name: Tetrapoda
+is_a: NCBITaxon:1338369 ! Dipnotetrapodomorpha
+
+[Term]
+id: NCBITaxon:32524
+name: Amniota
+is_a: NCBITaxon:32523 ! Tetrapoda
+
+[Term]
+id: NCBITaxon:32525
+name: Theria <mammals>
+is_a: NCBITaxon:40674 ! Mammalia
+
+[Term]
+id: NCBITaxon:33154
+name: Opisthokonta
+is_a: NCBITaxon:2759 ! Eukaryota
+
+[Term]
+id: NCBITaxon:33208
+name: Metazoa
+is_a: NCBITaxon:33154 ! Opisthokonta
+
+[Term]
+id: NCBITaxon:33213
+name: Bilateria
+is_a: NCBITaxon:6072 ! Eumetazoa
+
+[Term]
+id: NCBITaxon:33511
+name: Deuterostomia
+is_a: NCBITaxon:33213 ! Bilateria
+
+[Term]
+id: NCBITaxon:376913
+name: Haplorrhini
+is_a: NCBITaxon:9443 ! Primates
+
+[Term]
+id: NCBITaxon:40674
+name: Mammalia
+is_a: NCBITaxon:32524 ! Amniota
+
+[Term]
+id: NCBITaxon:6072
+name: Eumetazoa
+is_a: NCBITaxon:33208 ! Metazoa
+
+[Term]
+id: NCBITaxon:7711
+name: Chordata
+is_a: NCBITaxon:33511 ! Deuterostomia
+
+[Term]
+id: NCBITaxon:7742
+name: Vertebrata <vertebrates>
+is_a: NCBITaxon:89593 ! Craniata <chordates>
+
+[Term]
+id: NCBITaxon:7776
+name: Gnathostomata <vertebrates>
+is_a: NCBITaxon:7742 ! Vertebrata <vertebrates>
+
+[Term]
+id: NCBITaxon:8287
+name: Sarcopterygii
+is_a: NCBITaxon:117571 ! Euteleostomi
+
+[Term]
+id: NCBITaxon:89593
+name: Craniata <chordates>
+is_a: NCBITaxon:7711 ! Chordata
+
+[Term]
+id: NCBITaxon:9347
+name: Eutheria
+is_a: NCBITaxon:32525 ! Theria <mammals>
+
+[Term]
+id: NCBITaxon:9443
+name: Primates
+is_a: NCBITaxon:314146 ! Euarchontoglires
+
+[Term]
+id: NCBITaxon:9526
+name: Catarrhini
+is_a: NCBITaxon:314293 ! Simiiformes
+
+[Term]
+id: NCBITaxon:9604
+name: Hominidae
+is_a: NCBITaxon:314295 ! Hominoidea
+
+[Term]
+id: NCBITaxon:9605
+name: Homo
+is_a: NCBITaxon:207598 ! Homininae
+
+[Term]
+id: NCBITaxon:9606
+name: Homo sapiens
+is_a: NCBITaxon:9605 ! Homo
+
+[Term]
+id: OBI:0000014
+name: regulator role
+def: "a regulatory role involved with making and/or enforcing relevant legislation and governmental orders" []
+is_a: OBI:0000017 ! regulatory role
+
+[Term]
+id: OBI:0000017
+name: regulatory role
+def: "a role which inheres in material entities and is realized in the processes of making, enforcing or being defined by legislation or orders issued by a governmental body." []
+is_a: BFO:0000023 ! role
+
+[Term]
+id: OBI:0000018
+name: material supplier role
+def: "a role realized through the process of supplying materials such as animal subjects, reagents or other materials used in an investigation." []
+is_a: OBI:0000947 ! service provider role
+
+[Term]
+id: OBI:0000023
+name: classified data set
+def: "A data set that is produced as the output of a class prediction data transformation and consists of a data set with assigned class labels." []
+is_a: IAO:0000100 ! homogenous data collection
+relationship: OBI:0000312 OBI:0000663 ! is specified output of class prediction data transformation
+
+[Term]
+id: OBI:0000112
+name: specimen role
+def: "A role borne by a material entity that is obtained during a specimen collection process and that can be realized by performing measurements or observations on the specimen." []
+is_a: BFO:0000023 ! role
+
+[Term]
+id: OBI:0000245
+name: organization
+def: "An entity that can bear roles, has members, and has a set of organization rules. Members of organizations are either organizations themselves or individual people. Members can bear specific organization member roles that are determined in the organization rules. The organization rules also determine how decisions are made on behalf of the organization by the organization members." []
+is_a: BFO:0000040 ! material entity
+
+[Term]
+id: OBI:0000260
+name: plan
+def: "A plan is a realizable entity that is the inheres in a bearer who is committed to realizing it as a completely executed planned process." []
+is_a: BFO:0000017 ! realizable entity
+relationship: RO:0000059 IAO:0000104 ! concretizes plan specification
+
+[Term]
+id: OBI:0000450
+name: regulatory agency
+def: "A regulatory agency is a organization that has responsibility over or for  the legislation (acts and regulations) for a given sector of the government." []
+is_a: OBI:0000245 ! organization
+intersection_of: OBI:0000245 ! organization
+intersection_of: RO:0000087 OBI:0000014 ! has role regulator role
+relationship: RO:0000087 OBI:0000014 ! has role regulator role
+
+[Term]
+id: OBI:0000456
+name: material transformation objective
+def: "an objective specifiction that creates an specific output object from input materials." []
+is_a: IAO:0000005 ! objective specification
+
+[Term]
+id: OBI:0000457
+name: manufacturing
+def: "A planned process with the objective to produce a processed material which will have a function for future use." []
+is_a: COB:0000035 ! completely executed planned process
+relationship: OBI:0000293 BFO:0000040 ! has specified input material entity
+relationship: OBI:0000299 COB:0000026 ! has specified output processed material entity
+relationship: OBI:0000417 OBI:0000458 ! achieves_planned_objective manufacturing objective
+
+[Term]
+id: OBI:0000458
+name: manufacturing objective
+def: "is the objective to manufacture a material of a certain function (device)" []
+is_a: OBI:0000456 ! material transformation objective
+
+[Term]
+id: OBI:0000571
+name: manufacturer role
+def: "Manufacturer role is a role which inheres in a person or organization and which is realized by a manufacturing process." []
+is_a: BFO:0000023 ! role
+relationship: BFO:0000054 OBI:0000457 {all_only="true"} ! realized in manufacturing
+
+[Term]
+id: OBI:0000648
+name: clustered data set
+def: "A data set that is produced as the output of a class discovery data transformation and consists of a data set with assigned discovered class labels." []
+is_a: IAO:0000100 ! homogenous data collection
+relationship: OBI:0000312 OBI:0200175 ! is specified output of class discovery data transformation
+
+[Term]
+id: OBI:0000659
+name: specimen collection process
+def: "A planned process with the objective to obtain a material entity for potential use as an input upon which measurements or observations are performed." []
+is_a: COB:0000035 ! completely executed planned process
+intersection_of: COB:0000035 ! completely executed planned process
+intersection_of: OBI:0000417 OBI:0000684 ! achieves_planned_objective specimen collection objective
+relationship: OBI:0000293 BFO:0000040 ! has specified input material entity
+relationship: OBI:0000299 OBI:0100051 ! has specified output specimen
+relationship: OBI:0000417 OBI:0000684 ! achieves_planned_objective specimen collection objective
+
+[Term]
+id: OBI:0000663
+name: class prediction data transformation
+def: "A class prediction data transformation (sometimes called supervised classification) is a data transformation that has objective class prediction." []
+is_a: OBI:0200000 ! data transformation
+
+[Term]
+id: OBI:0000684
+name: specimen collection objective
+def: "A objective specification that is fulfilled by obtaining a material entity for potential use as an input upon which measurements or observations are performed." []
+is_a: IAO:0000005 ! objective specification
+
+[Term]
+id: OBI:0000700
+name: support vector machine
+def: "A support vector machine is a data transformation with a class prediction objective based on the construction of a separating hyperplane that maximizes the margin between two data sets of vectors in n-dimensional space." []
+is_a: OBI:0000663 ! class prediction data transformation
+relationship: OBI:0000417 OBI:0200179 ! achieves_planned_objective class prediction objective
+
+[Term]
+id: OBI:0000704
+name: decision tree induction objective
+def: "A decision tree induction objective is a data transformation objective in which a tree-like graph of edges and nodes is created and from which the selection of each branch requires that some type of logical decision is made." []
+is_a: OBI:0200166 ! data transformation objective
+
+[Term]
+id: OBI:0000707
+name: decision tree building data transformation
+def: "A decision tree building data transformation is a data transformation that has objective decision tree induction." []
+is_a: OBI:0200000 ! data transformation
+relationship: OBI:0000417 OBI:0000704 ! achieves_planned_objective decision tree induction objective
+
+[Term]
+id: OBI:0000713
+name: GenePattern software
+def: "a software that provides access to more than 100 tools for gene expression analysis, proteomics, SNP analysis and common data processing tasks." []
+is_a: IAO:0000010 ! software
+
+[Term]
+id: OBI:0000726
+name: peak matching
+def: "Peak matching is a data transformation performed on a dataset of a graph of ordered data points (e.g. a spectrum) with the objective of pattern matching local maxima above a noise threshold" []
+is_a: OBI:0200000 ! data transformation
+
+[Term]
+id: OBI:0000727
+name: k-nearest neighbors
+def: "A k-nearest neighbors is a data transformation which achieves a class discovery or partitioning objective, in which an input data object with vector y is assigned to a class label based upon the k closest training data set points to y; where k is the largest value that class label is assigned." []
+is_a: APOLLO_SV:00000796 ! dataset creating
+is_a: OBI:0200171 ! partitioning data transformation
+is_a: OBI:0200175 ! class discovery data transformation
+relationship: OBI:0000299 OBI:0000648 ! has specified output clustered data set
+relationship: OBI:0000417 OBI:0200178 ! achieves_planned_objective class discovery objective
+
+[Term]
+id: OBI:0000749
+name: CART
+def: "A CART (classification and regression trees) is a data transformation method for producing a classification or regression model with a tree-based structure." []
+is_a: OBI:0000707 ! decision tree building data transformation
+
+[Term]
+id: OBI:0000792
+name: statistical model validation
+def: "A data transformation which assesses how the results of a statistical analysis will generalize to an independent data set." []
+is_a: OBI:0200171 ! partitioning data transformation
+relationship: OBI:0000417 OBI:0200188 ! achieves_planned_objective cross validation objective
+
+[Term]
+id: OBI:0000835
+name: manufacturer
+def: "A person or organization that has a manufacturer role." []
+is_a: BFO:0000040 ! material entity
+relationship: RO:0000087 OBI:0000571 ! has role manufacturer role
+
+[Term]
+id: OBI:0000947
+name: service provider role
+def: "is a role which inheres in a person or organization and is realized in in a planned process which provides access to training, materials or execution of protocols for an organization or person" []
+is_a: BFO:0000023 ! role
+relationship: BFO:0000054 COB:0000035 {all_only="true"} ! realized in completely executed planned process
+
+[Term]
+id: OBI:0000953
+name: processed specimen
+def: "A specimen that has been intentionally physically modified." []
+is_a: COB:0000026 ! processed material entity
+is_a: OBI:0100051 ! specimen
+
+[Term]
+id: OBI:0000963
+name: categorical label
+def: "A label that is part of a categorical datum and that indicates the value of the data item on the categorical scale." []
+is_a: IAO:0000009 ! datum label
+
+[Term]
+id: OBI:0001000
+name: questionnaire
+def: "A document with a set of printed or written questions with a choice of answers, devised for the purposes of a survey or statistical study." []
+is_a: IAO:0000310 ! document
+
+[Term]
+id: OBI:0001930
+name: categorical value specification
+def: "A value specification that is specifies one category out of a fixed number of nominal categories" []
+is_a: OBI:0001933 ! value specification
+
+[Term]
+id: OBI:0001933
+name: value specification
+def: "An information content entity that specifies a value within a classification scheme or on a quantitative scale." []
+is_a: IAO:0000030 ! information content entity
+
+[Term]
+id: OBI:0002076
+name: collection of specimens
+def: "A material entity that has two or more specimens as its parts." []
+is_a: BFO:0000040 ! material entity
+intersection_of: BFO:0000040 ! material entity
+intersection_of: RO:0002351 OBI:0100051 {all_only="true"} ! has member specimen
+
+[Term]
+id: OBI:0002205
+name: histologic grade according to AJCC 7th edition
+def: "A categorical value specification that is a histologic grade assigned to a tumor slide specimen according to the American Joint Committee on Cancer (AJCC) 7th Edition grading system." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002210
+name: histologic grade according to the Fuhrman Nuclear Grading System
+def: "A categorical value specification that is a histologic grade assigned to a tumor slide specimen according to the Fuhrman Nuclear Grading System." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002215
+name: histologic grade for ovarian tumor
+def: "A categorical value specification that is a histologic grade assigned to a ovarian tumor." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002216
+name: histologic grade for ovarian tumor according to a two-tier grading system
+def: "A histologic grade for ovarian tumor that is from a two-tier histological classification of tumors." []
+is_a: OBI:0002215 ! histologic grade for ovarian tumor
+
+[Term]
+id: OBI:0002219
+name: histologic grade for ovarian tumor according to the World Health Organization
+def: "A histologic grade for ovarian tumor that is from a histological classification by the World Health Organization (WHO)." []
+is_a: OBI:0002215 ! histologic grade for ovarian tumor
+
+[Term]
+id: OBI:0002224
+name: pathologic primary tumor stage for colon and rectum according to AJCC 7th edition
+def: "A categorical value specification that is a pathologic finding about one or more characteristics of colorectal cancer following the rules of the TNM American Joint Committee on Cancer (AJCC) version 7 classification system as they pertain to staging of the primary tumor. TNM pathologic primary tumor findings are based on clinical findings supplemented by histopathologic examination of one or more tissue specimens acquired during surgery." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002232
+name: pathologic primary tumor stage for lung according to AJCC 7th edition
+def: "A categorical value specification that is a pathologic finding about one or more characteristics of lung cancer following the rules of the TNM American Joint Committee on Cancer (AJCC) version 7 classification system as they pertain to staging of the primary tumor. TNM pathologic primary tumor findings are based on clinical findings supplemented by histopathologic examination of one or more tissue specimens acquired during surgery." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002243
+name: pathologic primary tumor stage for kidney according to AJCC 7th edition
+def: "A categorical value specification that is a pathologic finding about one or more characteristics of renal cancer following the rules of the TNM AJCC v7 classification system as they pertain to staging of the primary tumor. TNM pathologic primary tumor findings are based on clinical findings supplemented by histopathologic examination of one or more tissue specimens acquired during surgery." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002256
+name: pathologic primary tumor stage for ovary according to AJCC 7th edition
+def: "A categorical value specification that is a pathologic finding about one or more characteristics of ovarian cancer following the rules of the TNM AJCC v7 classification system as they pertain to staging of the primary tumor. TNM pathologic primary tumor findings are based on clinical findings supplemented by histopathologic examination of one or more tissue specimens acquired during surgery." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002270
+name: pathologic lymph node stage for colon and rectum according to AJCC 7th edition
+def: "A categorical value specification that is a pathologic finding about one or more characteristics of colorectal cancer following the rules of the TNM AJCC v7 classification system as they pertain to staging of regional lymph nodes." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002279
+name: pathologic lymph node stage for lung according to AJCC 7th edition
+def: "A categorical value specification that is a pathologic finding about one or more characteristics of lung cancer following the rules of the TNM AJCC v7 classification system as they pertain to staging of regional lymph nodes." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002284
+name: pathologic lymph node stage for kidney according to AJCC 7th edition
+def: "A categorical value specification that is a pathologic finding about one or more characteristics of renal cancer following the rules of the TNM AJCC v7 classification system as they pertain to staging of regional lymph nodes." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002287
+name: pathologic lymph node stage for ovary according to AJCC 7th edition
+def: "A categorical value specification that is a pathologic finding about one or more characteristics of ovarian cancer following the rules of the TNM AJCC v7 classification system as they pertain to staging of regional lymph nodes." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002290
+name: pathologic distant metastases stage for colon according to AJCC 7th edition
+def: "A categorical value specification that is a pathologic finding about one or more characteristics of colon cancer following the rules of the TNM AJCC v7 classification system as they pertain to distant metastases. TNM pathologic distant metastasis findings are based on clinical findings supplemented by histopathologic examination of one or more tissue specimens acquired during surgery." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002298
+name: pathologic distant metastases stage for lung according to AJCC 7th edition
+def: "A categorical value specification that is a pathologic finding about one or more characteristics of lung cancer following the rules of the TNM AJCC v7 classification system as they pertain to distant metastases. TNM pathologic distant metastasis findings are based on clinical findings supplemented by histopathologic examination of one or more tissue specimens acquired during surgery." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002306
+name: pathologic distant metastases stage for kidney according to AJCC 7th edition
+def: "A categorical value specification that is a pathologic finding about one or more characteristics of renal cancer following the rules of the TNM AJCC v7 classification system as they pertain to distant metastases. TNM pathologic distant metastasis findings are based on clinical findings supplemented by histopathologic examination of one or more tissue specimens acquired during surgery." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002310
+name: pathologic distant metastases stage for ovary according to AJCC 7th edition
+def: "A categorical value specification that is a  pathologic finding about one or more characteristics of ovarian cancer following the rules of the TNM AJCC v7 classification system as they pertain to distant metastases. TNM pathologic distant metastasis findings are based on clinical findings supplemented by histopathologic examination of one or more tissue specimens acquired during surgery." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002314
+name: clinical tumor stage group according to AJCC 7th edition
+def: "A categorical value specification that is an assessment of the stage of a cancer according to the American Joint Committee on Cancer (AJCC) v7 staging systems." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002326
+name: International Federation of Gynecology and Obstetrics cervical cancer stage value specification
+def: "A categorical value specification that is an assessment of the stage of a gynecologic cancer according to the International Federation of Gynecology and Obstetrics (FIGO) staging systems." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002341
+name: International Federation of Gynecology and Obstetrics ovarian cancer stage value specification
+def: "A categorical value specification that is a pathologic finding about one or more characteristics of ovarian cancer following the rules of the FIGO classification system." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002356
+name: performance status value specification
+def: "A categorical value specification that is an assessment of a participant's performance status (general well-being and activities of daily life)." []
+is_a: OBI:0001930 ! categorical value specification
+
+[Term]
+id: OBI:0002357
+name: Eastern Cooperative Oncology Group score value specification
+def: "A performance status value specification designed by the Eastern Cooperative Oncology Group to assess disease progression and its affect on the daily living abilities of the patient." []
+is_a: OBI:0002356 ! performance status value specification
+
+[Term]
+id: OBI:0002363
+name: Karnofsky score vaue specification
+def: "A performance status value specification designed for classifying patients 16 years of age or older by their functional impairment." []
+is_a: OBI:0002356 ! performance status value specification
+
+[Term]
+id: OBI:0002989
+name: material supplier
+def: "A person or organization that provides material supplies to other people or organizations." []
+is_a: BFO:0000040 ! material entity
+relationship: RO:0000087 OBI:0000018 ! has role material supplier role
+
+[Term]
+id: OBI:0100051
+name: specimen
+def: "A material entity that is collected for potential use as an input upon which measurements or observations are performed." []
+is_a: BFO:0000040 ! material entity
+intersection_of: BFO:0000040 ! material entity
+intersection_of: RO:0000087 OBI:0000112 ! has role specimen role
+relationship: RO:0000087 OBI:0000112 ! has role specimen role
+
+[Term]
+id: OBI:0200000
+name: data transformation
+def: "A completely executed planned process that produces output data from input data." []
+is_a: COB:0000035 ! completely executed planned process
+relationship: OBI:0000293 IAO:0000027 {all_only="true"} ! has specified input data entity
+relationship: OBI:0000417 OBI:0200166 ! achieves_planned_objective data transformation objective
+
+[Term]
+id: OBI:0200033
+name: leave one out cross validation method
+def: "is a data transformation :  leave-one-out cross-validation (LOOCV) involves using a single observation from the original sample as the validation data, and the remaining observations as the training data. This is repeated such that each observation in the sample is used once as the validation data" []
+is_a: OBI:0000792 ! statistical model validation
+
+[Term]
+id: OBI:0200041
+name: k-means clustering
+def: "A k-means clustering is a data transformation which achieves a class discovery or partitioning objective, which takes as input a collection of objects (represented as points in multidimensional space) and which partitions them into a specified number k of clusters. The algorithm attempts to find the centers of natural clusters in the data. The most common form of the algorithm starts by partitioning the input points into k initial sets, either at random or using some heuristic data. It then calculates the mean point, or centroid, of each set. It constructs a new partition by associating each point with the closest centroid. Then the centroids are recalculated for the new clusters, and the algorithm repeated by alternate applications of these two steps until convergence, which is obtained when the points no longer switch clusters (or alternatively centroids are no longer changed)." []
+is_a: APOLLO_SV:00000796 ! dataset creating
+is_a: OBI:0200171 ! partitioning data transformation
+is_a: OBI:0200175 ! class discovery data transformation
+relationship: OBI:0000299 OBI:0000648 ! has specified output clustered data set
+relationship: OBI:0000417 OBI:0200178 ! achieves_planned_objective class discovery objective
+
+[Term]
+id: OBI:0200042
+name: hierarchical clustering
+def: "A hierarchical clustering is a data transformation which achieves a class discovery objective, which takes as input data item and builds a hierarchy of clusters. The traditional representation of this hierarchy is a tree (visualized by a dendrogram), with the individual input objects at one end (leaves) and a single cluster containing every object at the other (root)." []
+is_a: APOLLO_SV:00000796 ! dataset creating
+is_a: OBI:0200175 ! class discovery data transformation
+relationship: OBI:0000299 OBI:0000648 ! has specified output clustered data set
+relationship: OBI:0000417 OBI:0200178 ! achieves_planned_objective class discovery objective
+
+[Term]
+id: OBI:0200050
+name: dimensionality reduction
+def: "A dimensionality reduction is data partitioning which transforms each input m-dimensional vector (x_1, x_2, ..., x_m) into an output n-dimensional vector (y_1, y_2, ..., y_n), where n is smaller than m." []
+is_a: APOLLO_SV:00000796 ! dataset creating
+is_a: OBI:0200175 ! class discovery data transformation
+relationship: OBI:0000299 OBI:0000648 ! has specified output clustered data set
+relationship: OBI:0000417 OBI:0200178 ! achieves_planned_objective class discovery objective
+
+[Term]
+id: OBI:0200051
+name: principal components analysis dimensionality reduction
+def: "A principal components analysis dimensionality reduction is a dimensionality reduction achieved by applying principal components analysis and by keeping low-order principal components and excluding higher-order ones." []
+is_a: OBI:0200050 ! dimensionality reduction
+
+[Term]
+id: OBI:0200111
+name: data visualization
+def: "A planned process with the objective to graphically represent some data by inputing the data and outputting images, diagrams or animations." []
+is_a: COB:0000035 ! completely executed planned process
+relationship: OBI:0000293 IAO:0000027 ! has specified input data entity
+relationship: OBI:0000293 IAO:0000027 {all_only="true"} ! has specified input data entity
+
+[Term]
+id: OBI:0200166
+name: data transformation objective
+def: "An objective specification to transformation input data into output data" []
+is_a: IAO:0000005 ! objective specification
+
+[Term]
+id: OBI:0200171
+name: partitioning data transformation
+def: "A partitioning data transformation is a data transformation that has objective partitioning." []
+is_a: OBI:0200000 ! data transformation
+relationship: OBI:0000417 OBI:0200172 ! achieves_planned_objective partitioning objective
+
+[Term]
+id: OBI:0200172
+name: partitioning objective
+def: "A partitioning objective is a data transformation objective where the aim is to generate a collection of disjoint non-empty subsets whose union equals a non-empty input set." []
+is_a: OBI:0200166 ! data transformation objective
+
+[Term]
+id: OBI:0200175
+name: class discovery data transformation
+def: "A class discovery data transformation (sometimes called unsupervised classification) is a data transformation that has objective class discovery." []
+is_a: OBI:0200000 ! data transformation
+
+[Term]
+id: OBI:0200178
+name: class discovery objective
+def: "A class discovery objective (sometimes called unsupervised classification) is a data transformation objective where the aim is to organize input data  (typically vectors of attributes) into classes, where the number of classes and their specifications are not known a priori. Depending on usage, the class assignment can be definite or probabilistic." []
+is_a: OBI:0200166 ! data transformation objective
+
+[Term]
+id: OBI:0200179
+name: class prediction objective
+def: "A class prediction objective (sometimes called supervised classification) is a data transformation objective where the aim is to create a predictor from training data through a machine learning technique. The training data consist of pairs of objects (typically vectors of attributes) and\nclass labels for these objects. The resulting predictor can be used to attach class labels to any valid novel input object. Depending on usage, the prediction can be definite or probabilistic. A classification is learned from the training data and can then be tested on test data." []
+is_a: OBI:0200166 ! data transformation objective
+
+[Term]
+id: OBI:0200188
+name: cross validation objective
+def: "A cross validation objective is a data transformation objective in which the aim is to partition a sample of data into subsets such that the analysis is initially performed on a single subset, while the other subset(s) are retained for subsequent use in confirming and validating the initial analysis." []
+is_a: OBI:0200172 ! partitioning objective
+
+[Term]
+id: OBI:0200190
+name: clustered data visualization
+def: "A data visualization which has input of a clustered data set and produces an output of a report graph which is capable of rendering data of this type." []
+is_a: OBI:0200111 ! data visualization
+relationship: OBI:0000293 OBI:0000648 {all_only="true"} ! has specified input clustered data set
+
+[Term]
+id: PR:000000001
+name: protein
+def: "An amino acid chain that is produced de novo by ribosome-mediated translation of a genetically-encoded mRNA, and any derivatives thereof." []
+is_a: CHEBI:33695 ! information biomacromolecule
+is_a: PR:000018263 ! amino acid chain
+
+[Term]
+id: PR:000018263
+name: amino acid chain
+def: "An organic amino compound that consists of amino acid residues (unmodified amino-acid residues and/or modified amino-acid residues) linked by peptide bonds or derivatives of such bonds." []
+is_a: COB:0000013 ! molecule
+
+[Term]
+id: UBERON:0000061
+name: anatomical structure
+synonym: "biological structure" EXACT []
+is_a: UBERON:0000465 ! material anatomical entity
+relationship: RO:0002497 UBERON:0000071 ! existence ends during or before death stage
+
+[Term]
+id: UBERON:0000071
+name: death stage
+synonym: "death" RELATED []
+is_a: UBERON:0000105 ! life cycle stage
+relationship: RO:0002229 UBERON:0000104 ! ends life cycle
+
+[Term]
+id: UBERON:0000104
+name: life cycle
+synonym: "entire life cycle" EXACT []
+synonym: "entire lifespan" EXACT []
+synonym: "life" EXACT []
+synonym: "lifespan" EXACT []
+is_a: BFO:0000015 ! process
+relationship: RO:0002230 UBERON:0000071 ! ends with death stage
+
+[Term]
+id: UBERON:0000105
+name: life cycle stage
+is_a: BFO:0000015 ! process
+relationship: BFO:0000050 UBERON:0000104 ! part of life cycle
+
+[Term]
+id: UBERON:0000465
+name: material anatomical entity
+is_a: AOPO:0000244 ! organ term
+is_a: BFO:0000040 ! material entity
+is_a: UBERON:0001062 ! anatomical entity
+union_of: CL:0000000 ! cell
+union_of: COB:0000021 ! gross anatomical part
+union_of: COB:0000022 ! organism
+union_of: GO:0110165 ! cellular anatomical structure
+disjoint_from: UBERON:0000466 ! immaterial anatomical entity
+
+[Term]
+id: UBERON:0000466
+name: immaterial anatomical entity
+is_a: AOPO:0000244 ! organ term
+is_a: BFO:0000141 ! immaterial entity
+is_a: UBERON:0001062 ! anatomical entity
+
+[Term]
+id: UBERON:0001062
+name: anatomical entity
+is_a: BFO:0000004 ! independent continuant
+union_of: UBERON:0000465 ! material anatomical entity
+union_of: UBERON:0000466 ! immaterial anatomical entity
+
+[Typedef]
+id: AOPO:0000026
+name: has downstream key event
+def: "A relation between a key event relationship and the key event at its downstream end." []
+domain: AOPO:0000107 ! key event relationship
+range: AOPO:0000105 ! key event
+is_a: IAO:0000136 ! is about
+
+[Typedef]
+id: AOPO:0000048
+name: has upstream key event
+def: "A relation between a key event relationship and the key event at its upstream end." []
+comment: Referent processes: upstream KE causally upstream of (RO:0002411) downstream KE.
+domain: AOPO:0000107 ! key event relationship
+range: AOPO:0000105 ! key event
+is_a: IAO:0000136 ! is about
+
+[Typedef]
+id: AOPO:0100007
+name: has adverse outcome
+def: "A relation between an adverse outcome pathway and the key event that is its adverse outcome." []
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000061 ! adverse outcome
+is_a: AOPO:0100031 ! has key event
+
+[Typedef]
+id: AOPO:0100021
+name: has chemical entity
+def: "A relation between a stressor and a chemical that the stressor record is about." []
+comment: Specialised to IAO denotes: the stressor record denotes a particular chemical.
+domain: AOPO:0000224 ! stressor
+range: CHEBI:24431 ! chemical entity
+is_a: IAO:0000219 ! denotes
+
+[Typedef]
+id: AOPO:0100027
+name: has evidence
+def: "A relation between an assessed item (a key event relationship assessment, a stressor association or an applicability statement) and its evidence level." []
+range: AOPO:0000235 ! evidence level
+is_a: BFO:0000051 ! has part
+
+[Typedef]
+id: AOPO:0100031
+name: has key event
+def: "A relation between an adverse outcome pathway and a key event that is part of it." []
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000105 ! key event
+is_a: IAO:0000136 ! is about
+
+[Typedef]
+id: AOPO:0100032
+name: has key event relationship
+def: "A relation between an adverse outcome pathway and a key event relationship that is part of it." []
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000107 ! key event relationship
+is_a: BFO:0000051 ! has part
+
+[Typedef]
+id: AOPO:0100036
+name: has molecular initiating event
+def: "A relation between an adverse outcome pathway and the key event that is its molecular initiating event." []
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000119 ! molecular initiating event
+is_a: AOPO:0100031 ! has key event
+
+[Typedef]
+id: AOPO:0100056
+name: has stressor
+def: "A relation between an adverse outcome pathway and a stressor documented to initiate it." []
+comment: Specialised to IAO mentions: the AOP references but is not primarily about the stressor record.
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000224 ! stressor
+is_a: IAO:0000142 ! mentions
+
+[Typedef]
+id: AOPO:0100057
+name: has overall assessment
+def: "A relation between an adverse outcome pathway and its overall assessment." []
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000233 ! overall assessment
+is_a: BFO:0000051 ! has part
+
+[Typedef]
+id: AOPO:0100058
+name: has OECD status
+def: "A relation between an adverse outcome pathway and its OECD status." []
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000239 ! OECD status
+is_a: BFO:0000051 ! has part
+
+[Typedef]
+id: AOPO:0100059
+name: has wiki license
+def: "A relation between an adverse outcome pathway and the licence under which the AOP-Wiki publishes it." []
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000240 ! wiki license
+is_a: BFO:0000051 ! has part
+
+[Typedef]
+id: AOPO:0100060
+name: has external link
+def: "A relation between an adverse outcome pathway and an external link recorded for it." []
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000234 ! external link
+is_a: BFO:0000051 ! has part
+
+[Typedef]
+id: AOPO:0100061
+name: has biological event
+def: "A relation between a key event and a biological event that the key event describes." []
+comment: KE (process) to its component descriptor (ICE); inverse of an is-about, so not a has_part.
+domain: AOPO:0000105 ! key event
+range: AOPO:0000106 ! key event component
+
+[Typedef]
+id: AOPO:0100062
+name: has process
+def: "A relation between a biological event and the biological process that changes in it." []
+domain: AOPO:0000106 ! key event component
+range: AOPO:0000226 ! biological process
+is_a: IAO:0000136 ! is about
+
+[Typedef]
+id: AOPO:0100063
+name: has object
+def: "A relation between a biological event and the biological object that changes in it." []
+comment: Descriptor-level reference (the component is about the object term). The reality-layer relation is has_object_participant (RO:0000057) on the key-event process.
+domain: AOPO:0000106 ! key event component
+range: AOPO:0000227 ! biological object
+is_a: IAO:0000136 ! is about
+
+[Typedef]
+id: AOPO:0100064
+name: has action
+def: "A relation between a biological event and the biological action that specifies the direction or kind of change it represents." []
+comment: Records the direction/kind of change; not aboutness. Reality-layer counterpart: RO:0002304 / RO:0002305 (causally upstream of, positive/negative effect) on the KER, or a PATO quality of the key-event process.
+domain: AOPO:0000106 ! key event component
+range: AOPO:0000229 ! biological action
+
+[Typedef]
+id: AOPO:0100065
+name: has biological organization level
+def: "A relation between a key event and the biological organisation level at which it is measured." []
+comment: KE (process) to the organisation level at which it is measured; metadata, left unrefined.
+domain: AOPO:0000105 ! key event
+range: AOPO:0000238 ! biological organization level
+
+[Typedef]
+id: AOPO:0100066
+name: has cell term
+def: "A relation between a key event and the cell type in which the described change occurs." []
+domain: AOPO:0000105 ! key event
+range: AOPO:0000243 ! cell term
+is_a: BFO:0000066 ! occurs in
+
+[Typedef]
+id: AOPO:0100067
+name: has organ term
+def: "A relation between a key event and the organ or tissue in which the described change occurs." []
+domain: AOPO:0000105 ! key event
+range: AOPO:0000244 ! organ term
+is_a: BFO:0000066 ! occurs in
+
+[Typedef]
+id: AOPO:0100068
+name: has applicability
+def: "A relation between an adverse outcome pathway, key event or key event relationship and an applicability statement about it." []
+comment: Subject is described by the applicability statement (inverse of is-about); mixed ICE/process domain, left unrefined.
+range: AOPO:0000231 ! applicability statement
+
+[Typedef]
+id: AOPO:0100069
+name: has key event relationship assessment
+def: "A relation between an adverse outcome pathway and an assessment of one of its key event relationships." []
+domain: AOPO:0000062 ! adverse outcome pathway
+range: AOPO:0000245 ! key event relationship assessment
+is_a: BFO:0000051 ! has part
+
+[Typedef]
+id: AOPO:0100070
+name: has adjacency
+def: "A relation between a key event relationship assessment and the adjacency value it records." []
+domain: AOPO:0000245 ! key event relationship assessment
+range: AOPO:0000237 ! adjacency
+is_a: BFO:0000051 ! has part
+
+[Typedef]
+id: AOPO:0100071
+name: has quantitative understanding level
+def: "A relation between a key event relationship assessment and the quantitative understanding level it records." []
+domain: AOPO:0000245 ! key event relationship assessment
+range: AOPO:0000236 ! quantitative understanding level
+is_a: BFO:0000051 ! has part
+
+[Typedef]
+id: AOPO:0100072
+name: has weight of evidence
+def: "A relation between a key event relationship and its weight-of-evidence assessment." []
+domain: AOPO:0000107 ! key event relationship
+range: AOPO:0000089 ! weight of evidence
+is_a: BFO:0000051 ! has part
+
+[Typedef]
+id: AOPO:0100073
+name: has quantitative understanding
+def: "A relation between a key event relationship and its quantitative-understanding assessment." []
+domain: AOPO:0000107 ! key event relationship
+range: AOPO:0000129 ! quantitative understanding
+is_a: BFO:0000051 ! has part
+
+[Typedef]
+id: AOPO:0100074
+name: has stressor association
+def: "A relation between an adverse outcome pathway or key event and a stressor association that records one of its stressors with evidence." []
+comment: Subject is recorded by the stressor association; mixed ICE/process domain, left unrefined.
+range: AOPO:0000232 ! stressor association
+
+[Typedef]
+id: AOPO:0100075
+name: applies to taxon
+comment: NEW ID. Reality layer: in taxon (RO:0002162).
+domain: AOPO:0000231 ! applicability statement
+range: AOPO:0000230 ! taxonomy
+is_a: IAO:0000136 ! is about
+
+[Typedef]
+id: AOPO:0100076
+name: applies to sex
+comment: NEW ID.
+domain: AOPO:0000231 ! applicability statement
+range: AOPO:0000241 ! sex
+is_a: IAO:0000136 ! is about
+
+[Typedef]
+id: AOPO:0100077
+name: applies to life stage
+comment: NEW ID.
+domain: AOPO:0000231 ! applicability statement
+range: AOPO:0000242 ! life stage
+is_a: IAO:0000136 ! is about
+
+[Typedef]
+id: AOPO:0100078
+name: assesses key event relationship
+comment: NEW ID.
+domain: AOPO:0000245 ! key event relationship assessment
+range: AOPO:0000107 ! key event relationship
+is_a: IAO:0000136 ! is about
+
+[Typedef]
+id: AOPO:0100079
+name: associates stressor
+comment: NEW ID.
+domain: AOPO:0000232 ! stressor association
+range: AOPO:0000224 ! stressor
+is_a: IAO:0000136 ! is about
+
+[Typedef]
+id: AOPO:0100080
+name: has object participant
+def: "A relation between a key event and the biological object that participates in the change it represents." []
+comment: Reality-layer complement to has_object: the key-event process has the biological object as a participant.
+domain: AOPO:0000105 ! key event
+range: AOPO:0000227 ! biological object
+is_a: RO:0000057 ! has participant
+
+[Typedef]
+id: BFO:0000050
+name: part of
+def: "a core relation that holds between a part and its whole" []
+is_transitive: true
+is_a: RO:0002131 ! overlaps
+inverse_of: BFO:0000051 ! has part
+
+[Typedef]
+id: BFO:0000051
+name: has part
+def: "a core relation that holds between a whole and its part" []
+is_transitive: true
+is_a: RO:0002131 ! overlaps
+
+[Typedef]
+id: BFO:0000054
+name: realized in
+domain: BFO:0000017 ! realizable entity
+range: BFO:0000015 ! process
+inverse_of: BFO:0000055 ! realizes
+
+[Typedef]
+id: BFO:0000055
+name: realizes
+def: "Paraphrase of elucidation: a relation between a process and a realizable entity, where there is some material entity that is bearer of the realizable entity and participates in the process, and the realizable entity comes to be realized in the course of the process" []
+domain: BFO:0000015 ! process
+range: BFO:0000017 ! realizable entity
+
+[Typedef]
+id: BFO:0000062
+name: preceded by
+def: "x is preceded by y if and only if the time point at which y ends is before or equivalent to the time point at which x starts. Formally: x preceded by y iff ω(y) <= α(x), where α is a function that maps a process to a start point, and ω is a function that maps a process to an end point." []
+domain: BFO:0000003 ! occurrent
+range: BFO:0000003 ! occurrent
+holds_over_chain: BFO:0000050 BFO:0000062
+is_transitive: true
+is_a: RO:0002086 ! ends after
+inverse_of: BFO:0000063 ! precedes
+
+[Typedef]
+id: BFO:0000063
+name: precedes
+def: "x precedes y if and only if the time point at which x ends is before or equivalent to the time point at which y starts. Formally: x precedes y iff ω(x) <= α(y), where α is a function that maps a process to a start point, and ω is a function that maps a process to an end point." []
+domain: BFO:0000003 ! occurrent
+range: BFO:0000003 ! occurrent
+holds_over_chain: BFO:0000050 BFO:0000063
+is_transitive: true
+is_a: RO:0002222 ! temporally related to
+
+[Typedef]
+id: BFO:0000066
+name: occurs in
+def: "b occurs_in c =def b is a process and c is a material entity or immaterial entity& there exists a spatiotemporal region r and b occupies_spatiotemporal_region r.& forall(t) if b exists_at t then c exists_at t & there exist spatial regions s and s’ where & b spatially_projects_onto s at t& c is occupies_spatial_region s’ at t& s is a proper_continuant_part_of s’ at t" []
+domain: BFO:0000003 ! occurrent
+range: BFO:0000004 ! independent continuant
+holds_over_chain: BFO:0000050 BFO:0000066
+inverse_of: BFO:0000067 ! contains process
+transitive_over: BFO:0000050 ! part of
+
+[Typedef]
+id: BFO:0000067
+name: contains process
+def: "[copied from inverse property 'occurs in'] b occurs_in c =def b is a process and c is a material entity or immaterial entity& there exists a spatiotemporal region r and b occupies_spatiotemporal_region r.& forall(t) if b exists_at t then c exists_at t & there exist spatial regions s and s’ where & b spatially_projects_onto s at t& c is occupies_spatial_region s’ at t& s is a proper_continuant_part_of s’ at t" []
+
+[Typedef]
+id: IAO:0000136
+name: is about
+def: "A (currently) primitive relation that relates an information artifact to an entity." []
+domain: IAO:0000030 ! information content entity
+
+[Typedef]
+id: IAO:0000142
+name: mentions
+def: "An information artifact IA mentions an entity E exactly when it has a component/part that denotes E" []
+is_a: IAO:0000136 ! is about
+inverse_of: IAO:0000143 ! mentioned by
+
+[Typedef]
+id: IAO:0000143
+name: mentioned by
+def: "Inverse of the relation 'mentions'" []
+
+[Typedef]
+id: IAO:0000219
+name: denotes
+def: "A primitive, instance-level, relation obtaining between an information content entity and some portion of reality. Denotation is what happens when someone creates an information content entity E in order to specifically refer to something. The only relation between E and the thing is that E can be used to 'pick out' the thing. This relation connects those two together. Freedictionary.com sense 3: To signify directly; refer to specifically" []
+domain: IAO:0000030 ! information content entity
+range: BFO:0000001 ! entity
+is_a: IAO:0000136 ! is about
+inverse_of: IAO:0000235 ! denoted by
+
+[Typedef]
+id: IAO:0000235
+name: denoted by
+def: "inverse of the relation 'denotes'" []
+domain: BFO:0000001 ! entity
+range: IAO:0000030 ! information content entity
+
+[Typedef]
+id: OBI:0000293
+name: has specified input
+def: "The inverse property of is specified input of" []
+domain: COB:0000035 ! completely executed planned process
+is_a: RO:0000057 ! has participant
+inverse_of: OBI:0000295 ! is specified input of
+
+[Typedef]
+id: OBI:0000295
+name: is specified input of
+def: "A relation between a completely executed planned process and a continuant participating in that process that is not created during the process. The presence of the continuant during the process is explicitly specified in the plan specification which the process realizes the concretization of." []
+range: COB:0000035 ! completely executed planned process
+is_a: RO:0000056 ! participates in
+
+[Typedef]
+id: OBI:0000299
+name: has specified output
+def: "The inverse property of is specified output of" []
+domain: COB:0000035 ! completely executed planned process
+is_a: RO:0000057 ! has participant
+inverse_of: OBI:0000312 ! is specified output of
+
+[Typedef]
+id: OBI:0000312
+name: is specified output of
+def: "A relation between a completely executed planned process and a continuant participating in that process. The presence of the continuant at the end of the process is explicitly specified in the objective specification which the process realizes the concretization of." []
+range: COB:0000035 ! completely executed planned process
+is_a: RO:0000056 ! participates in
+
+[Typedef]
+id: OBI:0000417
+name: achieves_planned_objective
+def: "This relation obtains between a planned process and a objective specification when the criteria specified in the objective specification are met at the end of the planned process." []
+domain: COB:0000035 ! completely executed planned process
+range: IAO:0000005 ! objective specification
+inverse_of: OBI:0000833 ! objective_achieved_by
+
+[Typedef]
+id: OBI:0000833
+name: objective_achieved_by
+def: "This relation obtains between an objective specification and a planned process when the criteria specified in the objective specification are met at the end of the planned process." []
+domain: IAO:0000005 ! objective specification
+range: COB:0000035 ! completely executed planned process
+
+[Typedef]
+id: RO:0000052
+name: characteristic of
+def: "a relation between a specifically dependent continuant (the characteristic) and any other entity (the bearer), in which the characteristic depends on the bearer for its existence." []
+is_functional: true
+is_a: RO:0002314 ! characteristic of part of
+inverse_of: RO:0000053 ! has characteristic
+
+[Typedef]
+id: RO:0000053
+name: has characteristic
+def: "Inverse of characteristic_of" []
+range: BFO:0000020 ! specifically dependent continuant
+is_inverse_functional: true
+
+[Typedef]
+id: RO:0000056
+name: participates in
+def: "a relation between a continuant and a process, in which the continuant is somehow involved in the process" []
+domain: BFO:0000002 ! continuant
+range: BFO:0000003 ! occurrent
+inverse_of: RO:0000057 ! has participant
+
+[Typedef]
+id: RO:0000057
+name: has participant
+def: "a relation between a process and a continuant, in which the continuant is somehow involved in the process" []
+domain: BFO:0000003 ! occurrent
+range: BFO:0000002 ! continuant
+holds_over_chain: BFO:0000051 RO:0000057
+
+[Typedef]
+id: RO:0000058
+name: is concretized as
+def: "A relationship between a generically dependent continuant and a specifically dependent continuant or process, in which the generically dependent continuant depends on some independent continuant or process in virtue of the fact that the specifically dependent continuant or process also depends on that same independent continuant. A generically dependent continuant may be concretized as multiple specifically dependent continuants or processes." []
+domain: BFO:0000031 ! generically dependent continuant
+inverse_of: RO:0000059 ! concretizes
+
+[Typedef]
+id: RO:0000059
+name: concretizes
+def: "A relationship between a specifically dependent continuant or process and a generically dependent continuant, in which the generically dependent continuant depends on some independent continuant in virtue of the fact that the specifically dependent continuant or process also depends on that same independent continuant. Multiple specifically dependent continuants or processes can concretize the same generically dependent continuant." []
+range: BFO:0000031 ! generically dependent continuant
+
+[Typedef]
+id: RO:0000079
+name: function of
+def: "a relation between a function and an independent continuant (the bearer), in which the function specifically depends on the bearer for its existence" []
+domain: BFO:0000034 ! function
+is_a: RO:0000052 ! characteristic of
+inverse_of: RO:0000085 ! has function
+
+[Typedef]
+id: RO:0000080
+name: quality of
+def: "a relation between a quality and an independent continuant (the bearer), in which the quality specifically depends on the bearer for its existence" []
+is_a: RO:0000052 ! characteristic of
+inverse_of: RO:0000086 ! has quality
+
+[Typedef]
+id: RO:0000081
+name: role of
+def: "a relation between a role and an independent continuant (the bearer), in which the role specifically depends on the bearer for its existence" []
+is_a: RO:0000052 ! characteristic of
+inverse_of: RO:0000087 ! has role
+
+[Typedef]
+id: RO:0000085
+name: has function
+def: "a relation between an independent continuant (the bearer) and a function, in which the function specifically depends on the bearer for its existence" []
+domain: BFO:0000004 ! independent continuant
+range: BFO:0000034 ! function
+is_a: RO:0000053 ! has characteristic
+
+[Typedef]
+id: RO:0000086
+name: has quality
+def: "a relation between an independent continuant (the bearer) and a quality, in which the quality specifically depends on the bearer for its existence" []
+range: BFO:0000019 ! quality
+is_a: RO:0000053 ! has characteristic
+
+[Typedef]
+id: RO:0000087
+name: has role
+def: "a relation between an independent continuant (the bearer) and a role, in which the role specifically depends on the bearer for its existence" []
+domain: BFO:0000004 ! independent continuant
+range: BFO:0000023 ! role
+is_a: RO:0000053 ! has characteristic
+
+[Typedef]
+id: RO:0000091
+name: has disposition
+def: "a relation between an independent continuant (the bearer) and a disposition, in which the disposition specifically depends on the bearer for its existence" []
+domain: BFO:0000004 ! independent continuant
+range: BFO:0000016 ! disposition
+is_a: RO:0000053 ! has characteristic
+inverse_of: RO:0000092 ! disposition of
+
+[Typedef]
+id: RO:0000092
+name: disposition of
+def: "inverse of has disposition" []
+is_a: RO:0000052 ! characteristic of
+
+[Typedef]
+id: RO:0001015
+name: location of
+def: "a relation between two independent continuants, the location and the target, in which the target is entirely within the location" []
+is_transitive: true
+inverse_of: RO:0001025 ! located in
+
+[Typedef]
+id: RO:0001025
+name: located in
+def: "a relation between two independent continuants, the target and the location, in which the target is entirely within the location" []
+is_transitive: true
+transitive_over: BFO:0000050 ! part of
+
+[Typedef]
+id: RO:0002086
+name: ends after
+is_transitive: true
+is_a: RO:0002222 ! temporally related to
+
+[Typedef]
+id: RO:0002131
+name: overlaps
+def: "x overlaps y if and only if there exists some z such that x has part z and z part of y" []
+holds_over_chain: BFO:0000050 BFO:0000050
+holds_over_chain: BFO:0000051 RO:0002131
+is_symmetric: true
+is_a: RO:0002323 ! mereotopologically related to
+transitive_over: BFO:0000050 ! part of
+
+[Typedef]
+id: RO:0002162
+name: in taxon
+def: "x is in taxon y if an only if y is an organism, and the relationship between x and y is one of: part of (reflexive), developmentally preceded by, derives from, secreted by, expressed." []
+range: COB:0000022 ! organism
+holds_over_chain: RO:0002131 RO:0002162
+is_a: RO:0002320 ! evolutionarily related to
+
+[Typedef]
+id: RO:0002222
+name: temporally related to
+domain: BFO:0000003 ! occurrent
+range: BFO:0000003 ! occurrent
+
+[Typedef]
+id: RO:0002229
+name: ends
+def: "inverse of ends with" []
+is_a: BFO:0000050 ! part of
+is_a: RO:0002222 ! temporally related to
+inverse_of: RO:0002230 ! ends with
+
+[Typedef]
+id: RO:0002230
+name: ends with
+def: "x ends with y if and only if x has part y and the time point at which x ends is equivalent to the time point at which y ends. Formally: α(y) > α(x) ∧ ω(y) = ω(x), where α is a function that maps a process to a start point, and ω is a function that maps a process to an end point." []
+is_transitive: true
+is_a: BFO:0000051 ! has part
+is_a: RO:0002222 ! temporally related to
+
+[Typedef]
+id: RO:0002232
+name: has end location
+def: "x 'has end location' y if and only if there exists some process z such that x 'ends with' z and z 'occurs in' y" []
+domain: BFO:0000015 ! process
+range: BFO:0000004 ! independent continuant
+holds_over_chain: RO:0002230 BFO:0000066
+is_a: RO:0002479 ! has part that occurs in
+
+[Typedef]
+id: RO:0002304
+name: causally upstream of, positive effect
+def: "p is causally upstream of, positive effect q iff p is casually upstream of q, and the execution of p is required for the execution of q." []
+property_value: dcterms:creator https://orcid.org/0000-0002-6601-2165
+is_a: RO:0002411 ! causally upstream of
+is_a: RO:0004047 ! causally upstream of or within, positive effect
+
+[Typedef]
+id: RO:0002305
+name: causally upstream of, negative effect
+def: "p is causally upstream of, negative effect q iff p is casually upstream of q, and the execution of p decreases the execution of q." []
+property_value: dcterms:creator https://orcid.org/0000-0002-6601-2165
+is_a: RO:0002411 ! causally upstream of
+is_a: RO:0004046 ! causally upstream of or within, negative effect
+
+[Typedef]
+id: RO:0002314
+name: characteristic of part of
+def: "q characteristic of part of w if and only if there exists some p such that q inheres in p and p part of w." []
+is_a: RO:0002502 ! depends on
+transitive_over: BFO:0000050 ! part of
+
+[Typedef]
+id: RO:0002320
+name: evolutionarily related to
+def: "A relationship that holds via some environmental process" []
+
+[Typedef]
+id: RO:0002323
+name: mereotopologically related to
+def: "A mereological relationship or a topological relationship" []
+
+[Typedef]
+id: RO:0002350
+name: member of
+def: "is member of is a mereological relation between a item and a collection." []
+is_a: BFO:0000050 ! part of
+inverse_of: RO:0002351 ! has member
+
+[Typedef]
+id: RO:0002351
+name: has member
+def: "has member is a mereological relation between a collection and an item." []
+is_a: BFO:0000051 ! has part
+
+[Typedef]
+id: RO:0002379
+name: spatially coextensive with
+def: "x spatially_coextensive_with y if and inly if x and y have the same location" []
+is_a: RO:0002131 ! overlaps
+
+[Typedef]
+id: RO:0002404
+name: causally downstream of
+def: "inverse of upstream of" []
+is_a: BFO:0000062 ! preceded by
+is_a: RO:0002427 ! causally downstream of or within
+inverse_of: RO:0002411 ! causally upstream of
+
+[Typedef]
+id: RO:0002410
+name: causally related to
+
+[Typedef]
+id: RO:0002411
+name: causally upstream of
+def: "p is causally upstream of q iff p is causally related to q, the end of p precedes the end of q, and p is not an occurrent part of q." []
+is_transitive: true
+is_a: BFO:0000063 ! precedes
+is_a: RO:0002418 ! causally upstream of or within
+
+[Typedef]
+id: RO:0002418
+name: causally upstream of or within
+def: "p is 'causally upstream or within' q iff p is causally related to q, and the end of p precedes, or is coincident with, the end of q." []
+synonym: "affects" RELATED []
+is_transitive: true
+is_a: RO:0002501 ! causal relation between processes
+inverse_of: RO:0002427 ! causally downstream of or within
+transitive_over: BFO:0000050 ! part of
+
+[Typedef]
+id: RO:0002427
+name: causally downstream of or within
+def: "inverse of causally upstream of or within" []
+is_transitive: true
+is_a: RO:0002501 ! causal relation between processes
+
+[Typedef]
+id: RO:0002479
+name: has part that occurs in
+def: "p has part that occurs in c if and only if there exists some p1, such that p has_part p1, and p1 occurs in c." []
+domain: BFO:0000003 ! occurrent
+range: BFO:0000004 ! independent continuant
+
+[Typedef]
+id: RO:0002487
+name: relation between physical entity and a process or stage
+domain: BFO:0000004 ! independent continuant
+range: BFO:0000003 ! occurrent
+
+[Typedef]
+id: RO:0002497
+name: existence ends during or before
+def: "x existence ends during or before y if and only if the time point at which x ends is before or equivalent to the time point at which y ends." []
+holds_over_chain: BFO:0000050 RO:0002497
+is_a: RO:0002487 ! relation between physical entity and a process or stage
+transitive_over: BFO:0000050 ! part of
+transitive_over: BFO:0000063 ! precedes
+
+[Typedef]
+id: RO:0002501
+name: causal relation between processes
+def: "p is causally related to q if and only if p or any part of p and q or any part of q are linked by a chain of events where each event pair is one where the execution of p influences the execution of q. p may be upstream, downstream, part of, or a container of q." []
+domain: BFO:0000003 ! occurrent
+range: BFO:0000003 ! occurrent
+is_a: RO:0002410 ! causally related to
+
+[Typedef]
+id: RO:0002502
+name: depends on
+
+[Typedef]
+id: RO:0004046
+name: causally upstream of or within, negative effect
+is_a: RO:0002418 ! causally upstream of or within
+
+[Typedef]
+id: RO:0004047
+name: causally upstream of or within, positive effect
+is_a: RO:0002418 ! causally upstream of or within
+
+[Typedef]
+id: RO:0009501
+name: realized in response to
+def: "r 'realized in response to' s iff, r is a realizable (e.g. a plant trait such as responsivity to drought), s is an environmental stimulus (a process), and s directly causes the realization of r." []
+domain: BFO:0000017 ! realizable entity
+range: BFO:0000015 ! process
+holds_over_chain: BFO:0000054 RO:0002404
+is_a: RO:0002410 ! causally related to
+
+[Typedef]
+id: RO:0010001
+name: generically depends on
+def: "A generically dependent continuant *b* generically depends on an independent continuant *c* at time *t* means: there inheres in *c* a specifically deendent continuant which concretizes *b* at *t*." []
+synonym: "g-depends on" EXACT []
+domain: BFO:0000031 ! generically dependent continuant
+range: BFO:0000004 ! independent continuant
+holds_over_chain: RO:0000052 RO:0000058
+inverse_of: RO:0010002 ! is carrier of
+
+[Typedef]
+id: RO:0010002
+name: is carrier of
+def: "*b* is carrier of *c* at time *t* if and only if *c* *g-depends on* *b* at *t*" []
+domain: BFO:0000004 ! independent continuant
+range: BFO:0000031 ! generically dependent continuant
+holds_over_chain: RO:0000059 RO:0000053
+
+[Typedef]
+id: RO:0018030
+name: chemical relationship
+property_value: dcterms:creator https://orcid.org/0000-0003-4423-4370
+
+[Typedef]
+id: RO:0018033
+name: is deprotonated form of
+def: "A is a deprotonated form of B if and only if A is chemical entity that is a Brønsted–Lowry Base (i.e., can receive a proton) and by adding some nonzero number of protons transforms it into B.\n\nThis is a transitive relationship and follows this design pattern: https://oborel.github.io/obo-relations/direct-and-indirect-relations." []
+property_value: dcterms:creator https://orcid.org/0000-0003-4423-4370
+is_transitive: true
+is_a: RO:0018030 ! chemical relationship
+inverse_of: RO:0018034 ! is protonated form of
+
+[Typedef]
+id: RO:0018034
+name: is protonated form of
+def: "A is a protonated form of B if and only if A is chemical entity that is a Brønsted–Lowry Acid (i.e., can give up a proton) and by removing some nonzero number of protons transforms it into B.\n\nThis is a transitive relationship and follows this design pattern: https://oborel.github.io/obo-relations/direct-and-indirect-relations." []
+property_value: dcterms:creator https://orcid.org/0000-0003-4423-4370
+is_transitive: true
+is_a: RO:0018030 ! chemical relationship
+
+[Typedef]
+id: RO:0018036
+name: is tautomer of
+def: "Two chemicals are tautomers if they can be readily interconverted.\n\nThis commonly refers to prototropy in which a hydrogen's position is changed, such as between ketones and enols. This is also often observed in heterocyclic rings, e.g., ones containing nitrogens and/or have aryl functional groups containing heteroatoms." []
+synonym: "is desmotrope of" EXACT []
+property_value: dcterms:creator https://orcid.org/0000-0003-4423-4370
+is_symmetric: true
+is_transitive: true
+is_a: RO:0018030 ! chemical relationship
+
+[Typedef]
+id: RO:0018037
+name: is substitutent group from
+def: "Group A is a substituent group from Chemical B if A represents the functional part of A and includes information about where it is connected. A is not itself a chemical with a fully formed chemical graph, but is rather a partial graph with one or more connection points that can be used to attach to another chemical graph, typically as a functionalization." []
+property_value: dcterms:creator https://orcid.org/0000-0003-4423-4370
+is_a: RO:0018030 ! chemical relationship
+
+[Typedef]
+id: RO:0018040
+name: has parent hydride
+def: "Chemical A has parent hydride Chemical B if there exists a molecular graphical transformation where functional groups on A are replaced with hydrogens in order to yield B." []
+property_value: dcterms:creator https://orcid.org/0000-0003-4423-4370
+is_a: RO:0018030 ! chemical relationship
+
+[Typedef]
+id: RO:0020105
+name: is anatomical entity
+def: "This property only applies to anatomical entities." []
+domain: UBERON:0001062 ! anatomical entity
+

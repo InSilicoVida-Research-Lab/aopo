@@ -24,10 +24,10 @@ If your checkout path contains spaces, use Docker directly (see the repository R
 
 ## Links
 
-- [GitHub repository](https://github.com/InSilicoVida-Research-Lab/AOP-ontology)
-- [Issue tracker](https://github.com/InSilicoVida-Research-Lab/AOP-ontology/issues)
+- [GitHub repository](https://github.com/InSilicoVida-Research-Lab/aopo)
+- [Issue tracker](https://github.com/InSilicoVida-Research-Lab/aopo/issues)
 - [OBO Foundry PURL](http://purl.obolibrary.org/obo/aopo.owl)
 
 ## License
 
-Licensed under [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](https://github.com/InSilicoVida-Research-Lab/aopo/blob/main/LICENSE).

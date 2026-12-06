@@ -1,0 +1,2098 @@
+{
+  "graphs" : [ {
+    "id" : "http://purl.obolibrary.org/obo/aopo/aopo-simple.json",
+    "meta" : {
+      "basicPropertyValues" : [ {
+        "pred" : "http://purl.org/dc/terms/created",
+        "val" : "2026-09-25"
+      }, {
+        "pred" : "http://purl.org/dc/terms/creator",
+        "val" : "https://orcid.org/0000-0001-8345-1349"
+      }, {
+        "pred" : "http://purl.org/dc/terms/creator",
+        "val" : "https://orcid.org/0000-0002-7685-9140"
+      }, {
+        "pred" : "http://purl.org/dc/terms/creator",
+        "val" : "https://orcid.org/0000-0002-9795-5967"
+      }, {
+        "pred" : "http://purl.org/dc/terms/creator",
+        "val" : "https://orcid.org/0000-0003-0593-2598"
+      }, {
+        "pred" : "http://purl.org/dc/terms/creator",
+        "val" : "https://orcid.org/0000-0003-2230-0840"
+      }, {
+        "pred" : "http://purl.org/dc/terms/creator",
+        "val" : "https://orcid.org/0009-0004-2207-3937"
+      }, {
+        "pred" : "http://purl.org/dc/terms/description",
+        "val" : "An OBO-aligned ontology for adverse outcome pathways (AOPs) in computational toxicology, built from a BFO-aligned AOP core (AOP-Core) and a pluggable AOP-Wiki module."
+      }, {
+        "pred" : "http://purl.org/dc/terms/license",
+        "val" : "https://creativecommons.org/licenses/by/4.0/"
+      }, {
+        "pred" : "http://purl.org/dc/terms/modified",
+        "val" : "2026-12-06"
+      }, {
+        "pred" : "http://purl.org/dc/terms/title",
+        "val" : "Adverse Outcome Pathway Ontology"
+      }, {
+        "pred" : "http://www.w3.org/2000/01/rdf-schema#label",
+        "val" : "Adverse Outcome Pathway Ontology"
+      }, {
+        "pred" : "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+        "val" : "https://github.com/InSilicoVida-Research-Lab/aopo"
+      }, {
+        "pred" : "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+        "val" : "https://insilicovida-research-lab.github.io/aopo/"
+      }, {
+        "pred" : "http://www.w3.org/2002/07/owl#versionInfo",
+        "val" : "2026-12-06"
+      } ],
+      "version" : "http://purl.obolibrary.org/obo/aopo/releases/2026-12-06/aopo-simple.json"
+    },
+    "nodes" : [ {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000061",
+      "lbl" : "adverse outcome",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A key event of regulatory significance, at the individual or population level, that constitutes the terminal adverse endpoint of an adverse outcome pathway."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000062",
+      "lbl" : "adverse outcome pathway",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An information content entity that represents the causal sequence of key events linking a molecular initiating event to an adverse outcome, together with the evidence assessment of the linkage, as curated in an AOP knowledge base such as the AOP-Wiki."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000089",
+      "lbl" : "weight of evidence",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An information content entity that holds the weight-of-evidence assessment of a key event relationship: its overall rating and the descriptions of biological plausibility, empirical support and uncertainties or inconsistencies."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000105",
+      "lbl" : "key event",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A biological process representing a measurable change in biological state that is essential to the progression of an adverse outcome pathway."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000106",
+      "lbl" : "key event component",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An information content entity that describes a key event as a (biological process, object, action) triple whose parts are terms drawn from domain ontologies (GO, CL, UBERON, ChEBI, PR). In the AOP-Wiki schema this is the biological-event."
+        },
+        "synonyms" : [ {
+          "pred" : "hasRelatedSynonym",
+          "val" : "biological event"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000107",
+      "lbl" : "key event relationship",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An information content entity asserting a scientifically supported, directional causal linkage between an upstream key event and a downstream key event, together with the weight of evidence for that linkage."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000119",
+      "lbl" : "molecular initiating event",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "The causally upstream-most key event: a molecular-level interaction in which a stressor perturbs a biological target and that starts an adverse outcome pathway."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000129",
+      "lbl" : "quantitative understanding",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An information content entity that holds the quantitative-understanding assessment of a key event relationship: its description, supporting evidence, response-response relationship, time scale and feedforward or feedback loops."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000224",
+      "lbl" : "stressor",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An information content entity that describes an agent, typically a chemical or a defined mixture, documented to initiate one or more adverse outcome pathways through a molecular initiating event."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000226",
+      "lbl" : "biological process",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A biological process."
+        },
+        "comments" : [ "AOPO's local alias for the Gene Ontology biological process root: it denotes exactly the same processes. It exists so that the key-event-component process slot has an AOPO-namespace range rather than hard-coding GO. Any GO biological process is a biological_process and vice versa." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000227",
+      "lbl" : "biological object",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A material entity (protein, chemical entity, cell, anatomical structure, cellular component or population) that a key event component references as the entity that changes in the key event."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000229",
+      "lbl" : "biological action",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A categorical value specification that specifies the direction or kind of change (for example increased, decreased, occurrence, disrupted, functional change) that a biological event represents in its object or process."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000230",
+      "lbl" : "taxonomy",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An organism."
+        },
+        "comments" : [ "AOPO's local alias for the NCBITaxon organism root: it denotes exactly the same organisms. Used as the range of applies_to_taxon. It is not restricted to taxa that an AOP has been declared applicable to — that restriction lives on the applicability statement, not on this class." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000231",
+      "lbl" : "applicability statement",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An information content entity that records that an adverse outcome pathway, key event or key event relationship applies to a taxon, a sex or a life stage, together with the evidence level for that applicability."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000232",
+      "lbl" : "stressor association",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An information content entity that records that a stressor is documented to initiate an adverse outcome pathway or to trigger a key event, together with the evidence level for that association."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000233",
+      "lbl" : "overall assessment",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An information content entity that holds the overall assessment of an adverse outcome pathway: its description, domain of applicability, key event essentiality summary, weight-of-evidence summary, known modulating factors and quantitative considerations."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000234",
+      "lbl" : "external link",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An information content entity that records a web resource outside the AOP knowledge base that an adverse outcome pathway entry links to, with its URL, title and source."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000235",
+      "lbl" : "evidence level",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A categorical value specification that specifies the strength of the weight of evidence assigned by AOP developers to a key event relationship, a stressor association or an applicability statement (high, moderate, low, not specified)."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000236",
+      "lbl" : "quantitative understanding level",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A categorical value specification that specifies the degree to which the quantitative relationship between an upstream and a downstream key event is understood (high, moderate, low, not specified)."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000237",
+      "lbl" : "adjacency",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A categorical value specification that specifies whether a key event relationship links two key events that are directly adjacent in an adverse outcome pathway or are separated by intermediate key events."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000238",
+      "lbl" : "biological organization level",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A categorical value specification that specifies the level of biological organisation at which a key event is measured (molecular, cellular, tissue, organ, individual, population)."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000239",
+      "lbl" : "OECD status",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A categorical value specification that specifies the stage of an adverse outcome pathway in the OECD AOP development programme review process (under development, under review, WPHA/WNT endorsed)."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000240",
+      "lbl" : "wiki license",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A categorical value specification that specifies the licence under which the AOP-Wiki publishes an adverse outcome pathway (all rights reserved, BY-SA, open for adoption)."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000241",
+      "lbl" : "sex",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A categorical value specification that specifies the sex or sexes to which an adverse outcome pathway, key event or key event relationship applies."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000242",
+      "lbl" : "life stage",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A categorical value specification that specifies the life stage or developmental period to which an adverse outcome pathway, key event or key event relationship applies."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000243",
+      "lbl" : "cell term",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A cell."
+        },
+        "comments" : [ "AOPO's local alias for the Cell Ontology cell root: it denotes exactly the same cells. Used as the range of the key-event cell slot. It is not restricted to cells in which a key event occurs — that restriction lives on the key event, not on this class." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000244",
+      "lbl" : "organ term",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An anatomical entity."
+        },
+        "comments" : [ "AOPO's local alias for the UBERON anatomical entity root: it denotes exactly the same entities. Used as the range of the key-event organ slot. It is not restricted to organs or tissues in which a key event occurs — that restriction lives on the key event, not on this class." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000245",
+      "lbl" : "key event relationship assessment",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An information content entity that records, for one key event relationship as used in one adverse outcome pathway, its adjacency, its evidence level and its quantitative understanding level."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000246",
+      "lbl" : "stressor role",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A role borne by a material entity (e.g. a chemical) in virtue of which it perturbs a biological target, realized in a molecular initiating event."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000247",
+      "lbl" : "adverse outcome role",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A role assigned to a key event in virtue of its regulatory significance as the terminal, adverse endpoint of an adverse outcome pathway."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000026",
+      "lbl" : "has downstream key event",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between a key event relationship and the key event at its downstream end."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0000048",
+      "lbl" : "has upstream key event",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between a key event relationship and the key event at its upstream end."
+        },
+        "comments" : [ "Referent processes: upstream KE causally upstream of (RO:0002411) downstream KE." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100007",
+      "lbl" : "has adverse outcome",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between an adverse outcome pathway and the key event that is its adverse outcome."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100021",
+      "lbl" : "has chemical entity",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between a stressor and a chemical that the stressor record is about."
+        },
+        "comments" : [ "Specialised to IAO denotes: the stressor record denotes a particular chemical." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100027",
+      "lbl" : "has evidence",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between an assessed item (a key event relationship assessment, a stressor association or an applicability statement) and its evidence level."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100031",
+      "lbl" : "has key event",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between an adverse outcome pathway and a key event that is part of it."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100032",
+      "lbl" : "has key event relationship",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between an adverse outcome pathway and a key event relationship that is part of it."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100036",
+      "lbl" : "has molecular initiating event",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between an adverse outcome pathway and the key event that is its molecular initiating event."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100056",
+      "lbl" : "has stressor",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between an adverse outcome pathway and a stressor documented to initiate it."
+        },
+        "comments" : [ "Specialised to IAO mentions: the AOP references but is not primarily about the stressor record." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100057",
+      "lbl" : "has overall assessment",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between an adverse outcome pathway and its overall assessment."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100058",
+      "lbl" : "has OECD status",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between an adverse outcome pathway and its OECD status."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100059",
+      "lbl" : "has wiki license",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between an adverse outcome pathway and the licence under which the AOP-Wiki publishes it."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100060",
+      "lbl" : "has external link",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between an adverse outcome pathway and an external link recorded for it."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100061",
+      "lbl" : "has biological event",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between a key event and a biological event that the key event describes."
+        },
+        "comments" : [ "KE (process) to its component descriptor (ICE); inverse of an is-about, so not a has_part." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100062",
+      "lbl" : "has process",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between a biological event and the biological process that changes in it."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100063",
+      "lbl" : "has object",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between a biological event and the biological object that changes in it."
+        },
+        "comments" : [ "Descriptor-level reference (the component is about the object term). The reality-layer relation is has_object_participant (RO:0000057) on the key-event process." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100064",
+      "lbl" : "has action",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between a biological event and the biological action that specifies the direction or kind of change it represents."
+        },
+        "comments" : [ "Records the direction/kind of change; not aboutness. Reality-layer counterpart: RO:0002304 / RO:0002305 (causally upstream of, positive/negative effect) on the KER, or a PATO quality of the key-event process." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100065",
+      "lbl" : "has biological organization level",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between a key event and the biological organisation level at which it is measured."
+        },
+        "comments" : [ "KE (process) to the organisation level at which it is measured; metadata, left unrefined." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100066",
+      "lbl" : "has cell term",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between a key event and the cell type in which the described change occurs."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100067",
+      "lbl" : "has organ term",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between a key event and the organ or tissue in which the described change occurs."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100068",
+      "lbl" : "has applicability",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between an adverse outcome pathway, key event or key event relationship and an applicability statement about it."
+        },
+        "comments" : [ "Subject is described by the applicability statement (inverse of is-about); mixed ICE/process domain, left unrefined." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100069",
+      "lbl" : "has key event relationship assessment",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between an adverse outcome pathway and an assessment of one of its key event relationships."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100070",
+      "lbl" : "has adjacency",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between a key event relationship assessment and the adjacency value it records."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100071",
+      "lbl" : "has quantitative understanding level",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between a key event relationship assessment and the quantitative understanding level it records."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100072",
+      "lbl" : "has weight of evidence",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between a key event relationship and its weight-of-evidence assessment."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100073",
+      "lbl" : "has quantitative understanding",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between a key event relationship and its quantitative-understanding assessment."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100074",
+      "lbl" : "has stressor association",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between an adverse outcome pathway or key event and a stressor association that records one of its stressors with evidence."
+        },
+        "comments" : [ "Subject is recorded by the stressor association; mixed ICE/process domain, left unrefined." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100075",
+      "lbl" : "applies to taxon",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "NEW ID. Reality layer: in taxon (RO:0002162)." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100076",
+      "lbl" : "applies to sex",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "NEW ID." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100077",
+      "lbl" : "applies to life stage",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "NEW ID." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100078",
+      "lbl" : "assesses key event relationship",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "NEW ID." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100079",
+      "lbl" : "associates stressor",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "comments" : [ "NEW ID." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0100080",
+      "lbl" : "has object participant",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A relation between a key event and the biological object that participates in the change it represents."
+        },
+        "comments" : [ "Reality-layer complement to has_object: the key-event process has the biological object as a participant." ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/BFO_0000051",
+      "lbl" : "has part",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "a core relation that holds between a whole and its part"
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/BFO_0000054",
+      "lbl" : "realized in",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/BFO_0000055",
+      "lbl" : "realizes",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "Paraphrase of elucidation: a relation between a process and a realizable entity, where there is some material entity that is bearer of the realizable entity and participates in the process, and the realizable entity comes to be realized in the course of the process"
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/BFO_0000066",
+      "lbl" : "occurs in",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "b occurs_in c =def b is a process and c is a material entity or immaterial entity& there exists a spatiotemporal region r and b occupies_spatiotemporal_region r.& forall(t) if b exists_at t then c exists_at t & there exist spatial regions s and s’ where & b spatially_projects_onto s at t& c is occupies_spatial_region s’ at t& s is a proper_continuant_part_of s’ at t"
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/IAO_0000136",
+      "lbl" : "is about",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A (currently) primitive relation that relates an information artifact to an entity."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/IAO_0000142",
+      "lbl" : "mentions",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "An information artifact IA mentions an entity E exactly when it has a component/part that denotes E"
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/IAO_0000219",
+      "lbl" : "denotes",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A primitive, instance-level, relation obtaining between an information content entity and some portion of reality. Denotation is what happens when someone creates an information content entity E in order to specifically refer to something. The only relation between E and the thing is that E can be used to 'pick out' the thing. This relation connects those two together. Freedictionary.com sense 3: To signify directly; refer to specifically"
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RO_0000052",
+      "lbl" : "characteristic of",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "a relation between a specifically dependent continuant (the characteristic) and any other entity (the bearer), in which the characteristic depends on the bearer for its existence."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RO_0000057",
+      "lbl" : "has participant",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "a relation between a process and a continuant, in which the continuant is somehow involved in the process"
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RO_0000087",
+      "lbl" : "has role",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "a relation between an independent continuant (the bearer) and a role, in which the role specifically depends on the bearer for its existence"
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RO_0001025",
+      "lbl" : "located in",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "a relation between two independent continuants, the target and the location, in which the target is entirely within the location"
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RO_0002162",
+      "lbl" : "in taxon",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "x is in taxon y if an only if y is an organism, and the relationship between x and y is one of: part of (reflexive), developmentally preceded by, derives from, secreted by, expressed."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RO_0002304",
+      "lbl" : "causally upstream of, positive effect",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "p is causally upstream of, positive effect q iff p is casually upstream of q, and the execution of p is required for the execution of q."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/creator",
+          "val" : "https://orcid.org/0000-0002-6601-2165"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RO_0002305",
+      "lbl" : "causally upstream of, negative effect",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "p is causally upstream of, negative effect q iff p is casually upstream of q, and the execution of p decreases the execution of q."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/creator",
+          "val" : "https://orcid.org/0000-0002-6601-2165"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/RO_0002411",
+      "lbl" : "causally upstream of",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "p is causally upstream of q iff p is causally related to q, the end of p precedes the end of q, and p is not an occurrent part of q."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200001",
+      "lbl" : "has synonym",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "An alternative name of a chemical, stressor or ontology term record."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200002",
+      "lbl" : "has source",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The external ontology or database from which a term record (biological process, object, action, taxon, cell term, organ term) was taken."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200003",
+      "lbl" : "has source ID",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The identifier of a term record in its external source ontology or database."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200004",
+      "lbl" : "title",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The full name of an adverse outcome pathway, key event or key event relationship as displayed in the knowledge base."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200005",
+      "lbl" : "short name",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The abbreviated name of an adverse outcome pathway or key event."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200006",
+      "lbl" : "description",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of an adverse outcome pathway, key event, key event relationship or stressor."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200007",
+      "lbl" : "abstract",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text abstract of an adverse outcome pathway."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200008",
+      "lbl" : "references",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text list of literature references supporting an adverse outcome pathway, key event or key event relationship."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200009",
+      "lbl" : "creation timestamp",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The date and time at which a record was created in the knowledge base."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200010",
+      "lbl" : "last modification timestamp",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The date and time at which a record was last modified in the knowledge base."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200011",
+      "lbl" : "CAS RN",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The Chemical Abstracts Service registry number of a chemical."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200012",
+      "lbl" : "InChIKey",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The hashed International Chemical Identifier of a chemical."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200013",
+      "lbl" : "DSSTox ID",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The identifier of a chemical in the US EPA DSSTox database."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200014",
+      "lbl" : "preferred name",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The preferred name of a chemical."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200015",
+      "lbl" : "user term",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The name under which an AOP developer entered a chemical for a stressor."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200016",
+      "lbl" : "exposure characterization",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of how exposure to a stressor occurs."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200017",
+      "lbl" : "measurement methodology",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of how a key event is measured."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200018",
+      "lbl" : "evidence supporting taxonomic applicability",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of the evidence for the taxonomic domain of applicability of a key event or key event relationship."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200019",
+      "lbl" : "associated tests",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of assays or test guidelines associated with a key event."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200020",
+      "lbl" : "evidence supporting chemical initiation",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of the evidence that chemicals initiate a molecular initiating event."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200021",
+      "lbl" : "examples",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text examples given for an adverse outcome."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200022",
+      "lbl" : "regulatory relevance",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of the regulatory relevance of an adverse outcome."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200023",
+      "lbl" : "evidence collection strategy",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of how evidence for a key event relationship was collected."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200024",
+      "lbl" : "known modulating factors",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of factors that modulate a key event relationship or an adverse outcome pathway."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200025",
+      "lbl" : "weight of evidence value",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text overall weight-of-evidence statement for a key event relationship."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200026",
+      "lbl" : "biological plausibility",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of the biological plausibility of a key event relationship."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200027",
+      "lbl" : "empirical support",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of the empirical support for the linkage of a key event relationship."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200028",
+      "lbl" : "uncertainties or inconsistencies",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of uncertainties and inconsistencies in the evidence for a key event relationship."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200029",
+      "lbl" : "response response relationship",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of the quantitative relationship between the responses of the upstream and downstream key events of a key event relationship."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200030",
+      "lbl" : "time scale",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of the time between the upstream and downstream key events of a key event relationship."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200031",
+      "lbl" : "feedforward feedback loops",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of feedforward or feedback loops affecting a key event relationship."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200032",
+      "lbl" : "key event essentiality summary",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text summary of the essentiality of the key events of an adverse outcome pathway."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200033",
+      "lbl" : "weight of evidence summary",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text summary of the overall weight of evidence of an adverse outcome pathway."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200034",
+      "lbl" : "quantitative considerations",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of quantitative considerations in the overall assessment of an adverse outcome pathway."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200035",
+      "lbl" : "applicability description",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of the domain of applicability of an adverse outcome pathway."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200036",
+      "lbl" : "background",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text background section of an adverse outcome pathway."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200037",
+      "lbl" : "development strategy",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of the strategy followed in developing an adverse outcome pathway."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200038",
+      "lbl" : "potential applications",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The free-text description of the potential regulatory or research applications of an adverse outcome pathway."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200039",
+      "lbl" : "point of contact",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The person responsible for an adverse outcome pathway entry."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200040",
+      "lbl" : "authors",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The authors of an adverse outcome pathway entry."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200041",
+      "lbl" : "coach",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "A person who coached the development of an adverse outcome pathway entry."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200042",
+      "lbl" : "OECD project",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The OECD AOP development programme project number of an adverse outcome pathway."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200043",
+      "lbl" : "handbook version",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The version of the AOP developers' handbook that an adverse outcome pathway entry follows."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200044",
+      "lbl" : "URL",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The web address of an external link."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0200045",
+      "lbl" : "link source",
+      "type" : "PROPERTY",
+      "propertyType" : "DATA",
+      "meta" : {
+        "definition" : {
+          "val" : "The name of the website or resource that an external link points to."
+        }
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300001",
+      "lbl" : "adjacent",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300002",
+      "lbl" : "all rights reserved",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300003",
+      "lbl" : "asexual",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300004",
+      "lbl" : "biosphere",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300005",
+      "lbl" : "BY-SA",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300006",
+      "lbl" : "cellular",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300007",
+      "lbl" : "communities",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300008",
+      "lbl" : "ecosystem",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300009",
+      "lbl" : "ESCA approved",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300010",
+      "lbl" : "female",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300011",
+      "lbl" : "hermaphrodite",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300012",
+      "lbl" : "high evidence level",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "synonyms" : [ {
+          "pred" : "hasRelatedSynonym",
+          "val" : "high"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300013",
+      "lbl" : "individual",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300014",
+      "lbl" : "low evidence level",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "synonyms" : [ {
+          "pred" : "hasRelatedSynonym",
+          "val" : "low"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300015",
+      "lbl" : "male",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300016",
+      "lbl" : "mixed",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300017",
+      "lbl" : "moderate evidence level",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "synonyms" : [ {
+          "pred" : "hasRelatedSynonym",
+          "val" : "moderate"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300018",
+      "lbl" : "molecular",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300019",
+      "lbl" : "non-adjacent",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300020",
+      "lbl" : "evidence level not specified",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "synonyms" : [ {
+          "pred" : "hasRelatedSynonym",
+          "val" : "not specified"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300021",
+      "lbl" : "open for adoption",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300022",
+      "lbl" : "organ",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300023",
+      "lbl" : "organ system",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300024",
+      "lbl" : "organelle",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300025",
+      "lbl" : "population",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300026",
+      "lbl" : "high quantitative understanding",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "synonyms" : [ {
+          "pred" : "hasRelatedSynonym",
+          "val" : "high"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300027",
+      "lbl" : "low quantitative understanding",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "synonyms" : [ {
+          "pred" : "hasRelatedSynonym",
+          "val" : "low"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300028",
+      "lbl" : "moderate quantitative understanding",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "synonyms" : [ {
+          "pred" : "hasRelatedSynonym",
+          "val" : "moderate"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300029",
+      "lbl" : "quantitative understanding not specified",
+      "type" : "INDIVIDUAL",
+      "meta" : {
+        "synonyms" : [ {
+          "pred" : "hasRelatedSynonym",
+          "val" : "not specified"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300030",
+      "lbl" : "species",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300031",
+      "lbl" : "third gender",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300032",
+      "lbl" : "tissue",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300033",
+      "lbl" : "under development",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300034",
+      "lbl" : "under review",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300035",
+      "lbl" : "unspecific",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/AOPO_0300036",
+      "lbl" : "WPHA/WNT endorsed",
+      "type" : "INDIVIDUAL"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/IAO_0000115",
+      "lbl" : "definition",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION",
+      "meta" : {
+        "definition" : {
+          "val" : "The official definition, explaining the meaning of a class or property. Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions."
+        }
+      }
+    }, {
+      "id" : "http://purl.org/dc/elements/1.1/title",
+      "lbl" : "Title",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/created",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/creator",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/description",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/license",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/modified",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://purl.org/dc/terms/title",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION"
+    }, {
+      "id" : "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym",
+      "lbl" : "has exact synonym",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION",
+      "meta" : {
+        "definition" : {
+          "val" : "An alternative label for a class or property which has the exact same meaning than the preferred name/primary label."
+        }
+      }
+    }, {
+      "id" : "http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym",
+      "lbl" : "has related synonym",
+      "type" : "PROPERTY",
+      "propertyType" : "ANNOTATION",
+      "meta" : {
+        "definition" : {
+          "val" : "An alternative label for a class or property that has been used synonymously with the primary term name, but the usage is not strictly correct."
+        }
+      }
+    } ],
+    "edges" : [ {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000061",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000105"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000061",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000055",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000247"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000062",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100007",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000061"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000062",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100036",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000119"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000062",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100056",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000224"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000062",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100057",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000233"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000062",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100058",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000239"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000062",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100059",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000240"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000062",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100060",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000234"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000062",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100069",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000245"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000062",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100074",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000232"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000062",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000051",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000107"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000089",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100027",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000235"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000105",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100061",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000106"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000105",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100065",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000238"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000105",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100066",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000243"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000105",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100067",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000244"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000105",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100068",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000231"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000105",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100080",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000227"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000106",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100062",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000226"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000106",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100063",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000227"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000106",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100064",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000229"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000107",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0000026",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000105"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000107",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0000048",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000105"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000107",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100068",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000231"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000107",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100072",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000089"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000107",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100073",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000129"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000119",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000105"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000230",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000244"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000231",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100027",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000235"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000231",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100075",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000230"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000231",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100076",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000241"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000231",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100077",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000242"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000232",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100027",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000235"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000232",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100079",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000224"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000243",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000244"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000245",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100027",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000235"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000245",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100070",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000237"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000245",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100071",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000236"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000245",
+      "pred" : "http://purl.obolibrary.org/obo/AOPO_0100078",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000107"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000246",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000054",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000119"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000247",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000054",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000061"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300001",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000237"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300002",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000240"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300003",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000241"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300004",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000238"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300005",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000240"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300006",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000238"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300007",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000238"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300008",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000238"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300009",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000239"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300010",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000241"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300011",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000241"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300012",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000235"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300013",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000238"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300014",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000235"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300015",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000241"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300016",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000241"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300017",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000235"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300018",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000238"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300019",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000237"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300020",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000235"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300021",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000240"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300022",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000238"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300023",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000238"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300024",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000238"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300025",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000238"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300026",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000236"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300027",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000236"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300028",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000236"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300029",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000236"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300030",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000238"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300031",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000241"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300032",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000238"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300033",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000239"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300034",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000239"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300035",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000241"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0300036",
+      "pred" : "type",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0000239"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000026",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000136"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0000048",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000136"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100007",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0100031"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100021",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000219"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100027",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000051"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100031",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000136"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100032",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000051"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100036",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/AOPO_0100031"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100056",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000142"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100057",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000051"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100058",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000051"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100059",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000051"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100060",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000051"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100062",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000136"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100063",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000136"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100066",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000066"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100067",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000066"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100069",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000051"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100070",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000051"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100071",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000051"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100072",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000051"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100073",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000051"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100075",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000136"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100076",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000136"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100077",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000136"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100078",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000136"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100079",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000136"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/AOPO_0100080",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/RO_0000057"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/IAO_0000142",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000136"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/IAO_0000219",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000136"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RO_0002304",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/RO_0002411"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/RO_0002305",
+      "pred" : "subPropertyOf",
+      "obj" : "http://purl.obolibrary.org/obo/RO_0002411"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/BFO_0000054",
+      "pred" : "inverseOf",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000055"
+    } ],
+    "domainRangeAxioms" : [ {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0000026",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000107" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000105" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0000048",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000107" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000105" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100007",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000062" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000061" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100021",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000224" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100031",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000062" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000105" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100032",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000062" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000107" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100036",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000062" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000119" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100056",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000062" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000224" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100057",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000062" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000233" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100058",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000062" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000239" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100059",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000062" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000240" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100060",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000062" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000234" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100061",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000105" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000106" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100062",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000106" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000226" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100063",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000106" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000227" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100064",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000106" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000229" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100065",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000105" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000238" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100066",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000105" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000243" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100067",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000105" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000244" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100069",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000062" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000245" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100070",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000245" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000237" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100071",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000245" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000236" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100072",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000107" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000089" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100073",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000107" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000129" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100075",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000231" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000230" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100076",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000231" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000241" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100077",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000231" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000242" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100078",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000245" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000107" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100079",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000232" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000224" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100080",
+      "domainClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000105" ],
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000227" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100027",
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000235" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100068",
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000231" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/AOPO_0100074",
+      "rangeClassIds" : [ "http://purl.obolibrary.org/obo/AOPO_0000232" ]
+    } ],
+    "propertyChainAxioms" : [ {
+      "predicateId" : "http://purl.obolibrary.org/obo/RO_0000057",
+      "chainPredicateIds" : [ "http://purl.obolibrary.org/obo/BFO_0000051", "http://purl.obolibrary.org/obo/BFO_0000055", "http://purl.obolibrary.org/obo/RO_0000052" ]
+    }, {
+      "predicateId" : "http://purl.obolibrary.org/obo/RO_0000057",
+      "chainPredicateIds" : [ "http://purl.obolibrary.org/obo/BFO_0000051", "http://purl.obolibrary.org/obo/RO_0000057" ]
+    } ]
+  } ]
+}

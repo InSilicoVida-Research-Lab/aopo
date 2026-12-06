@@ -36,8 +36,8 @@ dependencies:
 - id: hp
 tracker: https://github.com/aop-ontology/noname/issues
 license:
-  url: http://creativecommons.org/licenses/by/3.0/
-  label: CC-BY
+  label: CC BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
 activity_status: active
 ---
 
