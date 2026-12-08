@@ -15,6 +15,7 @@
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
      xmlns:AOPO="http://purl.obolibrary.org/obo/AOPO_"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
      xmlns:CHEBI="http://purl.obolibrary.org/obo/CHEBI_"
      xmlns:UBERON="http://purl.obolibrary.org/obo/UBERON_"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#"
@@ -43,6 +44,18 @@
     <!-- http://www.geneontology.org/formats/oboInOwl#hasExactSynonym -->
 
     <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#closeMatch -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#closeMatch"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#relatedMatch -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#relatedMatch"/>
     
 
 
@@ -919,6 +932,26 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200046 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200046">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <obo:IAO_0000115>The free-text description of the overall assessment of an adverse outcome pathway.</obo:IAO_0000115>
+        <rdfs:label>overall assessment description</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200047 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200047">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <obo:IAO_0000115>The free-text description of the quantitative understanding of a key event relationship.</obo:IAO_0000115>
+        <rdfs:label>quantitative understanding description</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
     <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
@@ -1762,6 +1795,248 @@
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300036">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000239"/>
         <rdfs:label>WPHA/WNT endorsed</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300037 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300037">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000229"/>
+        <obo:IAO_0000115>A biological action that specifies an increase in the process or object of a key event component, such as a higher level, rate or activity, relative to a reference state.</obo:IAO_0000115>
+        <rdfs:label>increased</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://purl.obolibrary.org/obo/PATO_0102003"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300038 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300038">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000229"/>
+        <obo:IAO_0000115>A biological action that specifies a decrease in the process or object of a key event component, such as a lower level, rate or activity, relative to a reference state.</obo:IAO_0000115>
+        <rdfs:label>decreased</rdfs:label>
+        <skos:relatedMatch rdf:resource="http://purl.obolibrary.org/obo/PATO_0102004"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300039 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300039">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000229"/>
+        <obo:IAO_0000115>A biological action that specifies that the process or object of a key event component deviates from its normal state, without giving the direction of the change.</obo:IAO_0000115>
+        <rdfs:label>abnormal</rdfs:label>
+        <skos:closeMatch rdf:resource="http://purl.obolibrary.org/obo/PATO_0000460"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300040 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300040">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000229"/>
+        <obo:IAO_0000115>A biological action that specifies that the process or object of a key event component occurs, where the change is its presence rather than a difference in degree.</obo:IAO_0000115>
+        <rdfs:label>occurrence</rdfs:label>
+        <skos:closeMatch rdf:resource="http://purl.obolibrary.org/obo/PATO_0000057"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300041 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300041">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000229"/>
+        <obo:IAO_0000115>A biological action that specifies that the normal course or organisation of the process or object of a key event component is interrupted.</obo:IAO_0000115>
+        <rdfs:label>disrupted</rdfs:label>
+        <skos:closeMatch rdf:resource="http://purl.obolibrary.org/obo/PATO_0001507"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300042 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300042">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000229"/>
+        <obo:IAO_0000115>A biological action that specifies an alteration in how the process or object of a key event component functions, without giving the direction of the change.</obo:IAO_0000115>
+        <rdfs:label>functional change</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300043 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300043">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000229"/>
+        <obo:IAO_0000115>A biological action that specifies an alteration in the form or structure associated with the process or object of a key event component.</obo:IAO_0000115>
+        <rdfs:label>morphological change</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300044 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300044">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000229"/>
+        <obo:IAO_0000115>A biological action that specifies that the process or object of a key event component is abnormal in a way that is associated with disease or tissue damage.</obo:IAO_0000115>
+        <rdfs:label>pathological</rdfs:label>
+        <skos:closeMatch rdf:resource="http://purl.obolibrary.org/obo/PATO_0001869"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300045 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300045">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000229"/>
+        <obo:IAO_0000115>A biological action that specifies that the process or object of a key event component starts or takes place later than normal.</obo:IAO_0000115>
+        <rdfs:label>delayed</rdfs:label>
+        <skos:closeMatch rdf:resource="http://purl.obolibrary.org/obo/PATO_0000502"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300046 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300046">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000229"/>
+        <obo:IAO_0000115>A biological action that specifies that the process or object of a key event component stops before its normal completion.</obo:IAO_0000115>
+        <rdfs:label>arrested</rdfs:label>
+        <skos:closeMatch rdf:resource="http://purl.obolibrary.org/obo/PATO_0000297"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300047 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300047">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000229"/>
+        <obo:IAO_0000115>A biological action that specifies that the process or object of a key event component starts or takes place earlier than normal.</obo:IAO_0000115>
+        <rdfs:label>premature</rdfs:label>
+        <skos:closeMatch rdf:resource="http://purl.obolibrary.org/obo/PATO_0000694"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300048 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300048">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000242"/>
+        <obo:IAO_0000115>A life stage value that covers every stage of the life cycle of an organism.</obo:IAO_0000115>
+        <rdfs:label>all life stages</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300049 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300049">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000242"/>
+        <obo:IAO_0000115>A life stage value that records that the applicable life stage is not specified further.</obo:IAO_0000115>
+        <rdfs:label>life stage not otherwise specified</rdfs:label>
+        <oboInOwl:hasRelatedSynonym>not otherwise specified</oboInOwl:hasRelatedSynonym>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300050 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300050">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000242"/>
+        <obo:IAO_0000115>A life stage in which an organism has completed its development to maturity.</obo:IAO_0000115>
+        <rdfs:label>adult</rdfs:label>
+        <oboInOwl:hasRelatedSynonym>adults</oboInOwl:hasRelatedSynonym>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300051 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300051">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000242"/>
+        <obo:IAO_0000115>A life stage in which an adult organism is able to reproduce.</obo:IAO_0000115>
+        <rdfs:label>adult, reproductively mature</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300052 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300052">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000242"/>
+        <obo:IAO_0000115>A life stage that follows the embryonic, fetal or larval stages and precedes adulthood.</obo:IAO_0000115>
+        <rdfs:label>juvenile</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300053 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300053">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000242"/>
+        <obo:IAO_0000115>A life stage that starts at fertilisation and ends at hatching or birth or, in mammals, at the start of the fetal stage.</obo:IAO_0000115>
+        <rdfs:label>embryo</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300054 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300054">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000242"/>
+        <obo:IAO_0000115>A life stage of a mammal that follows the embryonic stage and ends at birth.</obo:IAO_0000115>
+        <rdfs:label>fetal</rdfs:label>
+        <oboInOwl:hasRelatedSynonym>foetal</oboInOwl:hasRelatedSynonym>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300055 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300055">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000242"/>
+        <obo:IAO_0000115>A life stage of an animal with indirect development that follows hatching and precedes metamorphosis.</obo:IAO_0000115>
+        <rdfs:label>larvae</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300056 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300056">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000242"/>
+        <obo:IAO_0000115>A life stage in which a female carries one or more developing embryos or fetuses in the body.</obo:IAO_0000115>
+        <rdfs:label>pregnancy</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300057 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300057">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000242"/>
+        <obo:IAO_0000115>A life stage that forms the last part of adulthood and is marked by age-related decline in physiological function.</obo:IAO_0000115>
+        <rdfs:label>old age</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300058 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300058">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000242"/>
+        <obo:IAO_0000115>A life stage that covers the period shortly before, during and shortly after birth.</obo:IAO_0000115>
+        <rdfs:label>perinatal</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0300059 -->
+
+    <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300059">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000242"/>
+        <obo:IAO_0000115>A life stage that precedes the onset of puberty.</obo:IAO_0000115>
+        <rdfs:label>prepubertal</rdfs:label>
     </owl:NamedIndividual>
 </rdf:RDF>
 
