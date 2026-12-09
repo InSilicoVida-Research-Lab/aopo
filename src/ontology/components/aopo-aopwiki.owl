@@ -355,6 +355,7 @@
         <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
         <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000231"/>
         <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000230"/>
+        <obo:IAO_0000115>A relation between an applicability statement and a taxon to which the adverse outcome pathway, key event or key event relationship it describes applies.</obo:IAO_0000115>
         <rdfs:comment>NEW ID. Reality layer: in taxon (RO:0002162).</rdfs:comment>
         <rdfs:label>applies to taxon</rdfs:label>
     </owl:ObjectProperty>
@@ -367,6 +368,7 @@
         <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
         <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000231"/>
         <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000241"/>
+        <obo:IAO_0000115>A relation between an applicability statement and the sex to which the adverse outcome pathway, key event or key event relationship it describes applies.</obo:IAO_0000115>
         <rdfs:comment>NEW ID.</rdfs:comment>
         <rdfs:label>applies to sex</rdfs:label>
     </owl:ObjectProperty>
@@ -379,6 +381,7 @@
         <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
         <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000231"/>
         <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000242"/>
+        <obo:IAO_0000115>A relation between an applicability statement and the life stage to which the adverse outcome pathway, key event or key event relationship it describes applies.</obo:IAO_0000115>
         <rdfs:comment>NEW ID.</rdfs:comment>
         <rdfs:label>applies to life stage</rdfs:label>
     </owl:ObjectProperty>
@@ -391,6 +394,7 @@
         <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
         <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000245"/>
         <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000107"/>
+        <obo:IAO_0000115>A relation between a key event relationship assessment and the key event relationship it assesses.</obo:IAO_0000115>
         <rdfs:comment>NEW ID.</rdfs:comment>
         <rdfs:label>assesses key event relationship</rdfs:label>
     </owl:ObjectProperty>
@@ -403,6 +407,7 @@
         <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
         <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000232"/>
         <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000224"/>
+        <obo:IAO_0000115>A relation between a stressor association and the stressor it records as initiating an adverse outcome pathway or triggering a key event.</obo:IAO_0000115>
         <rdfs:comment>NEW ID.</rdfs:comment>
         <rdfs:label>associates stressor</rdfs:label>
     </owl:ObjectProperty>
@@ -948,6 +953,17 @@
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <obo:IAO_0000115>The free-text description of the quantitative understanding of a key event relationship.</obo:IAO_0000115>
         <rdfs:label>quantitative understanding description</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+
+    <!-- http://purl.obolibrary.org/obo/AOPO_0200048 -->
+
+    <owl:DatatypeProperty rdf:about="http://purl.obolibrary.org/obo/AOPO_0200048">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <obo:IAO_0000115>The free-text life stage, as entered in the knowledge base, to which an adverse outcome pathway, key event or key event relationship applies.</obo:IAO_0000115>
+        <rdfs:label>life stage description</rdfs:label>
     </owl:DatatypeProperty>
     
 
