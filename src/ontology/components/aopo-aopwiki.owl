@@ -1438,6 +1438,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300001">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000237"/>
+        <obo:IAO_0000115>An adjacency value that specifies that the two key events of a key event relationship are directly adjacent in the adverse outcome pathway being assessed, with no intervening key event.</obo:IAO_0000115>
         <rdfs:label>adjacent</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1447,6 +1448,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300002">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000240"/>
+        <obo:IAO_0000115>A wiki license value that specifies that the AOP-Wiki publishes an adverse outcome pathway with all rights reserved, so that reuse requires the permission of its authors.</obo:IAO_0000115>
         <rdfs:label>all rights reserved</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1456,6 +1458,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300003">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000241"/>
+        <obo:IAO_0000115>A sex value that specifies that an adverse outcome pathway, key event or key event relationship applies to organisms that reproduce asexually, in which no male or female sex is distinguished.</obo:IAO_0000115>
         <rdfs:label>asexual</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1465,6 +1468,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300004">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <obo:IAO_0000115>A biological organization level that specifies that a key event is measured at the level of the biosphere, the totality of ecosystems on Earth.</obo:IAO_0000115>
         <rdfs:label>biosphere</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1474,6 +1478,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300005">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000240"/>
+        <obo:IAO_0000115>A wiki license value that specifies that the AOP-Wiki publishes an adverse outcome pathway under a Creative Commons Attribution-ShareAlike licence, allowing reuse with attribution provided derivative works carry the same licence.</obo:IAO_0000115>
         <rdfs:label>BY-SA</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1483,6 +1488,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300006">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <obo:IAO_0000115>A biological organization level that specifies that a key event is measured at the level of the cell.</obo:IAO_0000115>
         <rdfs:label>cellular</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1492,6 +1498,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300007">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <obo:IAO_0000115>A biological organization level that specifies that a key event is measured at the level of ecological communities, the co-occurring populations of different species in a place.</obo:IAO_0000115>
         <rdfs:label>communities</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1501,6 +1508,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300008">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <obo:IAO_0000115>A biological organization level that specifies that a key event is measured at the level of an ecosystem, a community of organisms together with the physical environment with which it interacts.</obo:IAO_0000115>
         <rdfs:label>ecosystem</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1510,6 +1518,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300009">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000239"/>
+        <obo:IAO_0000115>An OECD status that specifies that an adverse outcome pathway, after its scientific review, has been approved by the OECD Advisory Group on Emerging Science in Chemicals Assessment (ESCA), which oversees the AOP development programme, as ready for endorsement by the OECD working parties.</obo:IAO_0000115>
         <rdfs:label>ESCA approved</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1519,6 +1528,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300010">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000241"/>
+        <obo:IAO_0000115>A sex value that specifies that an adverse outcome pathway, key event or key event relationship applies to female organisms.</obo:IAO_0000115>
         <rdfs:label>female</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1528,6 +1538,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300011">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000241"/>
+        <obo:IAO_0000115>A sex value that specifies that an adverse outcome pathway, key event or key event relationship applies to hermaphrodite organisms, which carry both male and female reproductive organs.</obo:IAO_0000115>
         <rdfs:label>hermaphrodite</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1537,6 +1548,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300012">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000235"/>
+        <obo:IAO_0000115>An evidence level that specifies that AOP developers rated the weight of evidence for a key event relationship, a stressor association or an applicability statement as high.</obo:IAO_0000115>
         <rdfs:label>high evidence level</rdfs:label>
         <oboInOwl:hasRelatedSynonym>high</oboInOwl:hasRelatedSynonym>
     </owl:NamedIndividual>
@@ -1547,6 +1559,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300013">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <obo:IAO_0000115>A biological organization level that specifies that a key event is measured at the level of the individual organism.</obo:IAO_0000115>
         <rdfs:label>individual</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1556,6 +1569,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300014">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000235"/>
+        <obo:IAO_0000115>An evidence level that specifies that AOP developers rated the weight of evidence for a key event relationship, a stressor association or an applicability statement as low.</obo:IAO_0000115>
         <rdfs:label>low evidence level</rdfs:label>
         <oboInOwl:hasRelatedSynonym>low</oboInOwl:hasRelatedSynonym>
     </owl:NamedIndividual>
@@ -1566,6 +1580,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300015">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000241"/>
+        <obo:IAO_0000115>A sex value that specifies that an adverse outcome pathway, key event or key event relationship applies to male organisms.</obo:IAO_0000115>
         <rdfs:label>male</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1575,6 +1590,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300016">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000241"/>
+        <obo:IAO_0000115>A sex value that specifies that an adverse outcome pathway, key event or key event relationship applies to both male and female organisms.</obo:IAO_0000115>
         <rdfs:label>mixed</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1584,6 +1600,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300017">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000235"/>
+        <obo:IAO_0000115>An evidence level that specifies that AOP developers rated the weight of evidence for a key event relationship, a stressor association or an applicability statement as moderate.</obo:IAO_0000115>
         <rdfs:label>moderate evidence level</rdfs:label>
         <oboInOwl:hasRelatedSynonym>moderate</oboInOwl:hasRelatedSynonym>
     </owl:NamedIndividual>
@@ -1594,6 +1611,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300018">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <obo:IAO_0000115>A biological organization level that specifies that a key event is measured at the level of molecules and macromolecular complexes.</obo:IAO_0000115>
         <rdfs:label>molecular</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1603,6 +1621,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300019">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000237"/>
+        <obo:IAO_0000115>An adjacency value that specifies that the two key events of a key event relationship are separated by one or more intervening key events in the adverse outcome pathway being assessed.</obo:IAO_0000115>
         <rdfs:label>non-adjacent</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1612,6 +1631,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300020">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000235"/>
+        <obo:IAO_0000115>An evidence level that specifies that AOP developers did not state the weight of evidence for a key event relationship, a stressor association or an applicability statement.</obo:IAO_0000115>
         <rdfs:label>evidence level not specified</rdfs:label>
         <oboInOwl:hasRelatedSynonym>not specified</oboInOwl:hasRelatedSynonym>
     </owl:NamedIndividual>
@@ -1622,6 +1642,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300021">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000240"/>
+        <obo:IAO_0000115>A wiki license value that specifies that the AOP-Wiki publishes an adverse outcome pathway as open for adoption, so that a developer other than its original authors may take over its further development.</obo:IAO_0000115>
         <rdfs:label>open for adoption</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1631,6 +1652,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300022">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <obo:IAO_0000115>A biological organization level that specifies that a key event is measured at the level of the organ.</obo:IAO_0000115>
         <rdfs:label>organ</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1640,6 +1662,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300023">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <obo:IAO_0000115>A biological organization level that specifies that a key event is measured at the level of the organ system.</obo:IAO_0000115>
         <rdfs:label>organ system</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1649,6 +1672,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300024">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <obo:IAO_0000115>A biological organization level that specifies that a key event is measured at the level of the organelle, a membrane-bound or otherwise discrete subcellular structure.</obo:IAO_0000115>
         <rdfs:label>organelle</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1658,6 +1682,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300025">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <obo:IAO_0000115>A biological organization level that specifies that a key event is measured at the level of a population, the organisms of one species occupying one place.</obo:IAO_0000115>
         <rdfs:label>population</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1667,6 +1692,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300026">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000236"/>
+        <obo:IAO_0000115>A quantitative understanding level that specifies that AOP developers rated the understanding of the quantitative relationship between the upstream and downstream key events of a key event relationship as high.</obo:IAO_0000115>
         <rdfs:label>high quantitative understanding</rdfs:label>
         <oboInOwl:hasRelatedSynonym>high</oboInOwl:hasRelatedSynonym>
     </owl:NamedIndividual>
@@ -1677,6 +1703,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300027">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000236"/>
+        <obo:IAO_0000115>A quantitative understanding level that specifies that AOP developers rated the understanding of the quantitative relationship between the upstream and downstream key events of a key event relationship as low.</obo:IAO_0000115>
         <rdfs:label>low quantitative understanding</rdfs:label>
         <oboInOwl:hasRelatedSynonym>low</oboInOwl:hasRelatedSynonym>
     </owl:NamedIndividual>
@@ -1687,6 +1714,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300028">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000236"/>
+        <obo:IAO_0000115>A quantitative understanding level that specifies that AOP developers rated the understanding of the quantitative relationship between the upstream and downstream key events of a key event relationship as moderate.</obo:IAO_0000115>
         <rdfs:label>moderate quantitative understanding</rdfs:label>
         <oboInOwl:hasRelatedSynonym>moderate</oboInOwl:hasRelatedSynonym>
     </owl:NamedIndividual>
@@ -1697,6 +1725,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300029">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000236"/>
+        <obo:IAO_0000115>A quantitative understanding level that specifies that AOP developers did not state the degree to which the quantitative relationship between the upstream and downstream key events of a key event relationship is understood.</obo:IAO_0000115>
         <rdfs:label>quantitative understanding not specified</rdfs:label>
         <oboInOwl:hasRelatedSynonym>not specified</oboInOwl:hasRelatedSynonym>
     </owl:NamedIndividual>
@@ -1707,6 +1736,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300030">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <obo:IAO_0000115>A biological organization level that specifies that a key event is measured at the level of the species.</obo:IAO_0000115>
         <rdfs:label>species</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1716,6 +1746,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300031">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000241"/>
+        <obo:IAO_0000115>A sex value that specifies that an adverse outcome pathway, key event or key event relationship applies to organisms of a gender other than male or female.</obo:IAO_0000115>
         <rdfs:label>third gender</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1725,6 +1756,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300032">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000238"/>
+        <obo:IAO_0000115>A biological organization level that specifies that a key event is measured at the level of the tissue.</obo:IAO_0000115>
         <rdfs:label>tissue</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1734,6 +1766,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300033">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000239"/>
+        <obo:IAO_0000115>An OECD status that specifies that an adverse outcome pathway is still being developed and has not yet been reviewed in the OECD AOP development programme.</obo:IAO_0000115>
         <rdfs:label>under development</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1743,6 +1776,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300034">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000239"/>
+        <obo:IAO_0000115>An OECD status that specifies that an adverse outcome pathway has entered scientific review in the OECD AOP development programme and the review is not yet complete.</obo:IAO_0000115>
         <rdfs:label>under review</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1752,6 +1786,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300035">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000241"/>
+        <obo:IAO_0000115>A sex value that specifies that an adverse outcome pathway, key event or key event relationship is not stated to apply to any particular sex.</obo:IAO_0000115>
         <rdfs:label>unspecific</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1761,6 +1796,7 @@
 
     <owl:NamedIndividual rdf:about="http://purl.obolibrary.org/obo/AOPO_0300036">
         <rdf:type rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000239"/>
+        <obo:IAO_0000115>An OECD status that specifies that an adverse outcome pathway has completed review in the OECD AOP development programme and has been endorsed by the Working Party on Hazard Assessment and by the National Coordinators of the Test Guidelines Programme (WNT).</obo:IAO_0000115>
         <rdfs:label>WPHA/WNT endorsed</rdfs:label>
     </owl:NamedIndividual>
 </rdf:RDF>
