@@ -1122,9 +1122,8 @@
     <!-- http://purl.obolibrary.org/obo/AOPO_0000226 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000226">
-        <owl:equivalentClass rdf:resource="http://purl.obolibrary.org/obo/GO_0008150"/>
-        <obo:IAO_0000115>A biological process.</obo:IAO_0000115>
-        <rdfs:comment>AOPO&apos;s local alias for the Gene Ontology biological process root: it denotes exactly the same processes. It exists so that the key-event-component process slot has an AOPO-namespace range rather than hard-coding GO. Any GO biological process is a biological_process and vice versa.</rdfs:comment>
+        <obo:IAO_0000115>A process component of Key Event Component. It represents the dynamics of the underlying biological system (for example signalling pathways, cellular responses, tissue and organ functions, physiological changes, disease phenotypes, or population-level effects).</obo:IAO_0000115>
+        <rdfs:comment>Not equivalent to the Gene Ontology biological process root (GO:0008150); the equivalence was dropped on 2026-12-10. The AOP-Wiki process slot draws on GO and also on phenotype and other terms from MP, HP, MeSH, VT and NBO, which are not GO biological processes. Every GO biological process can fill the slot, but not everything in the slot is one, so GO&apos;s root is a narrow match of this class.</rdfs:comment>
         <rdfs:label>biological process</rdfs:label>
     </owl:Class>
     
@@ -1383,13 +1382,6 @@
     <!-- http://purl.obolibrary.org/obo/CL_0000000 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CL_0000000">
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/GO_0008150 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/GO_0008150">
     </owl:Class>
     
 
