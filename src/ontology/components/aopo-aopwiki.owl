@@ -1061,7 +1061,7 @@
                 <owl:onClass rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000229"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>An information content entity that describes a key event as a (biological process, object, action) triple whose parts are terms drawn from domain ontologies (GO, CL, UBERON, ChEBI, PR). In the AOP-Wiki schema this is the biological-event.</obo:IAO_0000115>
+        <obo:IAO_0000115>An information content entity that describes a key event as a triplet of process, object, action components. Process and object components are described by terms drawn from domain ontologies (including but not limited to sources like GO, CL, UBERON, ChEBI, PR). For describing action component an internal vocabulary is used (e.g. increase, decrease, change, occurrence).</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>biological event</oboInOwl:hasRelatedSynonym>
         <rdfs:label>key event component</rdfs:label>
     </owl:Class>
@@ -1113,7 +1113,7 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_24431"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>An information content entity that describes an agent, typically a chemical or a defined mixture, documented to initiate one or more adverse outcome pathways through a molecular initiating event.</obo:IAO_0000115>
+        <obo:IAO_0000115>An information content entity that describes an agent, typically a chemical, a defined mixture, or a physical agent such as ionizing radiation (e.g., X-rays), documented to initiate one or more adverse outcome pathways through a molecular initiating event.</obo:IAO_0000115>
         <rdfs:label>stressor</rdfs:label>
     </owl:Class>
     
@@ -1154,7 +1154,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000230">
         <owl:equivalentClass rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_1"/>
-        <obo:IAO_0000115>An organism.</obo:IAO_0000115>
+        <obo:IAO_0000115>An organism. Its subclasses are the taxa, from a species such as human, rat, mouse or zebrafish to a broader group such as mammals or vertebrates, that can be named as those to which an adverse outcome pathway, key event or key event relationship applies.</obo:IAO_0000115>
         <rdfs:comment>AOPO&apos;s local alias for the NCBITaxon organism root: it denotes exactly the same organisms. Used as the range of applies_to_taxon. It is not restricted to taxa that an AOP has been declared applicable to — that restriction lives on the applicability statement, not on this class.</rdfs:comment>
         <rdfs:label>taxonomy</rdfs:label>
     </owl:Class>
@@ -1231,7 +1231,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000234">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
-        <obo:IAO_0000115>An information content entity that records a web resource outside the AOP knowledge base that an adverse outcome pathway entry links to, with its URL, title and source.</obo:IAO_0000115>
+        <obo:IAO_0000115>An information content entity that records a web resource outside the AOP knowledge base that an adverse outcome pathway links to, such as its publication in the OECD Series on Adverse Outcome Pathways or in a journal, with the URL, title and source of the link.</obo:IAO_0000115>
         <rdfs:label>external link</rdfs:label>
     </owl:Class>
     
@@ -1321,7 +1321,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000243">
         <owl:equivalentClass rdf:resource="http://purl.obolibrary.org/obo/CL_0000000"/>
-        <obo:IAO_0000115>A cell.</obo:IAO_0000115>
+        <obo:IAO_0000115>A cell. Its subclasses are the cell types that can be named as those in which a key event occurs or is measured.</obo:IAO_0000115>
         <rdfs:comment>AOPO&apos;s local alias for the Cell Ontology cell root: it denotes exactly the same cells. Used as the range of the key-event cell slot. It is not restricted to cells in which a key event occurs — that restriction lives on the key event, not on this class.</rdfs:comment>
         <rdfs:label>cell term</rdfs:label>
     </owl:Class>
@@ -1332,7 +1332,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000244">
         <owl:equivalentClass rdf:resource="http://purl.obolibrary.org/obo/UBERON_0001062"/>
-        <obo:IAO_0000115>An anatomical entity.</obo:IAO_0000115>
+        <obo:IAO_0000115>An anatomical entity. Its subclasses are the organs and other anatomical structures that can be named as those in which a key event occurs or is measured.</obo:IAO_0000115>
         <rdfs:comment>AOPO&apos;s local alias for the UBERON anatomical entity root: it denotes exactly the same entities. Used as the range of the key-event organ slot. It is not restricted to organs or tissues in which a key event occurs — that restriction lives on the key event, not on this class.</rdfs:comment>
         <rdfs:label>organ term</rdfs:label>
     </owl:Class>

@@ -217,7 +217,7 @@
                 </owl:intersectionOf>
             </owl:Class>
         </owl:equivalentClass>
-        <obo:IAO_0000115>A key event of regulatory significance, at the individual or population level, that constitutes the terminal adverse endpoint of an adverse outcome pathway.</obo:IAO_0000115>
+        <obo:IAO_0000115>A key event of regulatory significance, at the higher biological level, that constitutes the terminal adverse endpoint of an adverse outcome pathway.</obo:IAO_0000115>
         <rdfs:label>adverse outcome</rdfs:label>
     </owl:Class>
     
@@ -255,7 +255,7 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/AOPO_0000105">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000015"/>
-        <obo:IAO_0000115>A biological process representing a measurable change in biological state that is essential to the progression of an adverse outcome pathway.</obo:IAO_0000115>
+        <obo:IAO_0000115>A change in biological or physiological state that is both measurable and essential to the progression of a defined biological perturbation leading to a specific adverse outcome.</obo:IAO_0000115>
         <rdfs:label>key event</rdfs:label>
     </owl:Class>
     
@@ -277,7 +277,7 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000105"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>An information content entity asserting a scientifically supported, directional causal linkage between an upstream key event and a downstream key event, together with the weight of evidence for that linkage.</obo:IAO_0000115>
+        <obo:IAO_0000115>An information content entity asserting a scientifically supported, directional causal linkage between an upstream key event and a downstream key event. It facilitates inference or extrapolation of the state of the downstream key event from the known, measured, or predicted state of the upstream key event.</obo:IAO_0000115>
         <rdfs:label>key event relationship</rdfs:label>
     </owl:Class>
     
@@ -302,7 +302,7 @@
                 </owl:intersectionOf>
             </owl:Class>
         </owl:equivalentClass>
-        <obo:IAO_0000115>The causally upstream-most key event: a molecular-level interaction in which a stressor perturbs a biological target and that starts an adverse outcome pathway.</obo:IAO_0000115>
+        <obo:IAO_0000115>A key event at molecular level that depicts the initial interaction between a stressor and biological target that starts an adverse outcome pathway within the organism.</obo:IAO_0000115>
         <rdfs:label>molecular initiating event</rdfs:label>
     </owl:Class>
     
@@ -324,7 +324,7 @@
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/BFO_0000040"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>A role borne by a material entity (e.g. a chemical) in virtue of which it perturbs a biological target, realized in a molecular initiating event.</obo:IAO_0000115>
+        <obo:IAO_0000115>A role borne by an entity (typically a chemical, a defined mixture, or a physical agent such as ionizing radiation (e.g., X-rays)) in virtue of which it perturbs a biological target, realized in a molecular initiating event.</obo:IAO_0000115>
         <rdfs:label>stressor role</rdfs:label>
     </owl:Class>
     
