@@ -11,7 +11,7 @@
      xmlns:terms="http://purl.org/dc/terms/"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/aopo/aopo-simple.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/aopo/releases/2026-12-06/aopo-simple.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/aopo/releases/2026-12-11/aopo-simple.owl"/>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-25</terms:created>
         <terms:creator rdf:resource="https://orcid.org/0000-0001-8345-1349"/>
         <terms:creator rdf:resource="https://orcid.org/0000-0002-7685-9140"/>
@@ -21,12 +21,12 @@
         <terms:creator rdf:resource="https://orcid.org/0009-0004-2207-3937"/>
         <terms:description>An OBO-aligned ontology for adverse outcome pathways (AOPs) in computational toxicology, built from a BFO-aligned AOP core (AOP-Core) and a pluggable AOP-Wiki module.</terms:description>
         <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-06</terms:modified>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-11</terms:modified>
         <terms:title>Adverse Outcome Pathway Ontology</terms:title>
         <rdfs:label>Adverse Outcome Pathway Ontology</rdfs:label>
         <rdfs:seeAlso rdf:resource="https://github.com/InSilicoVida-Research-Lab/aopo"/>
         <rdfs:seeAlso rdf:resource="https://insilicovida-research-lab.github.io/aopo/"/>
-        <owl:versionInfo>2026-12-06</owl:versionInfo>
+        <owl:versionInfo>2026-12-11</owl:versionInfo>
     </owl:Ontology>
     
 

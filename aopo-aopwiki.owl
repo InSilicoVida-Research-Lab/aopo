@@ -21,13 +21,13 @@
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#"
      xmlns:NCBITaxon="http://purl.obolibrary.org/obo/NCBITaxon_">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/aopo/aopo-aopwiki.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/aopo/releases/2026-12-06/aopo-aopwiki.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/aopo/releases/2026-12-11/aopo-aopwiki.owl"/>
         <owl:imports rdf:resource="http://purl.obolibrary.org/obo/aopo/aopo-core.owl"/>
         <dcterms:description>Pluggable AOP-Wiki extension of AOP-Core.</dcterms:description>
         <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <dcterms:title>AOPO AOP-Wiki module</dcterms:title>
         <rdfs:comment>Pluggable AOP-Wiki extension of AOP-Core.</rdfs:comment>
-        <owl:versionInfo>2026-12-06</owl:versionInfo>
+        <owl:versionInfo>2026-12-11</owl:versionInfo>
     </owl:Ontology>
     
 

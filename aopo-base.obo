@@ -1,5 +1,5 @@
 format-version: 1.2
-data-version: aopo/releases/2026-12-06/aopo-base.owl
+data-version: aopo/releases/2026-12-11/aopo-base.owl
 idspace: dc http://purl.org/dc/elements/1.1/ 
 idspace: dcterms http://purl.org/dc/terms/ 
 idspace: oboInOwl http://www.geneontology.org/formats/oboInOwl# 
@@ -14,7 +14,7 @@ property_value: dcterms:creator https://orcid.org/0009-0004-2207-3937
 property_value: dcterms:description "An OBO-aligned ontology for adverse outcome pathways (AOPs) in computational toxicology, built from a BFO-aligned AOP core (AOP-Core) and a pluggable AOP-Wiki module." xsd:string
 property_value: dcterms:license https://creativecommons.org/licenses/by/4.0/
 property_value: dcterms:title "Adverse Outcome Pathway Ontology" xsd:string
-property_value: owl:versionInfo "2026-12-06" xsd:string
+property_value: owl:versionInfo "2026-12-11" xsd:string
 property_value: seeAlso https://github.com/InSilicoVida-Research-Lab/aopo
 property_value: seeAlso https://insilicovida-research-lab.github.io/aopo/
 name: Adverse Outcome Pathway Ontology
