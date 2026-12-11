@@ -21,12 +21,12 @@
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#"
      xmlns:NCBITaxon="http://purl.obolibrary.org/obo/NCBITaxon_">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/aopo/aopo-core.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/aopo/releases/2026-12-06/aopo-core.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/aopo/releases/2026-12-11/aopo-core.owl"/>
         <dcterms:description>Minimal BFO-aligned AOP core. Key event is a process; MIE and adverse outcome are defined classes; the key-event component carries the (process, object, action) triple.</dcterms:description>
         <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <dcterms:title>AOP-Core</dcterms:title>
         <rdfs:comment>Minimal BFO-aligned AOP core. Key event is a process; MIE and adverse outcome are defined classes; the key-event component carries the (process, object, action) triple.</rdfs:comment>
-        <owl:versionInfo>2026-12-06</owl:versionInfo>
+        <owl:versionInfo>2026-12-11</owl:versionInfo>
     </owl:Ontology>
     
 
