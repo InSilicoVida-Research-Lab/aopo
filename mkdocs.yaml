@@ -4,7 +4,16 @@ repo_url: https://github.com/InSilicoVida-Research-Lab/aopo
 repo_name: InSilicoVida-Research-Lab/aopo
 theme:
   name: material
+markdown_extensions:
+  - tables
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
 nav:
   - Getting started: index.md
+  - Ontology overview: ontology.md
   - Contributing: contributing.md
+  - Contributors: contributors.md
   - Cite: cite.md

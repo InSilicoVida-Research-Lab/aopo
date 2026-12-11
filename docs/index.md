@@ -17,10 +17,14 @@ If your checkout path contains spaces, use Docker directly (see the repository R
 
 | Path | Description |
 |------|-------------|
-| `src/ontology/aopo-edit.owl` | Editor ontology |
+| `src/ontology/components/aopo-core.owl` | AOP-Core module (edit file) |
+| `src/ontology/components/aopo-aopwiki.owl` | AOP-Wiki module (edit file) |
+| `src/ontology/aopo-edit.owl` | Wrapper that loads both modules and the imports |
 | `src/ontology/aopo-odk.yaml` | ODK project configuration |
-| `src/ontology/imports/` | Import modules (RO, IAO, ChEBI, HP) |
+| `src/ontology/imports/` | Import modules (BFO, RO, IAO, OBI, COB, GO, CL, UBERON, ChEBI, NCBITaxon) |
 | `src/metadata/aopo.yml` | OBO PURL configuration template |
+
+See the [ontology overview](ontology.md) for diagrams of both modules.
 
 ## Links
 
