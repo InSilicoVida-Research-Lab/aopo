@@ -57,12 +57,13 @@ Then:
 
 ## 2. How the ontology is organised
 
-AOPO is built from two modules. Each has its own edit file:
+AOPO is built from three modules. Each has its own edit file:
 
 | Module | Edit file | Contains |
 |---|---|---|
 | AOP-Core | `src/ontology/components/aopo-core.owl` | The BFO-aligned core: adverse outcome pathway, key event, molecular initiating event, adverse outcome, key event relationship, stressor and adverse outcome roles. |
 | AOP-Wiki | `src/ontology/components/aopo-aopwiki.owl` | Everything for AOP-Wiki data: key event components, stressors, evidence and assessments, applicability, value lists and text fields. Imports AOP-Core. |
+| AOP-KE (draft) | `src/ontology/components/aopo-ke.owl` | Reusable key event terms. Generated from `src/ontology/ke/key_events.tsv`: edit the table, not the OWL file. See `src/ontology/ke/README.md`. Imports AOP-Core. |
 
 `src/ontology/aopo-edit.owl` is only a wrapper that loads both modules together
 with the external ontologies AOPO uses (BFO, RO, IAO, OBI, COB, GO, CL, UBERON,

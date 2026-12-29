@@ -1,0 +1,43 @@
+Prefix: obo: <http://purl.obolibrary.org/obo/>
+Prefix: ex: <http://example.org/aopo-ke/>
+Prefix: rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+Ontology: <http://example.org/aopo-ke/example>
+  Annotations: rdfs:comment "Test data only, not part of AOPO: a shortened AOP using four KE module terms. Order of events not checked against the AOP-Wiki."
+AnnotationProperty: rdfs:label
+AnnotationProperty: rdfs:comment
+Class: obo:AOPO_0000062
+Class: obo:AOPO_0000107
+Class: obo:AOPO_9000005
+Class: obo:AOPO_9000003
+Class: obo:AOPO_9000001
+Class: obo:AOPO_9000020
+ObjectProperty: obo:AOPO_0100031
+ObjectProperty: obo:AOPO_0100036
+ObjectProperty: obo:AOPO_0100007
+ObjectProperty: obo:AOPO_0100032
+ObjectProperty: obo:AOPO_0000048
+ObjectProperty: obo:AOPO_0000026
+ObjectProperty: obo:RO_0002411
+Individual: ex:ke36
+  Annotations: rdfs:label "example KE 36 (aromatase inhibition)"
+  Types: obo:AOPO_9000005
+  Facts: obo:RO_0002411 ex:ke3
+Individual: ex:ke3
+  Annotations: rdfs:label "example KE 3 (estrogen synthesis in granulosa cell)"
+  Types: obo:AOPO_9000003
+  Facts: obo:RO_0002411 ex:ke219
+Individual: ex:ke219
+  Annotations: rdfs:label "example KE 219 (plasma estradiol)"
+  Types: obo:AOPO_9000001
+  Facts: obo:RO_0002411 ex:ke360
+Individual: ex:ke360
+  Annotations: rdfs:label "example KE 360 (population growth rate)"
+  Types: obo:AOPO_9000020
+Individual: ex:ker1
+  Annotations: rdfs:label "example KER, KE 36 to KE 3"
+  Types: obo:AOPO_0000107
+  Facts: obo:AOPO_0000048 ex:ke36, obo:AOPO_0000026 ex:ke3
+Individual: ex:aop
+  Annotations: rdfs:label "example AOP"
+  Types: obo:AOPO_0000062
+  Facts: obo:AOPO_0100036 ex:ke36, obo:AOPO_0100031 ex:ke3, obo:AOPO_0100031 ex:ke219, obo:AOPO_0100007 ex:ke360, obo:AOPO_0100032 ex:ker1
