@@ -33,6 +33,7 @@ components:
   products:
     - filename: aopo-core.owl
     - filename: aopo-aopwiki.owl
+    - filename: aopo-ke.owl
 release_artefacts:
   - base
   - full

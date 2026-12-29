@@ -13,5 +13,7 @@
     <uri name="http://purl.obolibrary.org/obo/aopo/imports/ncbitaxon_import.owl" uri="imports/ncbitaxon_import.owl" />
     <uri name="http://purl.obolibrary.org/obo/aopo/components/aopo-core.owl" uri="components/aopo-core.owl" />
     <uri name="http://purl.obolibrary.org/obo/aopo/components/aopo-aopwiki.owl" uri="components/aopo-aopwiki.owl" />
+    <uri name="http://purl.obolibrary.org/obo/aopo/components/aopo-ke.owl" uri="components/aopo-ke.owl" />
+    <uri name="http://purl.obolibrary.org/obo/aopo/imports/ke_import.owl" uri="imports/ke_import.owl" />
   </group>
 </catalog>

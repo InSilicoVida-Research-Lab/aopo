@@ -1,0 +1,18 @@
+id	direction	characteristic	characteristic_label	bearer	bearer_label	participant_relation	participant	participant_label	location	location_label	aopwiki_exact	aopwiki_close	aopwiki_titles
+AOPO:9000010	decreased	PATO:0000033	concentration	CHEBI:30660	thyroxine				UBERON:0001977	blood serum	281		Thyroxine (T4) in serum, Decreased
+AOPO:9000011	decreased	PATO:0000033	concentration	CHEBI:30660	thyroxine				UBERON:0000955	brain		280	Thyroxine (T4) in neuronal tissue, Decreased
+AOPO:9000001	decreased	PATO:0000033	concentration	CHEBI:16469	17beta-estradiol				UBERON:0001969	blood plasma	219		Reduction, Plasma 17beta-estradiol concentrations
+AOPO:9000003	decreased	PATO:0000161	rate	GO:0006703	estrogen biosynthetic process				CL:0000501	granulosa cell		3	Reduction, 17beta-estradiol synthesis by ovarian granulosa cells
+AOPO:9000005	decreased	PATO:0000161	rate	GO:0070330	aromatase activity						36		Inhibition, Aromatase
+AOPO:9000023	decreased	PATO:0000161	rate	GO:0004447	iodide peroxidase activity				CL:0002258	thyroid follicular cell	279		Thyroperoxidase, Inhibition
+AOPO:9000016	decreased	PATO:0000161	rate	GO:0006635	fatty acid beta-oxidation						179|1424|1528		Decrease, Fatty acid beta-oxidation|Reduced, fatty acid beta oxidation|Fatty Acid Beta Oxidation, Decreased
+AOPO:9000017	decreased	PATO:0000161	rate	GO:0099536	synaptic signaling				UBERON:0000955	brain		386|618	Decrease of neuronal network function|Decreased, Neuronal network function in adult brain
+AOPO:9000022	increased	PATO:0000161	rate	GO:0004879	nuclear receptor activity	enabled by	PR:000003858	aryl hydrocarbon receptor			18		Activation, AhR
+AOPO:9000021	increased	PATO:0000057	occurrence	GO:0005488	binding	has primary input	PR:000013056	peroxisome proliferator-activated receptor alpha				998	Binding of antagonist, PPAR alpha
+AOPO:9000019	decreased	PATO:0000125	mass	UBERON:0000468	multicellular organism						864		Decreased, Body Weight
+AOPO:9000020	decreased	PATO:0001492	growth rate	PCO:0000001	population of organisms						360		Decrease, Population growth rate
+AOPO:9000009	decreased	PATO:0000033	concentration	CHEBI:30660	thyroxine								
+AOPO:9000030	altered	PATO:0000033	concentration	CHEBI:30660	thyroxine								
+AOPO:9000032	increased	PATO:0000033	concentration	CHEBI:30660	thyroxine				UBERON:0001977	blood serum			
+AOPO:9000034	decreased	PATO:0000161	rate	GO:0006703	estrogen biosynthetic process				UBERON:0000992	ovary			
+AOPO:9000008	decreased	PATO:0000161	rate	GO:0003824	catalytic activity								

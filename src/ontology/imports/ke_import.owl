@@ -1,0 +1,339 @@
+Prefix(:=<http://purl.obolibrary.org/obo/aopo/imports/ke_import.owl#>)
+Prefix(obo:=<http://purl.obolibrary.org/obo/>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(pav:=<http://purl.org/pav/>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(foaf:=<http://xmlns.com/foaf/0.1/>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+Prefix(skos:=<http://www.w3.org/2004/02/skos/core#>)
+Prefix(sssom:=<https://w3id.org/sssom/>)
+Prefix(terms:=<http://purl.org/dc/terms/>)
+Prefix(oboInOwl:=<http://www.geneontology.org/formats/oboInOwl#>)
+
+
+Ontology(<http://purl.obolibrary.org/obo/aopo/imports/ke_import.owl>
+
+Declaration(Class(obo:BFO_0000002))
+Declaration(Class(obo:BFO_0000003))
+Declaration(Class(obo:BFO_0000004))
+Declaration(Class(obo:BFO_0000015))
+Declaration(Class(obo:BFO_0000020))
+Declaration(Class(obo:BFO_0000040))
+Declaration(Class(obo:CHEBI_16469))
+Declaration(Class(obo:CHEBI_24431))
+Declaration(Class(obo:CHEBI_30660))
+Declaration(Class(obo:CL_0000000))
+Declaration(Class(obo:CL_0000501))
+Declaration(Class(obo:CL_0002258))
+Declaration(Class(obo:GO_0003674))
+Declaration(Class(obo:GO_0003824))
+Declaration(Class(obo:GO_0004447))
+Declaration(Class(obo:GO_0004879))
+Declaration(Class(obo:GO_0005488))
+Declaration(Class(obo:GO_0006635))
+Declaration(Class(obo:GO_0006703))
+Declaration(Class(obo:GO_0008150))
+Declaration(Class(obo:GO_0070330))
+Declaration(Class(obo:GO_0099536))
+Declaration(Class(obo:PATO_0000001))
+Declaration(Class(obo:PATO_0000033))
+Declaration(Class(obo:PATO_0000057))
+Declaration(Class(obo:PATO_0000125))
+Declaration(Class(obo:PATO_0000161))
+Declaration(Class(obo:PATO_0001492))
+Declaration(Class(obo:PATO_0102002))
+Declaration(Class(obo:PATO_0102003))
+Declaration(Class(obo:PATO_0102004))
+Declaration(Class(obo:PCO_0000001))
+Declaration(Class(obo:PR_000000001))
+Declaration(Class(obo:PR_000003858))
+Declaration(Class(obo:PR_000013056))
+Declaration(Class(obo:UBERON_0000468))
+Declaration(Class(obo:UBERON_0000955))
+Declaration(Class(obo:UBERON_0000992))
+Declaration(Class(obo:UBERON_0001062))
+Declaration(Class(obo:UBERON_0001969))
+Declaration(Class(obo:UBERON_0001977))
+Declaration(ObjectProperty(obo:BFO_0000050))
+Declaration(ObjectProperty(obo:BFO_0000066))
+Declaration(ObjectProperty(obo:RO_0000052))
+Declaration(ObjectProperty(obo:RO_0000057))
+Declaration(ObjectProperty(obo:RO_0002333))
+Declaration(ObjectProperty(obo:RO_0002573))
+Declaration(ObjectProperty(obo:RO_0004009))
+Declaration(ObjectProperty(obo:RO_0019000))
+Declaration(ObjectProperty(obo:RO_0019001))
+Declaration(ObjectProperty(obo:RO_0019002))
+Declaration(AnnotationProperty(obo:IAO_0000115))
+Declaration(AnnotationProperty(rdfs:label))
+############################
+#   Annotation Properties
+############################
+
+# Annotation Property: obo:IAO_0000115 (definition)
+
+AnnotationAssertion(obo:IAO_0000115 obo:IAO_0000115 "The official definition, explaining the meaning of a class or property. Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions."@en)
+AnnotationAssertion(rdfs:label obo:IAO_0000115 "definition")
+AnnotationAssertion(rdfs:label obo:IAO_0000115 "definition"@en)
+
+
+############################
+#   Object Properties
+############################
+
+# Object Property: obo:BFO_0000050 (part of)
+
+AnnotationAssertion(obo:IAO_0000115 obo:BFO_0000050 "a core relation that holds between a part and its whole"@en)
+AnnotationAssertion(rdfs:label obo:BFO_0000050 "part of")
+AnnotationAssertion(rdfs:label obo:BFO_0000050 "part of"@en)
+TransitiveObjectProperty(obo:BFO_0000050)
+
+# Object Property: obo:BFO_0000066 (occurs in)
+
+AnnotationAssertion(obo:IAO_0000115 obo:BFO_0000066 "b occurs_in c =def b is a process and c is a material entity or immaterial entity& there exists a spatiotemporal region r and b occupies_spatiotemporal_region r.& forall(t) if b exists_at t then c exists_at t & there exist spatial regions s and s’ where & b spatially_projects_onto s at t& c is occupies_spatial_region s’ at t& s is a proper_continuant_part_of s’ at t"@en)
+AnnotationAssertion(rdfs:label obo:BFO_0000066 "occurs in")
+AnnotationAssertion(rdfs:label obo:BFO_0000066 "occurs in"@en)
+ObjectPropertyDomain(obo:BFO_0000066 obo:BFO_0000003)
+ObjectPropertyRange(obo:BFO_0000066 obo:BFO_0000004)
+
+# Object Property: obo:RO_0000052 (characteristic of)
+
+AnnotationAssertion(obo:IAO_0000115 obo:RO_0000052 "a relation between a specifically dependent continuant (the characteristic) and any other entity (the bearer), in which the characteristic depends on the bearer for its existence."@en)
+AnnotationAssertion(rdfs:label obo:RO_0000052 "characteristic of"@en)
+
+# Object Property: obo:RO_0000057 (has participant)
+
+AnnotationAssertion(obo:IAO_0000115 obo:RO_0000057 "a relation between a process and a continuant, in which the continuant is somehow involved in the process"@en)
+AnnotationAssertion(rdfs:label obo:RO_0000057 "has participant"@en)
+ObjectPropertyDomain(obo:RO_0000057 obo:BFO_0000003)
+ObjectPropertyRange(obo:RO_0000057 obo:BFO_0000002)
+
+# Object Property: obo:RO_0002333 (enabled by)
+
+AnnotationAssertion(obo:IAO_0000115 obo:RO_0002333 "inverse of enables")
+AnnotationAssertion(rdfs:label obo:RO_0002333 "enabled by"@en)
+SubObjectPropertyOf(obo:RO_0002333 obo:RO_0000057)
+
+# Object Property: obo:RO_0002573 (has modifier)
+
+AnnotationAssertion(obo:IAO_0000115 obo:RO_0002573 "A relation that holds between an attribute or a qualifier and another attribute.")
+AnnotationAssertion(rdfs:label obo:RO_0002573 "has modifier")
+ObjectPropertyDomain(obo:RO_0002573 obo:BFO_0000020)
+ObjectPropertyRange(obo:RO_0002573 obo:BFO_0000020)
+
+# Object Property: obo:RO_0004009 (has primary input)
+
+AnnotationAssertion(rdfs:label obo:RO_0004009 "has primary input")
+SubObjectPropertyOf(obo:RO_0004009 obo:RO_0000057)
+
+# Object Property: obo:RO_0019000 (regulates characteristic)
+
+AnnotationAssertion(obo:IAO_0000115 obo:RO_0019000 "A relationship that holds between a process and a characteristic in which process (P) regulates characteristic (C) iff: P results in the existence of C OR affects the intensity or magnitude of C.")
+AnnotationAssertion(rdfs:label obo:RO_0019000 "regulates characteristic")
+ObjectPropertyDomain(obo:RO_0019000 obo:BFO_0000015)
+ObjectPropertyRange(obo:RO_0019000 obo:PATO_0000001)
+
+# Object Property: obo:RO_0019001 (positively regulates characteristic)
+
+AnnotationAssertion(obo:IAO_0000115 obo:RO_0019001 "A relationship that holds between a process and a characteristic in which process (P) positively regulates characteristic (C) iff: P results in an increase in the intensity or magnitude of C.")
+AnnotationAssertion(rdfs:label obo:RO_0019001 "positively regulates characteristic")
+SubObjectPropertyOf(obo:RO_0019001 obo:RO_0019000)
+
+# Object Property: obo:RO_0019002 (negatively regulates characteristic)
+
+AnnotationAssertion(obo:IAO_0000115 obo:RO_0019002 "A relationship that holds between a process and a characteristic in which process (P) negatively regulates characteristic (C) iff: P results in a decrease in the intensity or magnitude of C.")
+AnnotationAssertion(rdfs:label obo:RO_0019002 "negatively regulates characteristic")
+SubObjectPropertyOf(obo:RO_0019002 obo:RO_0019000)
+
+
+
+############################
+#   Classes
+############################
+
+# Class: obo:CHEBI_16469 (17beta-estradiol)
+
+AnnotationAssertion(rdfs:label obo:CHEBI_16469 "17beta-estradiol")
+SubClassOf(obo:CHEBI_16469 obo:CHEBI_24431)
+
+# Class: obo:CHEBI_30660 (thyroxine)
+
+AnnotationAssertion(rdfs:label obo:CHEBI_30660 "thyroxine")
+SubClassOf(obo:CHEBI_30660 obo:CHEBI_24431)
+
+# Class: obo:CL_0000000 (cell)
+
+AnnotationAssertion(rdfs:label obo:CL_0000000 "cell")
+SubClassOf(obo:CL_0000000 obo:UBERON_0001062)
+
+# Class: obo:CL_0000501 (granulosa cell)
+
+AnnotationAssertion(rdfs:label obo:CL_0000501 "granulosa cell")
+SubClassOf(obo:CL_0000501 obo:CL_0000000)
+SubClassOf(obo:CL_0000501 ObjectSomeValuesFrom(obo:BFO_0000050 obo:UBERON_0000992))
+
+# Class: obo:CL_0002258 (thyroid follicular cell)
+
+AnnotationAssertion(rdfs:label obo:CL_0002258 "thyroid follicular cell")
+SubClassOf(obo:CL_0002258 obo:CL_0000000)
+SubClassOf(obo:CL_0002258 ObjectSomeValuesFrom(obo:BFO_0000050 obo:UBERON_0000468))
+
+# Class: obo:GO_0003674 (molecular_function)
+
+AnnotationAssertion(rdfs:label obo:GO_0003674 "gene product or complex activity"@en)
+AnnotationAssertion(rdfs:label obo:GO_0003674 "molecular_function")
+DisjointClasses(obo:GO_0003674 obo:GO_0008150)
+
+# Class: obo:GO_0003824 (catalytic activity)
+
+AnnotationAssertion(rdfs:label obo:GO_0003824 "catalytic activity")
+SubClassOf(obo:GO_0003824 obo:GO_0003674)
+
+# Class: obo:GO_0004447 (iodide peroxidase activity)
+
+AnnotationAssertion(rdfs:label obo:GO_0004447 "iodide peroxidase activity")
+SubClassOf(obo:GO_0004447 obo:GO_0003824)
+SubClassOf(obo:GO_0004447 ObjectSomeValuesFrom(obo:BFO_0000050 obo:GO_0008150))
+SubClassOf(obo:GO_0004447 ObjectSomeValuesFrom(obo:BFO_0000066 obo:CL_0000000))
+
+# Class: obo:GO_0004879 (nuclear receptor activity)
+
+AnnotationAssertion(rdfs:label obo:GO_0004879 "nuclear receptor activity")
+SubClassOf(obo:GO_0004879 obo:GO_0003674)
+SubClassOf(obo:GO_0004879 ObjectSomeValuesFrom(obo:BFO_0000050 obo:GO_0008150))
+SubClassOf(obo:GO_0004879 ObjectSomeValuesFrom(obo:BFO_0000066 obo:CL_0000000))
+
+# Class: obo:GO_0005488 (binding)
+
+AnnotationAssertion(rdfs:label obo:GO_0005488 "binding")
+SubClassOf(obo:GO_0005488 obo:GO_0003674)
+
+# Class: obo:GO_0006635 (fatty acid beta-oxidation)
+
+AnnotationAssertion(rdfs:label obo:GO_0006635 "fatty acid beta-oxidation")
+SubClassOf(obo:GO_0006635 obo:GO_0008150)
+
+# Class: obo:GO_0006703 (estrogen biosynthetic process)
+
+AnnotationAssertion(rdfs:label obo:GO_0006703 "estrogen biosynthetic process")
+SubClassOf(obo:GO_0006703 obo:GO_0008150)
+
+# Class: obo:GO_0008150 (biological_process)
+
+AnnotationAssertion(rdfs:label obo:GO_0008150 "biological process"@en)
+AnnotationAssertion(rdfs:label obo:GO_0008150 "biological_process")
+
+# Class: obo:GO_0070330 (aromatase activity)
+
+AnnotationAssertion(rdfs:label obo:GO_0070330 "aromatase activity")
+SubClassOf(obo:GO_0070330 obo:GO_0003824)
+
+# Class: obo:GO_0099536 (synaptic signaling)
+
+AnnotationAssertion(rdfs:label obo:GO_0099536 "synaptic signaling")
+SubClassOf(obo:GO_0099536 obo:GO_0008150)
+SubClassOf(obo:GO_0099536 ObjectSomeValuesFrom(obo:BFO_0000066 obo:UBERON_0001062))
+
+# Class: obo:PATO_0000001 (characteristic)
+
+AnnotationAssertion(rdfs:label obo:PATO_0000001 "characteristic")
+
+# Class: obo:PATO_0000033 (concentration of)
+
+AnnotationAssertion(rdfs:label obo:PATO_0000033 "concentration of")
+SubClassOf(obo:PATO_0000033 obo:PATO_0000001)
+
+# Class: obo:PATO_0000057 (occurrence)
+
+AnnotationAssertion(rdfs:label obo:PATO_0000057 "occurrence")
+SubClassOf(obo:PATO_0000057 obo:PATO_0000001)
+
+# Class: obo:PATO_0000125 (mass)
+
+AnnotationAssertion(rdfs:label obo:PATO_0000125 "mass")
+SubClassOf(obo:PATO_0000125 obo:PATO_0000001)
+
+# Class: obo:PATO_0000161 (rate)
+
+AnnotationAssertion(rdfs:label obo:PATO_0000161 "rate")
+SubClassOf(obo:PATO_0000161 obo:PATO_0000001)
+
+# Class: obo:PATO_0001492 (growth rate)
+
+AnnotationAssertion(rdfs:label obo:PATO_0001492 "growth rate")
+SubClassOf(obo:PATO_0001492 obo:PATO_0000161)
+
+# Class: obo:PATO_0102002 (comparative modifier characteristic)
+
+AnnotationAssertion(rdfs:label obo:PATO_0102002 "comparative modifier characteristic")
+SubClassOf(obo:PATO_0102002 obo:PATO_0000001)
+
+# Class: obo:PATO_0102003 (increased)
+
+AnnotationAssertion(rdfs:label obo:PATO_0102003 "increased")
+SubClassOf(obo:PATO_0102003 obo:PATO_0102002)
+
+# Class: obo:PATO_0102004 (decreased)
+
+AnnotationAssertion(rdfs:label obo:PATO_0102004 "decreased")
+SubClassOf(obo:PATO_0102004 obo:PATO_0102002)
+
+# Class: obo:PCO_0000001 (population of organisms)
+
+AnnotationAssertion(rdfs:label obo:PCO_0000001 "population of organisms")
+SubClassOf(obo:PCO_0000001 obo:BFO_0000040)
+
+# Class: obo:PR_000000001 (protein)
+
+AnnotationAssertion(rdfs:label obo:PR_000000001 "protein")
+SubClassOf(obo:PR_000000001 obo:BFO_0000040)
+
+# Class: obo:PR_000003858 (aryl hydrocarbon receptor)
+
+AnnotationAssertion(rdfs:label obo:PR_000003858 "aryl hydrocarbon receptor")
+SubClassOf(obo:PR_000003858 obo:PR_000000001)
+
+# Class: obo:PR_000013056 (peroxisome proliferator-activated receptor alpha)
+
+AnnotationAssertion(rdfs:label obo:PR_000013056 "peroxisome proliferator-activated receptor alpha")
+SubClassOf(obo:PR_000013056 obo:PR_000000001)
+
+# Class: obo:UBERON_0000468 (multicellular organism)
+
+AnnotationAssertion(rdfs:label obo:UBERON_0000468 "multicellular organism")
+SubClassOf(obo:UBERON_0000468 obo:UBERON_0001062)
+
+# Class: obo:UBERON_0000955 (brain)
+
+AnnotationAssertion(rdfs:label obo:UBERON_0000955 "brain")
+SubClassOf(obo:UBERON_0000955 obo:UBERON_0001062)
+SubClassOf(obo:UBERON_0000955 ObjectSomeValuesFrom(obo:BFO_0000050 obo:UBERON_0000468))
+
+# Class: obo:UBERON_0000992 (ovary)
+
+AnnotationAssertion(rdfs:label obo:UBERON_0000992 "ovary")
+SubClassOf(obo:UBERON_0000992 obo:UBERON_0001062)
+SubClassOf(obo:UBERON_0000992 ObjectSomeValuesFrom(obo:BFO_0000050 obo:UBERON_0000468))
+
+# Class: obo:UBERON_0001062 (anatomical entity)
+
+AnnotationAssertion(rdfs:label obo:UBERON_0001062 "anatomical entity")
+
+# Class: obo:UBERON_0001969 (blood plasma)
+
+AnnotationAssertion(rdfs:label obo:UBERON_0001969 "blood plasma")
+SubClassOf(obo:UBERON_0001969 obo:UBERON_0001062)
+SubClassOf(obo:UBERON_0001969 ObjectSomeValuesFrom(obo:BFO_0000050 obo:UBERON_0000468))
+
+# Class: obo:UBERON_0001977 (blood serum)
+
+AnnotationAssertion(rdfs:label obo:UBERON_0001977 "blood serum")
+SubClassOf(obo:UBERON_0001977 obo:UBERON_0001062)
+SubClassOf(obo:UBERON_0001977 ObjectSomeValuesFrom(obo:BFO_0000050 obo:UBERON_0001969))
+
+
+SubObjectPropertyOf(ObjectPropertyChain(obo:BFO_0000050 obo:BFO_0000066) obo:BFO_0000066)
+SubObjectPropertyOf(ObjectPropertyChain(obo:BFO_0000066 obo:BFO_0000050) obo:BFO_0000066)
+)

@@ -57,7 +57,7 @@ OBODATE ?=                  $(shell date +'%d:%m:%Y %H:%M')
 VERSION=                    $(TODAY)
 ANNOTATE_ONTOLOGY_VERSION = annotate -V $(ONTBASE)/releases/$(VERSION)/$@ --annotation owl:versionInfo $(VERSION)
 ANNOTATE_CONVERT_FILE =     annotate --ontology-iri $(ONTBASE)/$@ $(ANNOTATE_ONTOLOGY_VERSION) convert -f ofn --output $@.tmp.owl && mv $@.tmp.owl $@
-OTHER_SRC =                 $(COMPONENTSDIR)/aopo-core.owl $(COMPONENTSDIR)/aopo-aopwiki.owl 
+OTHER_SRC =                 $(COMPONENTSDIR)/aopo-core.owl $(COMPONENTSDIR)/aopo-aopwiki.owl $(COMPONENTSDIR)/aopo-ke.owl 
 ONTOLOGYTERMS =             $(TMPDIR)/ontologyterms.txt
 EDIT_PREPROCESSED =         $(TMPDIR)/$(ONT)-preprocess.owl
 
@@ -477,12 +477,14 @@ all_components: $(OTHER_SRC)
 recreate-components:
 	$(MAKE) --assume-new=$(TMPDIR)/stamp-component-aopo-core.owl \
 		--assume-new=$(TMPDIR)/stamp-component-aopo-aopwiki.owl \
+		--assume-new=$(TMPDIR)/stamp-component-aopo-ke.owl \
 		COMP=true IMP=false MIR=true PAT=true all_components
 
 .PHONY: no-mirror-recreate-components
 no-mirror-recreate-components:
 	$(MAKE) --assume-new=$(TMPDIR)/stamp-component-aopo-core.owl \
 		--assume-new=$(TMPDIR)/stamp-component-aopo-aopwiki.owl \
+		--assume-new=$(TMPDIR)/stamp-component-aopo-ke.owl \
 		COMP=true IMP=false MIR=false PAT=true all_components
 
 .PHONY: recreate-%
