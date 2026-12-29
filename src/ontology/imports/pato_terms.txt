@@ -1,0 +1,9 @@
+http://purl.obolibrary.org/obo/PATO_0000001
+http://purl.obolibrary.org/obo/PATO_0000033
+http://purl.obolibrary.org/obo/PATO_0000057
+http://purl.obolibrary.org/obo/PATO_0000125
+http://purl.obolibrary.org/obo/PATO_0000161
+http://purl.obolibrary.org/obo/PATO_0001492
+http://purl.obolibrary.org/obo/PATO_0102002
+http://purl.obolibrary.org/obo/PATO_0102003
+http://purl.obolibrary.org/obo/PATO_0102004

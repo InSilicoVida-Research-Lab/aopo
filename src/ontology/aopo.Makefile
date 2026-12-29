@@ -25,6 +25,12 @@ ANNOTATE_CONVERT_FILE = query --update $(SPARQLDIR)/import-cleanup-$(patsubst $(
 	annotate --ontology-iri $(ONTBASE)/$@ $(ANNOTATE_ONTOLOGY_VERSION) \
 	convert -f ofn --output $@.tmp.owl && mv $@.tmp.owl $@
 
+# Run after refresh-imports: keeps only the terms in <id>_terms.txt, so that
+# unrelated branches and second copies of a class do not enter AOPO.
+.PHONY: trim_imports
+trim_imports:
+	python3 ../scripts/trim_imports.py
+
 # ----------------------------------------
 # Separate module releases
 # ----------------------------------------

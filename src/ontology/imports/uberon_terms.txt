@@ -1,1 +1,10 @@
 http://purl.obolibrary.org/obo/UBERON_0000061
+http://purl.obolibrary.org/obo/UBERON_0000062
+http://purl.obolibrary.org/obo/UBERON_0000468
+http://purl.obolibrary.org/obo/UBERON_0000955
+http://purl.obolibrary.org/obo/UBERON_0000991
+http://purl.obolibrary.org/obo/UBERON_0000992
+http://purl.obolibrary.org/obo/UBERON_0001969
+http://purl.obolibrary.org/obo/UBERON_0001977
+http://purl.obolibrary.org/obo/UBERON_0006314
+http://purl.obolibrary.org/obo/UBERON_0000465

@@ -1,0 +1,4 @@
+http://purl.obolibrary.org/obo/CL_0000000
+http://purl.obolibrary.org/obo/CL_0000066
+http://purl.obolibrary.org/obo/CL_0000501
+http://purl.obolibrary.org/obo/CL_0002258

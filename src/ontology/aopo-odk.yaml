@@ -29,6 +29,12 @@ import_group:
     - id: cob
     - id: ncbitaxon
       mirror_from: http://purl.obolibrary.org/obo/ncbitaxon/subsets/taxslim.owl
+    - id: pato
+      use_base: true
+    - id: pco
+      use_base: true
+    - id: pr
+      is_large: true
 components:
   products:
     - filename: aopo-core.owl

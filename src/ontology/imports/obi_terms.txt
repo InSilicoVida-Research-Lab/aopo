@@ -1,1 +1,2 @@
-http://purl.obolibrary.org/obo/OBI_0000260
+http://purl.obolibrary.org/obo/OBI_0001930
+http://purl.obolibrary.org/obo/OBI_0001933

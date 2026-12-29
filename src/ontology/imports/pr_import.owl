@@ -1,0 +1,20 @@
+Prefix(obo:=<http://purl.obolibrary.org/obo/>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+
+Ontology(<http://purl.obolibrary.org/obo/aopo/imports/pr_import.owl>
+
+Declaration(AnnotationProperty(obo:IAO_0000115))
+AnnotationAssertion(rdfs:label obo:IAO_0000115 "definition")
+AnnotationAssertion(obo:IAO_0000115 obo:PR_000000001 "An amino acid chain that is produced de novo by ribosome-mediated translation of a genetically-encoded mRNA, and any derivatives thereof.")
+AnnotationAssertion(rdfs:label obo:PR_000000001 "protein")
+AnnotationAssertion(rdfs:label obo:PR_000003858 "aryl hydrocarbon receptor")
+AnnotationAssertion(rdfs:label obo:PR_000013056 "peroxisome proliferator-activated receptor alpha")
+Declaration(Class(obo:BFO_0000040))
+Declaration(Class(obo:PR_000000001))
+Declaration(Class(obo:PR_000003858))
+Declaration(Class(obo:PR_000013056))
+SubClassOf(obo:PR_000000001 obo:BFO_0000040)
+SubClassOf(obo:PR_000003858 obo:PR_000000001)
+SubClassOf(obo:PR_000013056 obo:PR_000000001)
+)

@@ -1,0 +1,18 @@
+Prefix(obo:=<http://purl.obolibrary.org/obo/>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+
+Ontology(<http://purl.obolibrary.org/obo/aopo/imports/pco_import.owl>
+
+Declaration(AnnotationProperty(obo:IAO_0000115))
+AnnotationAssertion(rdfs:label obo:IAO_0000115 "definition")
+AnnotationAssertion(obo:IAO_0000115 obo:PCO_0000001 "A collection of organisms, all of the same species, that live in the same place.")
+AnnotationAssertion(obo:IAO_0000115 obo:PCO_0000018 "A material entity that has as parts two or more organisms, viruses, or viroids of the same species and no members of any other species.")
+AnnotationAssertion(rdfs:label obo:PCO_0000001 "population of organisms")
+AnnotationAssertion(rdfs:label obo:PCO_0000018 "single-species collection of organisms")
+Declaration(Class(obo:BFO_0000040))
+Declaration(Class(obo:PCO_0000001))
+Declaration(Class(obo:PCO_0000018))
+SubClassOf(obo:PCO_0000001 obo:PCO_0000018)
+SubClassOf(obo:PCO_0000018 obo:BFO_0000040)
+)

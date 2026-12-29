@@ -1,42 +1,34 @@
-Prefix(:=<http://purl.obolibrary.org/obo/aopo/imports/cl_import.owl#>)
+Prefix(obo:=<http://purl.obolibrary.org/obo/>)
 Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
-Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
-Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
-Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
 Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
-
 Ontology(<http://purl.obolibrary.org/obo/aopo/imports/cl_import.owl>
-<http://purl.obolibrary.org/obo/aopo/releases/2026-11-27/imports/cl_import.owl>
-Annotation(<http://purl.org/dc/elements/1.1/source> <http://purl.obolibrary.org/obo/cl/releases/2026-11-13/cl-base.owl>)
-Annotation(owl:versionInfo "2026-11-27")
 
-Declaration(Class(<http://purl.obolibrary.org/obo/CL_0000000>))
-Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_131567>))
-Declaration(Class(<http://purl.obolibrary.org/obo/UBERON_0000061>))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000051>))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0001025>))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002162>))
-Declaration(AnnotationProperty(<http://purl.obolibrary.org/obo/IAO_0000115>))
-Declaration(AnnotationProperty(<http://purl.org/dc/elements/1.1/source>))
-Declaration(AnnotationProperty(<http://purl.org/dc/elements/1.1/title>))
-Declaration(AnnotationProperty(<http://purl.org/dc/terms/creator>))
-Declaration(AnnotationProperty(<http://purl.org/dc/terms/description>))
-Declaration(AnnotationProperty(<http://purl.org/dc/terms/license>))
-Declaration(AnnotationProperty(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym>))
-Declaration(AnnotationProperty(<http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym>))
-
-
-
-############################
-#   Classes
-############################
-
-# Class: <http://purl.obolibrary.org/obo/CL_0000000> (cell)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CL_0000000> "cell")
-SubClassOf(<http://purl.obolibrary.org/obo/CL_0000000> <http://purl.obolibrary.org/obo/UBERON_0000061>)
-SubClassOf(<http://purl.obolibrary.org/obo/CL_0000000> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002162> <http://purl.obolibrary.org/obo/NCBITaxon_131567>))
-
-
+Declaration(AnnotationProperty(obo:IAO_0000115))
+AnnotationAssertion(rdfs:label obo:IAO_0000115 "definition")
+AnnotationAssertion(obo:IAO_0000115 obo:CL_0000000 "A material entity of anatomical origin (part of or deriving from an organism) that has as its parts a maximally connected cell compartment surrounded by a plasma membrane.")
+AnnotationAssertion(obo:IAO_0000115 obo:CL_0000066 "A cell that is usually found in a two-dimensional sheet with a free surface. The cell has a cytoskeleton that allows for tight cell to cell contact and for cell polarity where apical part is directed towards the lumen and the basal part to the basal lamina.")
+AnnotationAssertion(obo:IAO_0000115 obo:CL_0000501 "A supporting cell for the developing female gamete in the ovary of mammals. They develop from the coelomic epithelial cells of the gonadal ridge. Granulosa cells form a single layer around the mammalian oocyte in the primordial ovarian follicle and advance to form a multilayered cumulus oophorus surrounding the ovum in the Graafian follicle. The major functions of granulosa cells include the production of steroids and LH receptors.")
+AnnotationAssertion(obo:IAO_0000115 obo:CL_0002258 "An epithelial cell that is part of the thyroid follicle epithelium, with a shape that ranges from squamous when inactive to cuboidal or columnar when active, reflecting its hormonal activity. Its apical surface is lined with microvilli projecting into the colloid-filled lumen, where it synthesizes, stores, and secretes the thyroid hormones thyroxine (T4) and triiodothyronine (T3), releasing them into the bloodstream in response to thyroid-stimulating hormone (TSH).")
+AnnotationAssertion(rdfs:label obo:CL_0000000 "cell")
+AnnotationAssertion(rdfs:label obo:CL_0000066 "epithelial cell")
+AnnotationAssertion(rdfs:label obo:CL_0000501 "granulosa cell")
+AnnotationAssertion(rdfs:label obo:CL_0002258 "thyroid follicular cell")
+Declaration(Class(obo:CL_0000000))
+Declaration(Class(obo:CL_0000066))
+Declaration(Class(obo:CL_0000501))
+Declaration(Class(obo:CL_0002258))
+Declaration(Class(obo:NCBITaxon_131567))
+Declaration(Class(obo:UBERON_0000061))
+Declaration(Class(obo:UBERON_0000468))
+Declaration(Class(obo:UBERON_0000992))
+Declaration(ObjectProperty(obo:BFO_0000050))
+Declaration(ObjectProperty(obo:RO_0002162))
+SubClassOf(obo:CL_0000000 ObjectSomeValuesFrom(obo:RO_0002162 obo:NCBITaxon_131567))
+SubClassOf(obo:CL_0000000 obo:UBERON_0000061)
+SubClassOf(obo:CL_0000066 ObjectSomeValuesFrom(obo:BFO_0000050 obo:UBERON_0000468))
+SubClassOf(obo:CL_0000066 obo:CL_0000000)
+SubClassOf(obo:CL_0000501 ObjectSomeValuesFrom(obo:BFO_0000050 obo:UBERON_0000992))
+SubClassOf(obo:CL_0000501 obo:CL_0000066)
+SubClassOf(obo:CL_0002258 obo:CL_0000066)
 )
