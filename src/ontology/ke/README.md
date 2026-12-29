@@ -7,13 +7,13 @@ direction, characteristic, bearer, and where known a participant and a location.
 |---|---|
 | `key_events.tsv` | The table to edit: one row per key event term |
 | `../components/aopo-ke.owl` | The module, generated from the table |
-| `../imports/ke_import.owl` | The external terms the module uses |
+| `../imports/*_terms.txt` | The external terms AOPO uses, one list per source ontology |
 | `example_aop.omn` | A small example pathway for testing, not part of AOPO |
 
 ## See it
 
 Open `src/ontology/aopo-edit.owl` in Protégé. All modules load from this folder.
-Use **ELK**. HermiT does not finish with the full RO import, with or without this module.
+ELK and HermiT both finish within seconds.
 
 ## Rebuild and compare
 
@@ -34,21 +34,32 @@ The second command writes one file per combination, before and after reasoning, 
 - **Core ranges:** with the previous ranges, being the MIE in one AOP made a key event an MIE
   everywhere. With `has molecular initiating event` and `has adverse outcome` pointing to
   *key event*, it no longer does.
-- **Description class:** it is not defined as "any information about a key event", because
-  pathways and key event relationships would then be classified as descriptions.
+- **MIE:** a key event is an MIE when it *realizes* a stressor role. The earlier definition only
+  asked for a participant with that role, so every later event involving the chemical became an MIE.
+
+## Modelling rules
+
+- **One class per thing.** Use the term from GO, CL, UBERON, PATO, ChEBI, PR or PCO directly. Do not
+  add an AOPO class that means the same.
+- **Terms are not records.** A key event term is a kind of process. What AOP-Wiki recorded about it
+  is data, and goes in a *key event component*.
+- **Only state what is always true.** "Every key event has a cell term" is false for a population
+  decline. Whether a record is complete is a data check (SHACL), not an axiom.
+- **Imports hold only what AOPO uses.** Add the ID to `../imports/<id>_terms.txt`. After an ODK
+  import refresh, run `make trim_imports`.
 
 ## Open points
 
-- **AOP-Wiki requirements reach every KE term.** The AOP-Wiki module says every key event has a
-  key event component, a biological organization level, a cell term and an organ term. KE terms
-  inherit this, including *decreased growth rate of population of organisms*, where a cell term
-  makes little sense.
+- **For the group:** `stressor` is an information entity, but its name reads like the chemical itself.
+  *Stressor record* would be clearer.
+- **For the group:** `adverse outcome` is defined through a role realized in the event, and the role
+  through the adverse outcome. The definition needs an independent criterion.
+- **For the group:** the AOP-Wiki module still says that every AOP has an OECD status, an assessment,
+  a licence and an external link, and similar for relationships. This fits AOP-Wiki, not AOPs in general.
 - **Temporary IDs.** All IDs starting `AOPO:9` need real ones from an assigned range.
-- **Temporary imports.** `ke_import.owl` was extracted by hand from GO, CL, UBERON, PATO and RO.
-  The ChEBI, PR and PCO terms in it were typed in, with only a top parent. It should be replaced
-  by regular ODK imports, which means adding PATO, PR and PCO to `aopo-odk.yaml`.
-- **Shared labels.** *increased*, *decreased* and *occurrence* are now labels in both PATO and the
-  AOP-Wiki value lists. ROBOT report lists these as duplicate labels.
-- **Makefile.** The component was added by hand. Run `make update_repo` in ODK to regenerate it.
-  A separate `aopo-ke.owl` release file is not set up yet.
+- **Thyroxine.** `CHEBI:30660` is thyroxine without stereochemistry. Confirm whether L-thyroxine is meant.
+- **Hand-typed terms.** The ChEBI and PR terms were typed in, with only a top parent. Check them at
+  the first ODK import refresh.
+- **Makefile.** PATO, PCO and PR were added to the lists by hand. Run `make update_repo` in ODK to
+  generate their download rules. A separate `aopo-ke.owl` release file is not set up yet.
 - **Biology and mappings** have not been reviewed by a domain expert.

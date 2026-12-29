@@ -4,11 +4,12 @@
     ROBOT="java -jar /path/to/robot.jar" python3 src/scripts/build_ke_module.py
 
 Reads  src/ontology/ke/key_events.tsv, one row per key event term.
-Writes src/ontology/components/aopo-ke.owl, and the list of external terms used
-to src/ontology/imports/ke_terms.txt.
+Writes src/ontology/components/aopo-ke.owl. Every external term in the table must
+already be listed in its src/ontology/imports/<id>_terms.txt.
 
-Each row gives two classes: the event, and its description. Label, definition and
-logic all come from the same slots, so they cannot disagree.
+Each row gives one class. Label, definition and logic all come from the same slots,
+so they cannot disagree. What a source recorded about a key event is data, and belongs in
+a key event component (AOPO:0000106, AOP-Wiki module), not in a second class here.
 """
 import csv
 import os
@@ -21,16 +22,14 @@ import tempfile
 
 ONT = pathlib.Path(__file__).resolve().parents[1] / "ontology"
 KEY_EVENT = "obo:AOPO_0000105"
-DESCRIPTION = "obo:AOPO_9300001"
-# direction: (relation, verb used in the definition, PATO modifier)
+# direction: (relation, verb used in the definition)
 DIRECTION = {
-    "increased": ("obo:RO_0019001", "increases", "obo:PATO_0102003"),
-    "decreased": ("obo:RO_0019002", "decreases", "obo:PATO_0102004"),
-    "altered": ("obo:RO_0019000", "changes", "obo:PATO_0102002"),
+    "increased": ("obo:RO_0019001", "increases"),
+    "decreased": ("obo:RO_0019002", "decreases"),
+    "altered": ("obo:RO_0019000", "changes"),
 }
 PARTICIPANT = {"enabled by": "obo:RO_0002333", "has primary input": "obo:RO_0004009"}
 CHARACTERISTIC_OF, PART_OF, OCCURS_IN = "obo:RO_0000052", "obo:BFO_0000050", "obo:BFO_0000066"
-IS_ABOUT, HAS_MODIFIER, ICE = "obo:IAO_0000136", "obo:RO_0002573", "obo:IAO_0000030"
 
 HEADER = """Prefix: obo: <http://purl.obolibrary.org/obo/>
 Prefix: owl: <http://www.w3.org/2002/07/owl#>
@@ -74,9 +73,8 @@ def phrase(r):
 
 
 def term(r):
-    relation, verb, modifier = DIRECTION[r["direction"]]
+    relation, verb = DIRECTION[r["direction"]]
     event = iri(r["id"])
-    note = "obo:AOPO_%07d" % (int(r["id"][5:]) + 400000)
     label = f"{r['direction']} {phrase(r)}"
     ann = [f"rdfs:label {quote(label)}",
            f"obo:IAO_0000115 {quote(f'A key event that {verb} the {phrase(r)}.')}"]
@@ -90,11 +88,6 @@ def term(r):
             f"({iri(r['characteristic'])} and ({CHARACTERISTIC_OF} some {bearer(r)})))\n")
     if r["location"]:
         out += f"  SubClassOf: {OCCURS_IN} some {iri(r['location'])}\n"
-    out += (f"\nClass: {note}\n  Annotations: rdfs:label {quote('description of ' + label)},\n"
-            f"    obo:IAO_0000115 {quote(f'A key event description that is about a key event with {label}.')}\n"
-            f"  EquivalentTo: {DESCRIPTION} and ({IS_ABOUT} some {event})\n"
-            f"  SubClassOf: {IS_ABOUT} some ({iri(r['characteristic'])} and "
-            f"({CHARACTERISTIC_OF} some {bearer(r)}) and ({HAS_MODIFIER} some {modifier}))\n")
     return label, out
 
 
@@ -124,24 +117,20 @@ def main():
         repeated = {v for v in values if values.count(v) > 1}
         if repeated:
             sys.exit(f"Repeated {what}: {repeated}")
-    # Not defined as "any information about a key event": pathways and key event
-    # relationships are also about key events, and would be classified as descriptions.
-    body = f"""
-Class: {DESCRIPTION}
-  Annotations: rdfs:label "key event description",
-    obo:IAO_0000115 "An information content entity that states which change a key event is, as a direction, a characteristic, a bearer and, where known, a participant and a location."
-  SubClassOf: {ICE}, {IS_ABOUT} some {KEY_EVENT}
-""" + "".join(m[1] for m in made)
+    body = "".join(m[1] for m in made)
     used = sorted(set(re.findall(r"obo:([A-Z]+_\d+)", body)))
     decl = "".join(f"AnnotationProperty: {p}\n" for p in
                    ("rdfs:label", "obo:IAO_0000115", "skos:exactMatch", "skos:closeMatch", "oboInOwl:hasExactSynonym",
                     "oboInOwl:hasRelatedSynonym", "dcterms:title", "dcterms:description", "dcterms:license"))
     external = [u for u in used if not u.startswith(("AOPO_", "IAO_0000115"))]
+    listed = "".join(p.read_text() for p in (ONT / "imports").glob("*_terms.txt")).split()
+    absent = [u for u in external if f"http://purl.obolibrary.org/obo/{u}" not in listed]
+    if absent:
+        sys.exit(f"Add these to the import term lists first: {absent}")
     for u in external + ["AOPO_0000105"]:
-        prop = u.startswith("RO_") or u in ("BFO_0000050", "BFO_0000066", "IAO_0000136")
+        prop = u.startswith("RO_") or u in ("BFO_0000050", "BFO_0000066")
         decl += f"{'ObjectProperty' if prop else 'Class'}: obo:{u}\n"
-    convert(HEADER + decl + body, 2 * len(rows) + 1)
-    (ONT / "imports/ke_terms.txt").write_text("".join(f"http://purl.obolibrary.org/obo/{u}\n" for u in external))
+    convert(HEADER + decl + body, len(rows))
     print(f"{len(rows)} key event terms, {len(external)} external terms")
 
 

@@ -104,10 +104,8 @@ def main():
              "|---|---|---|---|---|---|---|", *("| " + " | ".join(r) + " |" for r in table)]
     for name, t in trees.items():
         lines += ["", f"## What sits under key event: {name}", "", "- **key event**", *t]
-    # Example pathway with HermiT. Only the BFO and KE imports: HermiT does not finish
-    # with the full RO import, with or without the KE module.
-    parts = [*(ONT / f"components/aopo-{m}.owl" for m in COMBOS["4-core-wiki-ke"]),
-             ONT / "imports/bfo_import.owl", ONT / "imports/ke_import.owl", ONT / "ke/example_aop.omn"]
+    # Example pathway with HermiT, on all modules and imports together.
+    parts = [*(ONT / f"components/aopo-{m}.owl" for m in COMBOS["4-core-wiki-ke"]), *imports, ONT / "ke/example_aop.omn"]
     robot("--catalog", ONT / "catalog-v001.xml", "merge", *(x for p in parts for x in ("-i", p)), "-o", OUT / "example.owl")
     robot("reason", "-i", OUT / "example.owl", "--reasoner", "HermiT", "--axiom-generators", "SubClass ClassAssertion",
           "-o", OUT / "example-reasoned.owl")
