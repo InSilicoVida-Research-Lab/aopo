@@ -4,7 +4,7 @@
      xmlns:CL="http://purl.obolibrary.org/obo/CL_"
      xmlns:GO="http://purl.obolibrary.org/obo/GO_"
      xmlns:RO="http://purl.obolibrary.org/obo/RO_"
-     xmlns:dcterms="http://purl.org/dc/terms/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
      xmlns:BFO="http://purl.obolibrary.org/obo/BFO_"
      xmlns:IAO="http://purl.obolibrary.org/obo/IAO_"
      xmlns:OBI="http://purl.obolibrary.org/obo/OBI_"
@@ -17,12 +17,13 @@
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:CHEBI="http://purl.obolibrary.org/obo/CHEBI_"
      xmlns:UBERON="http://purl.obolibrary.org/obo/UBERON_"
+     xmlns:dcterms="http://purl.org/dc/terms/"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#"
      xmlns:NCBITaxon="http://purl.obolibrary.org/obo/NCBITaxon_">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/aopo/components/aopo-core.owl">
-        <dcterms:title>AOP-Core</dcterms:title>
         <dcterms:description>Minimal BFO-aligned AOP core. Key event is a process; MIE and adverse outcome are defined classes; the key-event component carries the (process, object, action) triple.</dcterms:description>
         <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+        <dcterms:title>AOP-Core</dcterms:title>
         <rdfs:comment>Minimal BFO-aligned AOP core. Key event is a process; MIE and adverse outcome are defined classes; the key-event component carries the (process, object, action) triple.</rdfs:comment>
     </owl:Ontology>
     
@@ -41,14 +42,37 @@
 
     <!-- http://purl.obolibrary.org/obo/IAO_0000115 -->
 
-    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000115">
-    </owl:AnnotationProperty>
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000115"/>
     
 
 
     <!-- http://purl.org/dc/elements/1.1/title -->
 
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/title"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- http://www.geneontology.org/formats/oboInOwl#hasDbXref -->
+
+    <owl:AnnotationProperty rdf:about="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
     
 
 
@@ -72,6 +96,12 @@
         <obo:IAO_0000115>A relation between a key event relationship and the key event at its downstream end.</obo:IAO_0000115>
         <rdfs:label>has downstream key event</rdfs:label>
     </owl:ObjectProperty>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000026"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A relation between a key event relationship and the key event at its downstream end.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>https://aopwiki.org/handbooks/6</oboInOwl:hasDbXref>
+    </owl:Axiom>
     
 
 
@@ -85,6 +115,12 @@
         <rdfs:comment>Referent processes: upstream KE causally upstream of (RO:0002411) downstream KE.</rdfs:comment>
         <rdfs:label>has upstream key event</rdfs:label>
     </owl:ObjectProperty>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000048"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A relation between a key event relationship and the key event at its upstream end.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>https://aopwiki.org/handbooks/6</oboInOwl:hasDbXref>
+    </owl:Axiom>
     
 
 
@@ -97,6 +133,12 @@
         <obo:IAO_0000115>A relation between an adverse outcome pathway and the key event that is its adverse outcome.</obo:IAO_0000115>
         <rdfs:label>has adverse outcome</rdfs:label>
     </owl:ObjectProperty>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100007"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A relation between an adverse outcome pathway and the key event that is its adverse outcome.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>https://aopwiki.org/handbooks/6</oboInOwl:hasDbXref>
+    </owl:Axiom>
     
 
 
@@ -109,6 +151,12 @@
         <obo:IAO_0000115>A relation between an adverse outcome pathway and a key event that is part of it.</obo:IAO_0000115>
         <rdfs:label>has key event</rdfs:label>
     </owl:ObjectProperty>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100031"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A relation between an adverse outcome pathway and a key event that is part of it.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>https://aopwiki.org/handbooks/6</oboInOwl:hasDbXref>
+    </owl:Axiom>
     
 
 
@@ -121,6 +169,12 @@
         <obo:IAO_0000115>A relation between an adverse outcome pathway and a key event relationship that is part of it.</obo:IAO_0000115>
         <rdfs:label>has key event relationship</rdfs:label>
     </owl:ObjectProperty>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100032"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A relation between an adverse outcome pathway and a key event relationship that is part of it.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>https://aopwiki.org/handbooks/6</oboInOwl:hasDbXref>
+    </owl:Axiom>
     
 
 
@@ -133,62 +187,60 @@
         <obo:IAO_0000115>A relation between an adverse outcome pathway and the key event that is its molecular initiating event.</obo:IAO_0000115>
         <rdfs:label>has molecular initiating event</rdfs:label>
     </owl:ObjectProperty>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/AOPO_0100036"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A relation between an adverse outcome pathway and the key event that is its molecular initiating event.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>https://aopwiki.org/handbooks/6</oboInOwl:hasDbXref>
+    </owl:Axiom>
     
 
 
     <!-- http://purl.obolibrary.org/obo/BFO_0000051 -->
 
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000051">
-    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000051"/>
     
 
 
     <!-- http://purl.obolibrary.org/obo/BFO_0000054 -->
 
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000054">
-    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000054"/>
     
 
 
     <!-- http://purl.obolibrary.org/obo/BFO_0000055 -->
 
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000055">
-    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000055"/>
     
 
 
     <!-- http://purl.obolibrary.org/obo/IAO_0000136 -->
 
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000136">
-    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000136"/>
     
 
 
     <!-- http://purl.obolibrary.org/obo/RO_0000052 -->
 
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0000052">
-    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0000052"/>
     
 
 
     <!-- http://purl.obolibrary.org/obo/RO_0000057 -->
 
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0000057">
-    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0000057"/>
     
 
 
     <!-- http://purl.obolibrary.org/obo/RO_0000087 -->
 
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0000087">
-    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0000087"/>
     
 
 
     <!-- http://purl.obolibrary.org/obo/RO_0002411 -->
 
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0002411">
-    </owl:ObjectProperty>
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0002411"/>
     
 
 
@@ -220,6 +272,12 @@
         <obo:IAO_0000115>A key event of regulatory significance, at the individual or population level, that constitutes the terminal adverse endpoint of an adverse outcome pathway.</obo:IAO_0000115>
         <rdfs:label>adverse outcome</rdfs:label>
     </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000061"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A key event of regulatory significance, at the individual or population level, that constitutes the terminal adverse endpoint of an adverse outcome pathway.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>https://aopwiki.org/handbooks/6</oboInOwl:hasDbXref>
+    </owl:Axiom>
     
 
 
@@ -248,6 +306,12 @@
         <obo:IAO_0000115>An information content entity that represents the causal sequence of key events linking a molecular initiating event to an adverse outcome, together with the evidence assessment of the linkage, as curated in an AOP knowledge base such as the AOP-Wiki.</obo:IAO_0000115>
         <rdfs:label>adverse outcome pathway</rdfs:label>
     </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000062"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>An information content entity that represents the causal sequence of key events linking a molecular initiating event to an adverse outcome, together with the evidence assessment of the linkage, as curated in an AOP knowledge base such as the AOP-Wiki.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>https://aopwiki.org/handbooks/6</oboInOwl:hasDbXref>
+    </owl:Axiom>
     
 
 
@@ -258,6 +322,12 @@
         <obo:IAO_0000115>A biological process representing a measurable change in biological state that is essential to the progression of an adverse outcome pathway.</obo:IAO_0000115>
         <rdfs:label>key event</rdfs:label>
     </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000105"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A biological process representing a measurable change in biological state that is essential to the progression of an adverse outcome pathway.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>https://aopwiki.org/handbooks/6</oboInOwl:hasDbXref>
+    </owl:Axiom>
     
 
 
@@ -280,6 +350,12 @@
         <obo:IAO_0000115>An information content entity asserting a scientifically supported, directional causal linkage between an upstream key event and a downstream key event, together with the weight of evidence for that linkage.</obo:IAO_0000115>
         <rdfs:label>key event relationship</rdfs:label>
     </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000107"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>An information content entity asserting a scientifically supported, directional causal linkage between an upstream key event and a downstream key event, together with the weight of evidence for that linkage.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>https://aopwiki.org/handbooks/6</oboInOwl:hasDbXref>
+    </owl:Axiom>
     
 
 
@@ -305,6 +381,12 @@
         <obo:IAO_0000115>The causally upstream-most key event: a molecular-level interaction in which a stressor perturbs a biological target and that starts an adverse outcome pathway.</obo:IAO_0000115>
         <rdfs:label>molecular initiating event</rdfs:label>
     </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000119"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>The causally upstream-most key event: a molecular-level interaction in which a stressor perturbs a biological target and that starts an adverse outcome pathway.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>https://aopwiki.org/handbooks/6</oboInOwl:hasDbXref>
+    </owl:Axiom>
     
 
 
@@ -327,6 +409,12 @@
         <obo:IAO_0000115>A role borne by a material entity (e.g. a chemical) in virtue of which it perturbs a biological target, realized in a molecular initiating event.</obo:IAO_0000115>
         <rdfs:label>stressor role</rdfs:label>
     </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000246"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A role borne by a material entity (e.g. a chemical) in virtue of which it perturbs a biological target, realized in a molecular initiating event.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>https://aopwiki.org/handbooks/6</oboInOwl:hasDbXref>
+    </owl:Axiom>
     
 
 
@@ -349,44 +437,45 @@
         <obo:IAO_0000115>A role assigned to a key event in virtue of its regulatory significance as the terminal, adverse endpoint of an adverse outcome pathway.</obo:IAO_0000115>
         <rdfs:label>adverse outcome role</rdfs:label>
     </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/AOPO_0000247"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A role assigned to a key event in virtue of its regulatory significance as the terminal, adverse endpoint of an adverse outcome pathway.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>https://aopwiki.org/handbooks/6</oboInOwl:hasDbXref>
+    </owl:Axiom>
     
 
 
     <!-- http://purl.obolibrary.org/obo/BFO_0000015 -->
 
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000015">
-    </owl:Class>
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000015"/>
     
 
 
     <!-- http://purl.obolibrary.org/obo/BFO_0000023 -->
 
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000023">
-    </owl:Class>
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000023"/>
     
 
 
     <!-- http://purl.obolibrary.org/obo/BFO_0000031 -->
 
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000031">
-    </owl:Class>
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000031"/>
     
 
 
     <!-- http://purl.obolibrary.org/obo/BFO_0000040 -->
 
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000040">
-    </owl:Class>
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000040"/>
     
 
 
     <!-- http://purl.obolibrary.org/obo/IAO_0000030 -->
 
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/IAO_0000030">
-    </owl:Class>
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/IAO_0000030"/>
 </rdf:RDF>
 
 
 
-<!-- Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi -->
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
 
